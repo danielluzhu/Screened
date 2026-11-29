@@ -154,6 +154,28 @@
   const listeners = new Set();
   const emit = () => listeners.forEach((fn) => fn(state));
 
+  // A visitor without an account who has liked or posted something has an
+  // anonymous session: an id the database can hold them to, and no profile.
+  const uid = () => state.session?.user?.id ?? null;
+  const named = () => Boolean(state.session && !state.session.user?.is_anonymous);
+
+  // The first like, note or reply from someone not signed in starts their
+  // anonymous session. It's kept in the browser like any other, so they can
+  // take back their likes and remove their own notes later.
+  let anonymous = null;
+  async function ensureSession() {
+    if (state.session) return state.session;
+    anonymous ??= client()
+      .then((sb) => sb.auth.signInAnonymously())
+      .then(({ data, error }) => {
+        if (error) throw error;
+        state.session = data.session;
+        return data.session;
+      })
+      .finally(() => (anonymous = null));
+    return anonymous;
+  }
+
   async function loadProfile(sb, user) {
     const { data, error } = await sb.from("profiles").select("*").eq("id", user.id).maybeSingle();
     if (error) throw error;
@@ -223,7 +245,7 @@
 
     const paint = () => {
       box.replaceChildren();
-      if (!state.session) {
+      if (!named()) {
         const button = text("button", "account-button", "Sign in");
         button.type = "button";
         button.addEventListener("click", signIn);
@@ -352,48 +374,89 @@
   // --- everyone's ratings on a film ------------------------------------------
   // `film` is { slug, title }. The page hands over an empty section and this
   // fills it once the reviews arrive; skipOwner leaves out Dan's row on a page
-  // that already shows his rating and notes up top.
-  async function mountReviews(section, film, { heading = "Ratings", skipOwner = false } = {}) {
+  // that already shows his rating and notes up top, and ownerThread is where
+  // that page wants the likes and replies on his notes instead.
+  async function mountReviews(
+    section,
+    film,
+    { heading = "Ratings", skipOwner = false, ownerThread = null } = {}
+  ) {
     const s = await ready;
     if (!s) return section.remove();
     section.classList.add("community");
 
     const paint = async () => {
-      let rows;
+      let found;
       try {
-        const sb = await client();
-        const { data, error } = await sb
-          .from("reviews")
-          .select("user_id, tier, note, updated_at, profiles(handle, name, avatar_url, is_owner)")
-          .eq("film_slug", film.slug)
-          .order("updated_at", { ascending: false });
-        if (error) throw error;
-        rows = data;
+        found = await reviewsOf(film.slug);
       } catch (err) {
-        section.replaceChildren(text("p", "hint", `Couldn't load ratings (${err.message}).`));
+        section.replaceChildren(text("p", "hint", `Couldn't load notes (${err.message}).`));
         return;
       }
+      const { rows } = found;
+      const mine = rows.find((r) => r.user_id === uid()) ?? null;
+      const owner = rows.find((r) => r.profile?.is_owner);
+      const others = rows.filter((r) => r !== mine && !(skipOwner && r === owner));
 
-      const mine = state.profile ? rows.find((r) => r.user_id === state.profile.id) : null;
-      const others = rows.filter(
-        (r) => r !== mine && r.profiles && !(skipOwner && r.profiles.is_owner)
-      );
+      if (ownerThread) {
+        ownerThread.replaceChildren();
+        if (owner) ownerThread.append(...engagement(film, owner, found, paint));
+      }
 
       const head = text("h2", "section-head", heading);
       if (others.length) head.append(text("span", "section-count", String(others.length)));
-      section.replaceChildren(head, yourReview(film, mine, paint));
+      section.replaceChildren(head, yourReview(film, mine, found, paint));
 
       if (!others.length) {
-        section.append(text("p", "hint", "No one else has rated this yet."));
+        section.append(text("p", "hint", "No one else has written about this yet."));
         return;
       }
       const list = text("ul", "reviews");
-      for (const row of others) list.append(reviewItem(film, row, paint));
+      for (const row of others) list.append(reviewItem(film, row, found, paint));
       section.append(list);
     };
 
     listeners.add(paint);
     await paint();
+  }
+
+  // A film's reviews with everything hung off them: who wrote each (no
+  // profile means anonymous), its likes, and its replies and their authors.
+  async function reviewsOf(slug) {
+    const sb = await client();
+    const { data: rows, error } = await sb
+      .from("reviews")
+      .select("id, user_id, tier, note, updated_at")
+      .eq("film_slug", slug)
+      .order("updated_at", { ascending: false });
+    if (error) throw error;
+    const ids = rows.map((r) => r.id);
+    const [likes, replies] = ids.length
+      ? await Promise.all([
+          sb.from("note_likes").select("review_id, user_id").in("review_id", ids),
+          sb
+            .from("replies")
+            .select("id, review_id, user_id, body, created_at")
+            .in("review_id", ids)
+            .order("created_at", { ascending: true }),
+        ])
+      : [{ data: [] }, { data: [] }];
+    if (likes.error) throw likes.error;
+    if (replies.error) throw replies.error;
+
+    const people = [...new Set([...rows, ...replies.data].map((r) => r.user_id))];
+    const profiles = {};
+    if (people.length) {
+      const { data, error: err } = await sb
+        .from("profiles")
+        .select("id, handle, name, avatar_url, is_owner")
+        .in("id", people);
+      if (err) throw err;
+      for (const p of data) profiles[p.id] = p;
+    }
+    for (const r of rows) r.profile = profiles[r.user_id] ?? null;
+    for (const r of replies.data) r.profile = profiles[r.user_id] ?? null;
+    return { rows, likes: likes.data, replies: replies.data };
   }
 
   function tierBadge(tier) {
@@ -412,37 +475,195 @@
     });
   }
 
-  function reviewItem(film, row, refresh) {
-    const p = row.profiles;
+  // Name and picture, linking to the profile; plain "Anonymous" without one.
+  const ANONYMOUS = { name: "Anonymous" };
+  function author(p, cls = "review-who") {
+    const who = text(p ? "a" : "span", `${cls}${p ? "" : " is-anonymous"}`);
+    if (p) who.href = profileUrl(p);
+    who.append(avatar(p ?? ANONYMOUS), text("span", "review-name", (p ?? ANONYMOUS).name));
+    return who;
+  }
+
+  function removeButton(label, confirmText, run, refresh) {
+    const remove = text("button", "review-remove", label);
+    remove.type = "button";
+    remove.addEventListener("click", async () => {
+      if (!confirm(confirmText)) return;
+      const sb = await client();
+      const { error } = await run(sb);
+      if (error) return toast(`Couldn't remove it: ${error.message}`, "error");
+      toast("Removed");
+      refresh();
+    });
+    return remove;
+  }
+
+  function reviewItem(film, row, found, refresh) {
+    const p = row.profile;
     const li = text("li", "review");
-    const who = text("a", "review-who");
-    who.href = profileUrl(p);
-    who.append(avatar(p), text("span", "review-name", p.name));
     const top = text("div", "review-top");
-    top.append(who, tierBadge(row.tier), text("span", "review-meaning", MEANING[row.tier] ?? ""));
+    top.append(author(p));
+    if (row.tier) top.append(tierBadge(row.tier), text("span", "review-meaning", MEANING[row.tier] ?? ""));
     top.append(text("time", "review-when", when(row.updated_at)));
 
     // The owner can take down anything posted on the site.
     if (state.profile?.is_owner) {
-      const remove = text("button", "review-remove", "Remove");
-      remove.type = "button";
-      remove.addEventListener("click", async () => {
-        if (!confirm(`Remove ${p.name}'s rating of ${film.title}?`)) return;
-        const sb = await client();
-        const { error } = await sb
-          .from("reviews")
-          .delete()
-          .eq("user_id", row.user_id)
-          .eq("film_slug", film.slug);
-        if (error) return toast(`Couldn't remove it: ${error.message}`, "error");
-        toast("Removed");
-        refresh();
-      });
-      top.append(remove);
+      const whose = p ? `${p.name}'s` : "this anonymous";
+      top.append(
+        removeButton(
+          "Remove",
+          `Remove ${whose} ${row.tier ? "rating" : "note"} on ${film.title}?`,
+          (sb) => sb.from("reviews").delete().eq("id", row.id),
+          refresh
+        )
+      );
     }
     li.append(top);
     if (row.note) li.append(noteBody(row.note));
+    li.append(...engagement(film, row, found, refresh));
     return li;
+  }
+
+  // Under a note: its likes and a way to reply, then the replies.
+  function engagement(film, row, found, refresh) {
+    const likes = found.likes.filter((l) => l.review_id === row.id);
+    const replies = found.replies.filter((r) => r.review_id === row.id);
+    const bar = text("div", "note-actions");
+
+    const liked = likes.some((l) => l.user_id === uid());
+    bar.append(
+      likeButton({
+        liked,
+        count: likes.length,
+        label: `${row.profile?.name ?? "this anonymous"} note`,
+        toggle: async (sb, on) =>
+          on
+            ? sb.from("note_likes").insert({ review_id: row.id })
+            : sb.from("note_likes").delete().eq("review_id", row.id).eq("user_id", uid()),
+        done: refresh,
+      })
+    );
+
+    const thread = text("div", "replies");
+    for (const reply of replies) thread.append(replyItem(film, reply, refresh));
+
+    const replyButton = text("button", "note-action", "Reply");
+    replyButton.type = "button";
+    replyButton.addEventListener("click", () => {
+      replyButton.hidden = true;
+      const form = replyForm(row, refresh, () => (replyButton.hidden = false));
+      thread.append(form);
+      form.querySelector("textarea").focus();
+    });
+    bar.append(replyButton);
+    return [bar, thread];
+  }
+
+  function replyItem(film, reply, refresh) {
+    const item = text("div", "reply");
+    const top = text("div", "review-top");
+    top.append(author(reply.profile), text("time", "review-when", when(reply.created_at)));
+    if (reply.user_id === uid() || state.profile?.is_owner) {
+      top.append(
+        removeButton(
+          "Remove",
+          reply.user_id === uid() ? "Remove your reply?" : "Remove this reply?",
+          (sb) => sb.from("replies").delete().eq("id", reply.id),
+          refresh
+        )
+      );
+    }
+    item.append(top, noteBody(reply.body));
+    return item;
+  }
+
+  function replyForm(row, refresh, cancelled) {
+    const form = text("div", "reply-form");
+    const area = document.createElement("textarea");
+    area.rows = 2;
+    area.maxLength = 2000;
+    area.placeholder = named() ? "Your reply" : "Your reply — posted as Anonymous";
+    const post = text("button", "primary", "Reply");
+    post.type = "button";
+    const cancel = text("button", "ghost", "Cancel");
+    cancel.type = "button";
+    cancel.addEventListener("click", () => {
+      form.remove();
+      cancelled();
+    });
+    post.addEventListener("click", async () => {
+      const body = area.value.trim();
+      if (!body) return area.focus();
+      post.disabled = true;
+      try {
+        await ensureSession();
+        const sb = await client();
+        const { error } = await sb.from("replies").insert({ review_id: row.id, body });
+        if (error) throw error;
+        toast("Reply posted");
+        refresh();
+      } catch (err) {
+        toast(`Couldn't post it: ${err.message}`, "error");
+        post.disabled = false;
+      }
+    });
+    const actions = text("div", "critique-actions");
+    actions.append(post, cancel);
+    form.append(area, actions);
+    return form;
+  }
+
+  // A heart and a count. Liking signs a visitor in anonymously if need be.
+  function likeButton({ liked, count, label, toggle, done, cls = "note-action like" }) {
+    const button = text("button", `${cls}${liked ? " is-on" : ""}`);
+    button.type = "button";
+    button.setAttribute("aria-pressed", String(liked));
+    button.title = liked ? "Unlike" : "Like";
+    button.setAttribute("aria-label", `${liked ? "Unlike" : "Like"} ${label}`);
+    button.append(text("span", "like-heart", liked ? "♥" : "♡"));
+    button.append(text("span", "like-count", count ? String(count) : "Like"));
+    button.addEventListener("click", async () => {
+      button.disabled = true;
+      try {
+        await ensureSession();
+        const sb = await client();
+        const { error } = await toggle(sb, !liked);
+        // 23505: already liked, from another tab. Either way it's liked.
+        if (error && error.code !== "23505") throw error;
+        done();
+      } catch (err) {
+        toast(`Couldn't do that: ${err.message}`, "error");
+        button.disabled = false;
+      }
+    });
+    return button;
+  }
+
+  // The film's own like, for the top of its page.
+  async function mountFilmLike(box, film) {
+    const s = await ready;
+    if (!s) return box.remove();
+    const paint = async () => {
+      const sb = await client();
+      const { data, error } = await sb.from("film_likes").select("user_id").eq("film_slug", film.slug);
+      if (error) return box.replaceChildren();
+      const liked = data.some((l) => l.user_id === uid());
+      box.replaceChildren(
+        likeButton({
+          liked,
+          count: data.length,
+          label: film.title,
+          cls: "film-like",
+          toggle: async (client, on) =>
+            on
+              ? client.from("film_likes").insert({ film_slug: film.slug })
+              : client.from("film_likes").delete().eq("film_slug", film.slug).eq("user_id", uid()),
+          done: paint,
+        })
+      );
+    };
+    listeners.add(paint);
+    await paint();
   }
 
   // Notes are plain text; paragraphs are blank-line separated.
@@ -454,17 +675,11 @@
     return body;
   }
 
-  // The signed-in person's own rating, as a form; a prompt otherwise.
-  function yourReview(film, mine, refresh) {
+  // Your own note: a rating and note with an account, a note on its own
+  // without one, posted as Anonymous.
+  function yourReview(film, mine, found, refresh) {
     const box = text("div", "your-review");
-    if (!state.session) {
-      const button = text("button", "account-button", "Sign in");
-      button.type = "button";
-      button.addEventListener("click", signIn);
-      box.append(button, text("span", "hint", " to add your own rating and notes."));
-      return box;
-    }
-    if (!state.profile) {
+    if (named() && !state.profile) {
       const button = text("button", "account-button", "Finish signing up");
       button.type = "button";
       button.addEventListener("click", setUpProfile);
@@ -474,65 +689,76 @@
 
     // Dan's rating and notes are the sheet's, copied in by community_sync.py;
     // a second copy typed here would be overwritten on the next publish.
-    if (state.profile.is_owner) {
+    if (state.profile?.is_owner) {
       box.append(text("span", "hint", "Your own rating and notes come from the sheet."));
       return box;
     }
 
+    const rated = Boolean(state.profile);
     box.classList.add("critique");
     const row = text("div", "your-review-head");
-    row.append(avatar(state.profile), text("span", "review-name", "Your rating"));
-    const select = document.createElement("select");
-    select.className = "badge is-yours";
-    select.setAttribute("aria-label", `Your rating for ${film.title}`);
-    select.append(new Option("–", "", !mine, !mine));
-    for (const t of TIERS) select.append(new Option(t, t, false, mine?.tier === t));
-    select.dataset.tier = mine?.tier ?? "";
-    const meaning = text("span", "review-meaning", MEANING[mine?.tier] ?? "Pick a tier");
-    select.addEventListener("change", () => {
-      select.dataset.tier = select.value;
-      meaning.textContent = MEANING[select.value] ?? "Pick a tier";
-    });
-    row.append(select, meaning);
+    row.append(avatar(state.profile ?? ANONYMOUS));
+    let select = null;
+    if (rated) {
+      row.append(text("span", "review-name", "Your rating"));
+      select = document.createElement("select");
+      select.className = "badge is-yours";
+      select.setAttribute("aria-label", `Your rating for ${film.title}`);
+      select.append(new Option("–", "", !mine?.tier, !mine?.tier));
+      for (const t of TIERS) select.append(new Option(t, t, false, mine?.tier === t));
+      select.dataset.tier = mine?.tier ?? "";
+      const meaning = text("span", "review-meaning", MEANING[mine?.tier] ?? "Pick a tier");
+      select.addEventListener("change", () => {
+        select.dataset.tier = select.value;
+        meaning.textContent = MEANING[select.value] ?? "Pick a tier";
+      });
+      row.append(select, meaning);
+    } else {
+      row.append(text("span", "review-name", mine ? "Your note, as Anonymous" : "Leave a note"));
+      const rate = text("button", "link-button", "Sign in to rate it too");
+      rate.type = "button";
+      rate.addEventListener("click", signIn);
+      row.append(rate);
+    }
 
     const area = document.createElement("textarea");
     area.rows = 3;
     area.maxLength = 5000;
-    area.placeholder = `Your notes on ${film.title} (optional, no spoilers).`;
+    area.placeholder = rated
+      ? `Your notes on ${film.title} (optional, no spoilers).`
+      : `Your notes on ${film.title}, posted as Anonymous (no spoilers).`;
     area.value = mine?.note ?? "";
 
     const actions = text("div", "critique-actions");
-    const save = text("button", "primary", mine ? "Save" : "Add rating");
+    const save = text("button", "primary", mine ? "Save" : rated ? "Add rating" : "Post note");
     save.type = "button";
     actions.append(save);
     if (mine) {
       const remove = text("button", "ghost", "Remove");
       remove.type = "button";
       remove.addEventListener("click", async () => {
-        if (!confirm(`Remove your rating of ${film.title}?`)) return;
+        if (!confirm(`Remove your ${mine.tier ? "rating" : "note"} on ${film.title}?`)) return;
         const sb = await client();
-        const { error } = await sb
-          .from("reviews")
-          .delete()
-          .eq("user_id", state.profile.id)
-          .eq("film_slug", film.slug);
+        const { error } = await sb.from("reviews").delete().eq("id", mine.id);
         if (error) return toast(`Couldn't remove it: ${error.message}`, "error");
-        toast("Rating removed");
+        toast("Removed");
         refresh();
       });
       actions.append(remove);
     }
 
     save.addEventListener("click", async () => {
-      if (!select.value) {
+      if (rated && !select.value) {
         toast("Pick a tier first", "error");
         select.focus();
         return;
       }
+      if (!rated && !area.value.trim()) return area.focus();
       save.disabled = true;
       try {
-        await saveReview(film, { tier: select.value, note: area.value }, Boolean(mine));
-        toast(`${film.title} → ${select.value}`);
+        await ensureSession();
+        await saveReview(film, { tier: select?.value || null, note: area.value }, Boolean(mine));
+        toast(rated ? `${film.title} → ${select.value}` : "Note posted");
         refresh();
       } catch (err) {
         toast(`Couldn't save: ${err.message}`, "error");
@@ -542,6 +768,7 @@
     });
 
     box.append(row, area, actions);
+    if (mine) box.append(...engagement(film, mine, found, refresh));
     return box;
   }
 
@@ -551,11 +778,7 @@
     const sb = await client();
     const body = { tier, note: note.trim() || null };
     const { error } = exists
-      ? await sb
-          .from("reviews")
-          .update(body)
-          .eq("user_id", state.profile.id)
-          .eq("film_slug", film.slug)
+      ? await sb.from("reviews").update(body).eq("user_id", uid()).eq("film_slug", film.slug)
       : await sb.from("reviews").insert({ film_slug: film.slug, ...body });
     if (error) throw error;
   }
@@ -700,6 +923,7 @@
     tierBadge,
     noteBody,
     mountReviews,
+    mountFilmLike,
     saveReview,
     lookUpFilms,
     addToCatalog,

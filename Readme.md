@@ -133,14 +133,21 @@ for a regex literal now, and both bases are checked.
 Friends sign in with Google and keep their own list: a tier and a note per
 film, on Dan's scale. Each person has a profile at `/<handle>` laid out like
 the front page, the **People** tab lists everyone, and every film page shows
-everyone's ratings under **Friends' ratings**. Anyone can sign up; anyone,
+everyone's ratings under **Everyone else**. Anyone can sign up; anyone,
 signed in or not, can read.
+
+Visitors without an account can join in too: like a film, like a note, reply
+to one, and leave a note of their own, shown as **Anonymous** and without a
+rating. The first time they do, the site signs them in anonymously (a Supabase
+feature), which gives them an id the database rules can hold them to — they
+can take back their likes and remove their own notes and replies from that
+browser, and can't touch anyone else's. Dan can remove any note or reply.
 
 It runs on [Supabase](https://supabase.com) (a hosted Postgres with sign-in
 built in), so the site itself stays static files on Pages. `community.js` talks
 to it from the browser; `supabase/schema.sql` holds the tables and the rules:
 everyone reads everything, a person writes only their own rows, and the owner
-can remove anyone's review. Dan's own ratings and notes are not typed into the
+can remove anyone's review or reply. Dan's own ratings and notes are not typed into the
 site — they stay in the sheet, and `scripts/community_sync.py` copies them to
 his profile, so a friend's account can never change them.
 
@@ -161,6 +168,8 @@ People tab, no ratings section.
    `https://<project>.supabase.co/auth/v1/callback` as the authorized redirect
    URI. In Supabase, **Authentication → Sign In / Providers → Google**: turn it
    on and paste the client ID and secret.
+   Under **User Signups** on the same page, turn on **Allow anonymous
+   sign-ins**, for visitors who like and reply without an account.
 3. **Authentication → URL Configuration**: Site URL
    `https://danielluzhu.github.io/Screened/`; redirect URLs
    `https://danielluzhu.github.io/Screened/**` and `http://localhost:3000/**`.

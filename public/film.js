@@ -382,6 +382,12 @@ function render(film, data) {
       off: `${film.title} no longer watching`,
     })
   );
+  // Anyone can like the film, account or not.
+  if (window.community?.enabled) {
+    const like = text("span", "film-like-box");
+    rating.append(like);
+    window.community.mountFilmLike(like, film);
+  }
   heading.append(rating);
 
   const franchiseNames = film.franchises ?? [];
@@ -428,24 +434,27 @@ function render(film, data) {
 
   // On the published copy Dan's notes are a comment that can't be edited,
   // and a film he hasn't written about has no notes section at all.
+  // Likes and replies on Dan's notes, filled in by community.js.
+  const ownerThread = window.community?.enabled ? text("div", "owner-thread") : null;
   const notes = READ_ONLY
     ? film.critique || film.analysis
-      ? fold("Dan's notes", "notes", danComment(film, film.analysis ? details : null))
+      ? fold("Dan's notes", "notes", danComment(film, film.analysis ? details : null, ownerThread))
       : null
-    : fold("Dan's notes", "notes", notesBox, details);
+    : fold("Dan's notes", "notes", notesBox, details, ownerThread);
   if (notes && (film.critique || film.analysis)) {
     notes.firstChild.append(text("span", "spoiler-has", "written"));
   }
   if (notes) main.append(notes);
 
-  // Everyone else's ratings and notes, from their accounts. Dan's own are
-  // already above, so his row is left out of the list.
+  // Everyone else's ratings and notes, from their accounts or anonymous.
+  // Dan's own are already above, so his row is left out of the list.
   if (window.community?.enabled) {
     const community = text("section", "community");
     main.append(community);
     window.community.mountReviews(community, film, {
-      heading: "Friends' ratings",
+      heading: "Everyone else",
       skipOwner: true,
+      ownerThread,
     });
   }
 
@@ -686,7 +695,7 @@ function readNote({ cls, value, field }) {
 
 // Dan's notes on the published copy, set like a friend's review: who wrote
 // it and the rating, then the notes, with the analysis folded inside.
-function danComment(film, analysis) {
+function danComment(film, analysis, thread) {
   const card = text("article", "dan-comment");
   const top = text("div", "review-top");
   const who = text("a", "review-who");
@@ -707,6 +716,7 @@ function danComment(film, analysis) {
     card.append(body);
   }
   if (analysis) card.append(analysis);
+  if (thread) card.append(thread);
 
   // His Google picture, once accounts are on and he has signed in.
   if (window.community?.enabled)

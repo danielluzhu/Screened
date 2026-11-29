@@ -141,16 +141,24 @@ function render(film, data) {
   head.append(body);
   main.append(head);
 
+  // Anyone can like the film, account or not.
+  if (window.community?.enabled) {
+    const like = text("div", "film-like-box is-row");
+    main.append(like);
+    window.community.mountFilmLike(like, film);
+  }
+
   if (READ_ONLY) {
     main.append(text("p", "hint not-listed", "Not in Dan's list."));
   }
 
-  // Everyone's ratings, from their accounts. This is the whole point of the
-  // page for a film a friend added, and it sits above the filmography.
+  // Everyone's ratings and notes, from accounts or anonymous. This is the
+  // whole point of the page for a film a friend added, and it sits above the
+  // filmography.
   if (window.community?.enabled) {
     const community = text("section", "community");
     main.append(community);
-    window.community.mountReviews(community, film, { heading: "Ratings" });
+    window.community.mountReviews(community, film, { heading: "Ratings and notes" });
   }
 
   const note = text("section", "summary");
