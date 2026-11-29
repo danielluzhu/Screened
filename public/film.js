@@ -136,13 +136,16 @@ function wikiText(body, entry) {
   const box = text("div", "summary");
   box.append(text("p", "summary-text", body));
   const credit = text("p", "summary-credit");
-  credit.append(document.createTextNode("From "));
+  // Films with no English article are translated from another Wikipedia,
+  // and say so.
+  credit.append(document.createTextNode(entry.language ? "Translated from " : "From "));
   const link = text("a", null, entry.article || "Wikipedia");
   link.href = entry.url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   credit.append(link);
-  credit.append(document.createTextNode(" on Wikipedia, CC BY-SA 4.0."));
+  const wiki = entry.language ? `${entry.language} Wikipedia` : "Wikipedia";
+  credit.append(document.createTextNode(` on ${wiki}, CC BY-SA 4.0.`));
   box.append(credit);
   return box;
 }
