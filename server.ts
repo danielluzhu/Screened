@@ -578,6 +578,11 @@ const server = Bun.serve({
         headers: { "content-type": MIME[".html"], "cache-control": "no-store" },
       });
     }
+    if (path === "/privacy" || path === "/privacy/") {
+      return new Response(file(join(ROOT, "public", "privacy.html")), {
+        headers: { "content-type": MIME[".html"], "cache-control": "no-store" },
+      });
+    }
     if (/^\/[a-z0-9-]+\/?$/i.test(path)) {
       return new Response(file(join(ROOT, "public", "profile.html")), {
         headers: { "content-type": MIME[".html"], "cache-control": "no-store" },

@@ -3347,3 +3347,30 @@ dialog.setup::backdrop {
     height: 56px;
   }
 }
+
+/* The privacy page: plain reading text at the tagline's measure, on the same
+   left edge as everything else. */
+.privacy {
+  padding-bottom: 48px;
+  line-height: 1.6;
+}
+.privacy > * {
+  max-width: 60ch;
+}
+.privacy h1 {
+  margin: 8px 0 16px;
+}
+.privacy h2 {
+  margin-top: 28px;
+}
+.privacy p,
+.privacy li {
+  color: var(--text);
+  text-wrap: pretty;
+}
+.privacy ul {
+  padding-left: 1.2em;
+}
+.privacy a {
+  color: inherit;
+}

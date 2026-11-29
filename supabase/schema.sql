@@ -26,7 +26,7 @@ create table if not exists public.profiles (
       'characters', 'director', 'directors', 'year', 'years', 'shortlist',
       'franchises', 'suggestions', 'people', 'posters', 'thumbs', 'logos',
       'portraits', 'fonts', 'login', 'logout', 'settings', 'me', 'u', 'screened',
-      'index', 'static', 'profile'
+      'index', 'static', 'profile', 'privacy', 'terms'
     ])
   ),
   constraint name_length check (char_length(name) between 1 and 40),

@@ -32,7 +32,8 @@
     (
       "dan admin api film films other show shows character characters director " +
       "directors year years shortlist franchises suggestions people posters thumbs " +
-      "logos portraits fonts login logout settings me u screened index static profile"
+      "logos portraits fonts login logout settings me u screened index static profile " +
+      "privacy terms"
     ).split(" ")
   );
 

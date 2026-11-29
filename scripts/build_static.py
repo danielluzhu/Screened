@@ -59,6 +59,7 @@ STANDALONE = (
     ("characters", "index.html", "Characters — Screened"),
     ("shows", "index.html", "Shows — Screened"),
     ("people", "people.html", "People — Screened"),
+    ("privacy", "privacy.html", "Privacy — Screened"),
 )
 
 

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en" data-site="public">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Privacy — Screened</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🎬</text></svg>" />
+    <link rel="stylesheet" href="/Screened/styles.css" />
+  </head>
+  <body>
+    <header class="masthead">
+      <div class="wrap">
+        <a class="wordmark-link" href="/Screened/"><span class="wordmark">Screened</span></a>
+        <nav class="tabs">
+          <a class="tab" href="/Screened/">Films</a>
+          <a class="tab" href="/Screened/shortlist">Short list</a>
+          <a class="tab" href="/Screened/franchises">Franchises</a>
+          <a class="tab" href="/Screened/characters">Characters</a>
+          <a class="tab" href="/Screened/shows">Shows</a>
+          <a class="tab" href="/Screened/directors">Directors</a>
+          <a class="tab" href="/Screened/years">Years</a>
+          <a class="tab" href="/Screened/suggestions">What to watch next</a>
+          <a class="tab" href="/Screened/people">People</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="wrap privacy" id="main">
+      <h1>Privacy</h1>
+      <p>
+        Screened is Dan's film list. Anyone can read it without an account. Signing in with
+        Google lets you keep your own ratings and notes alongside his.
+      </p>
+
+      <h2 class="tier-head">What's kept</h2>
+      <ul>
+        <li>
+          From Google: your name, email address and profile picture. Nothing else is asked for.
+        </li>
+        <li>The name and address you choose when you sign up, like screened/sam.</li>
+        <li>The films you rate, your ratings, your notes and when you saved them.</li>
+      </ul>
+
+      <h2 class="tier-head">Who sees it</h2>
+      <p>
+        Your name, picture, ratings and notes are public: anyone visiting the site can see
+        them on your profile and on each film's page. Your email address is never shown to
+        anyone; it's only used to sign you in.
+      </p>
+      <p>
+        Everything is stored with <a href="https://supabase.com">Supabase</a>, which runs the
+        accounts and database. Nothing is sold or shared with anyone else, and there are no
+        ads or trackers.
+      </p>
+
+      <h2 class="tier-head">Removing it</h2>
+      <p>
+        You can remove any of your ratings yourself from the film's page. To delete your
+        account and everything in it, ask Dan and it will be gone.
+      </p>
+    </main>
+
+    <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+    <script src="/Screened/site.js"></script>
+
+    <script src="/Screened/community-config.js"></script>
+
+    <script src="/Screened/community.js"></script>
+    <script src="/Screened/static.js"></script>
+  </body>
+</html>
