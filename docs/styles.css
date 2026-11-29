@@ -1557,17 +1557,60 @@ a.score-card:hover {
   margin: 8px 0 0;
 }
 
-/* The trailer sits under the facts, above the folded sections. Capped well short
-   of the wrap: a 16:9 video at full width would tower over the poster beside
-   it and turn the page into a video page. */
-/* The section runs full width so its heading rule lines up with the others;
-   the video itself stays at a comfortable size. */
+/* The trailer sits under the facts, above the folded sections. The section
+   runs full width so its heading rule lines up with the others; the still
+   stays small until it's played, so the page isn't a video page. */
 .trailer {
   margin: 22px 0 28px;
 }
 
+/* Playing widens the video past the wrap to most of the screen, as wide as
+   fits with the whole frame in view, centred on the page. body clips
+   anything that would spill sideways. */
+.trailer {
+  --trailer-wide: min(calc(100vw - clamp(32px, 6vw, 96px)), 1600px, calc((100vh - 120px) * 16 / 9));
+}
+
 .trailer-frame {
-  max-width: 640px;
+  width: 640px;
+  max-width: 100%;
+  margin-left: 0;
+  transition:
+    width 360ms ease,
+    max-width 360ms ease,
+    margin-left 360ms ease;
+}
+
+.trailer.is-wide .trailer-frame {
+  width: var(--trailer-wide);
+  max-width: var(--trailer-wide);
+  margin-left: calc((100% - var(--trailer-wide)) / 2);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trailer-frame {
+    transition: none;
+  }
+}
+
+.trailer-shrink {
+  appearance: none;
+  margin-left: var(--space-3);
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--muted);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.trailer-shrink:hover {
+  color: var(--text);
+}
+
+.trailer.is-wide .trailer-credit {
+  text-align: center;
 }
 
 

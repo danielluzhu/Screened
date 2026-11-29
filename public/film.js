@@ -275,6 +275,21 @@ function trailerBox(film) {
     player.allowFullscreen = true;
     player.referrerPolicy = "strict-origin-when-cross-origin";
     frame.replaceChildren(player);
+    // Playing opens the frame out to most of the screen, then brings it into
+    // view whole; "Smaller" in the credit line puts it back.
+    box.classList.add("is-wide");
+    shrink.hidden = false;
+    frame.addEventListener("transitionend", centre, { once: true });
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) centre();
+  });
+  const centre = () => frame.scrollIntoView({ block: "center", behavior: "smooth" });
+
+  const shrink = text("button", "trailer-shrink", "Smaller");
+  shrink.type = "button";
+  shrink.hidden = true;
+  shrink.addEventListener("click", () => {
+    box.classList.toggle("is-wide");
+    shrink.textContent = box.classList.contains("is-wide") ? "Smaller" : "Wider";
   });
 
   frame.append(play);
@@ -288,6 +303,7 @@ function trailerBox(film) {
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   credit.append(document.createTextNode("On YouTube, from "), link, document.createTextNode("."));
+  credit.append(shrink);
   box.append(credit);
   return box;
 }
