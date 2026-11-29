@@ -1,6 +1,11 @@
 // Behaviour every page shares. Loaded before each page's own script, so keep
 // it in a closure like art.js — the pages share one global scope.
 (function () {
+  // Where the site lives: "" on the local server, "/Screened" on GitHub Pages.
+  // Read off this script's own address, so nothing has to rewrite it, and used
+  // by the pages that build links at run time (profiles, the People page).
+  window.SITE_BASE = new URL(document.currentScript.src).pathname.replace(/\/site\.js$/, "");
+
   // On a phone the tabs are one row that scrolls sideways, so the active tab
   // can start off-screen: "What to watch next" is the last of eight. Bring it
   // into view on load, and again when the front page switches views in place.

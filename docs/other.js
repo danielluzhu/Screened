@@ -23,6 +23,9 @@ function toast(message, kind) {
 
 const TIERS = ["S", "A", "B", "C", "D", "E", "F", "?"];
 
+// The published copy, where friends read and Dan's list can't be added to.
+const READ_ONLY = document.documentElement.dataset.site === "public";
+
 const TIER_MEANING = {
   S: "Evangelize",
   A: "Great film",
@@ -138,6 +141,18 @@ function render(film, data) {
   head.append(body);
   main.append(head);
 
+  if (READ_ONLY) {
+    main.append(text("p", "hint not-listed", "Not in Dan's list."));
+  }
+
+  // Everyone's ratings, from their accounts. This is the whole point of the
+  // page for a film a friend added, and it sits above the filmography.
+  if (window.community?.enabled) {
+    const community = text("section", "community");
+    main.append(community);
+    window.community.mountReviews(community, film, { heading: "Ratings" });
+  }
+
   const note = text("section", "summary");
   note.append(text("h2", null, "Not in your list"));
   note.append(
@@ -154,7 +169,7 @@ function render(film, data) {
   row.append(addControl(film));
   row.append(text("span", "rating-meaning", "Pick a tier to add it — or ? for unrated"));
   note.append(row);
-  main.append(note);
+  if (!READ_ONLY) main.append(note);
 
   // The rest of that director's work, so a filmography can be walked through.
   for (const who of film.directors ?? []) {
@@ -216,7 +231,12 @@ async function init() {
     return;
   }
 
-  const film = otherFilms.find((f) => f.slug === slug);
+  let film = otherFilms.find((f) => f.slug === slug);
+  // Not a director's film: perhaps one a friend added from Wikidata.
+  if (!film && window.community?.enabled) {
+    await window.community.ready;
+    film = (await window.community.catalogFilms([slug]).catch(() => []))[0];
+  }
   if (!film) {
     const main = el("main");
     main.replaceChildren(text("p", "empty", `No film found for "${slug}".`));

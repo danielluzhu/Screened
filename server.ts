@@ -571,6 +571,19 @@ const server = Bun.serve({
       });
     }
 
+    // The People page, and anything else one segment long is a profile: /sam.
+    // profile.html says "no one here goes by that" for a handle that isn't one.
+    if (path === "/people" || path === "/people/") {
+      return new Response(file(join(ROOT, "public", "people.html")), {
+        headers: { "content-type": MIME[".html"], "cache-control": "no-store" },
+      });
+    }
+    if (/^\/[a-z0-9-]+\/?$/i.test(path)) {
+      return new Response(file(join(ROOT, "public", "profile.html")), {
+        headers: { "content-type": MIME[".html"], "cache-control": "no-store" },
+      });
+    }
+
     return new Response("not found", { status: 404 });
   },
 });

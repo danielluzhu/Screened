@@ -85,15 +85,15 @@ ways: `/api/data` becomes `docs/api/data.json`, and every `/film/<slug>` style
 route is written out as a real directory with an `index.html` rather than being
 resolved per request.
 
-Writing to `Favorites.numbers` needs the Python helpers, which only exist
-locally, so `docs/static.js` deals with the write controls — but not uniformly,
-because they aren't the same kind of thing. The **rating control stays**: it is
-how a tier is shown, the scale is worth being able to open and read, and the
-`fetch` guard turns the write into a revert and a toast saying where to make the
-change. The **add and edit forms are hidden**: those are large, and a form that
-can only fail is worse than no form. It hides rather than removes them, since
-`app.js` looks those nodes up by id after its data fetch resolves and a missing
-one throws before the film list ever renders. Edit locally, rebuild, push.
+The published copy is for friends to read, so nothing of Dan's can be changed
+there. Each page is marked `data-site="public"`, and on those pages his notes
+(film notes, the spoiler analysis, a character's "why") are drawn as text with
+no box to type in, and his tiers are plain badges. `docs/static.js` hides the
+add and edit forms and the short-list pins, and refuses any write to the site
+itself; requests to Supabase, for accounts, pass through. It hides rather than
+removes the forms, since `app.js` looks those nodes up by id after its data
+fetch resolves and a missing one throws before the film list ever renders. Edit
+locally, rebuild, push.
 
 The build takes the base path as its one argument (`/Screened` by default);
 pass `/` if the site is served from a domain's root.
@@ -121,6 +121,63 @@ base by prefixing a backslash to it, which is right for `/Screened` but at base
 `/` the base is the empty string, so the slug regex came out matching a literal
 backslash and every detail page failed to find its own slug. The base is escaped
 for a regex literal now, and both bases are checked.
+
+## Accounts
+
+Friends sign in with Google and keep their own list: a tier and a note per
+film, on Dan's scale. Each person has a profile at `/<handle>` laid out like
+the front page, the **People** tab lists everyone, and every film page shows
+everyone's ratings under **Friends' ratings**. Anyone can sign up; anyone,
+signed in or not, can read.
+
+It runs on [Supabase](https://supabase.com) (a hosted Postgres with sign-in
+built in), so the site itself stays static files on Pages. `community.js` talks
+to it from the browser; `supabase/schema.sql` holds the tables and the rules:
+everyone reads everything, a person writes only their own rows, and the owner
+can remove anyone's review. Dan's own ratings and notes are not typed into the
+site — they stay in the sheet, and `scripts/community_sync.py` copies them to
+his profile, so a friend's account can never change them.
+
+A profile is reached without a file per person: Pages serves `404.html` for any
+address it has no file for, and that page is `profile.html`, which reads the
+handle off the address. Films people add from Wikidata are reached the same way
+at `/other/<slug>`. `/dan` goes to the front page, which is Dan's profile.
+
+With `public/community-config.js` blank, none of it runs: no sign-in button, no
+People tab, no ratings section.
+
+### Setting it up
+
+1. Make a free project at supabase.com. In **SQL Editor**, paste
+   `supabase/schema.sql` and run it.
+2. Google sign-in: in Google Cloud Console, **APIs & Services → Credentials →
+   Create credentials → OAuth client ID** (web application), with
+   `https://<project>.supabase.co/auth/v1/callback` as the authorized redirect
+   URI. In Supabase, **Authentication → Sign In / Providers → Google**: turn it
+   on and paste the client ID and secret.
+3. **Authentication → URL Configuration**: Site URL
+   `https://danielluzhu.github.io/Screened/`; redirect URLs
+   `https://danielluzhu.github.io/Screened/**` and `http://localhost:3000/**`.
+4. **Project Settings → API Keys → Legacy API keys**: put the project URL and
+   the `anon` key in `public/community-config.js` (both are public by design),
+   and the URL and `service_role` key in `~/.config/screened/supabase.env` —
+   never in the repo, since that key ignores every rule:
+
+   ```sh
+   SUPABASE_URL=https://<project>.supabase.co
+   SUPABASE_SERVICE_ROLE_KEY=<service_role key>
+   ```
+
+5. Sign in on the site with your own Google account (skip the profile form),
+   then make that account the owner's and copy your list across:
+
+   ```sh
+   python3 scripts/community_sync.py --claim <your google email>
+   python3 scripts/community_sync.py
+   ```
+
+Run `community_sync.py` whenever the site is published, after the rebuild, so
+your profile keeps up with the sheet.
 
 ## Data
 

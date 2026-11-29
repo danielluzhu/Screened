@@ -12,6 +12,11 @@ const TIER_MEANING = {
   "?": "Unrated",
 };
 
+// The published copy (build_static.py marks its pages). Everything there is
+// read by friends, not written: Dan's rating, lists and notes are shown, not
+// offered for editing — those change in the sheet, on the local site.
+const READ_ONLY = document.documentElement.dataset.site === "public";
+
 let toastTimer;
 function toast(message, kind = "info") {
   const node = el("toast");
@@ -54,6 +59,11 @@ async function post(url, body) {
 // poster grid has the same controls, but on a touch screen they only show
 // once switched on, so this page is where a phone switches them.
 function listToggle(film, { field, url, label, on, off }) {
+  if (READ_ONLY) {
+    if (!film[field]) return "";
+    const tag = text("span", "chip-toggle is-on is-static", label);
+    return tag;
+  }
   const button = text("button", "chip-toggle", label);
   button.type = "button";
   const sync = () => {
@@ -319,11 +329,12 @@ function render(film, data) {
 
   // Rating is editable here too, so a critique and its score stay together.
   const rating = text("div", "rating-row");
-  const select = document.createElement("select");
+  const select = document.createElement(READ_ONLY ? "span" : "select");
   select.className = "badge";
   select.dataset.tier = film.tier;
+  if (READ_ONLY) select.textContent = film.tier;
   select.setAttribute("aria-label", `Rating for ${film.title}`);
-  for (const t of TIERS) select.append(new Option(t, t, false, t === film.tier));
+  if (!READ_ONLY) for (const t of TIERS) select.append(new Option(t, t, false, t === film.tier));
   const meaning = text("span", "rating-meaning", TIER_MEANING[film.tier] ?? "");
   select.addEventListener("change", async () => {
     const previous = film.tier;
@@ -370,7 +381,7 @@ function render(film, data) {
   if (preview) main.append(preview);
 
   // Notes: short. Analysis: long, spoilers, folded away again inside.
-  const notesBox = editor({
+  const notesBox = (READ_ONLY ? readNote : editor)({
     cls: "critique inner",
     heading: null,
     rows: 5,
@@ -388,7 +399,7 @@ function render(film, data) {
   if (film.analysis) summary.append(text("span", "spoiler-has", "written"));
   details.append(summary);
   details.append(
-    editor({
+    (READ_ONLY ? readNote : editor)({
       cls: "critique inner",
       heading: null,
       rows: 14,
@@ -399,11 +410,29 @@ function render(film, data) {
     })
   );
 
-  const notes = fold("Dan's notes", "notes", notesBox, details);
+  // On the published copy an empty analysis is left out rather than shown
+  // as a fold with nothing in it.
+  const notes = fold(
+    "Dan's notes",
+    "notes",
+    notesBox,
+    READ_ONLY && !film.analysis ? null : details
+  );
   if (film.critique || film.analysis) {
     notes.firstChild.append(text("span", "spoiler-has", "written"));
   }
   main.append(notes);
+
+  // Everyone else's ratings and notes, from their accounts. Dan's own are
+  // already above, so his row is left out of the list.
+  if (window.community?.enabled) {
+    const community = text("section", "community");
+    main.append(community);
+    window.community.mountReviews(community, film, {
+      heading: "Friends' ratings",
+      skipOwner: true,
+    });
+  }
 
   const overview = fold("Summary", "overview", storyText(film));
   if (overview) main.append(overview);
@@ -623,6 +652,20 @@ function facts(film, data) {
   };
 
   read();
+  return section;
+}
+
+// Dan's notes as text, for the published copy: the same paragraphs the
+// editor would hold, with no box to type in.
+function readNote({ cls, value, field }) {
+  const section = text("section", `${cls} is-read`);
+  if (!value) {
+    section.append(text("p", "hint", field === "analysis" ? "No analysis yet." : "No notes yet."));
+    return section;
+  }
+  for (const para of value.split(/\n{2,}/)) {
+    if (para.trim()) section.append(text("p", "note-text", para.trim()));
+  }
   return section;
 }
 

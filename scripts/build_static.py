@@ -10,8 +10,12 @@ two can be reproduced statically:
   * every slug that exists in data.json gets a real directory with an
     index.html, so Pages answers 200 instead of 404 and no redirect tricks are
     needed,
-  * the write endpoints have nowhere to go, so static.js strips the editing
-    UI and blocks non-GET fetches.
+  * the write endpoints have nowhere to go, so the pages show Dan's notes as
+    text (data-site="public" on each page), and static.js hides or locks the
+    rest of his editing UI and blocks writes to the site itself. Friends'
+    accounts, ratings and notes go to Supabase instead (community.js),
+  * 404.html is the profile page, so /<handle> works without a file per
+    person.
 
 Pages serves the site from /<repo>/ rather than /, so every absolute path in
 the HTML and JS is rewritten to sit under that base.
@@ -54,6 +58,7 @@ STANDALONE = (
     ("franchises", "index.html", "Franchises — Screened"),
     ("characters", "index.html", "Characters — Screened"),
     ("shows", "index.html", "Shows — Screened"),
+    ("people", "people.html", "People — Screened"),
 )
 
 
@@ -94,6 +99,9 @@ def rewrite_js(src: str) -> str:
 
 def rewrite_html(src: str, title: str | None = None) -> str:
     src = re.sub(r'(\b(?:href|src)=")/', rf"\1{BASE}/", src)
+    # Marks the published copy, where the pages show Dan's notes and ratings
+    # as text rather than as editors (film.js, character.js, other.js).
+    src = src.replace('<html lang="en">', '<html lang="en" data-site="public">', 1)
     if title:
         src = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", src, count=1, flags=re.S)
     return src.replace("</body>", f'  <script src="{BASE}/static.js"></script>\n  </body>')
@@ -183,7 +191,11 @@ def main() -> int:
         )
 
     (OUT / "static.js").write_text(STATIC_JS.replace("__BASE__", BASE))
-    (OUT / "404.html").write_text(rewrite_html(NOT_FOUND, "Not found — Screened"))
+    # Pages serves 404.html for any address without a file, which is how
+    # profiles (/sam) and films added from Wikidata (/other/<slug>) are
+    # reached: profile.js reads the address and shows the right one, or says
+    # the page isn't there.
+    (OUT / "404.html").write_text(rewrite_html((PUBLIC / "profile.html").read_text(), "Screened"))
     (OUT / ".nojekyll").write_text("")
 
     total = sum(counts.values()) + len(STANDALONE) + 1
@@ -193,43 +205,31 @@ def main() -> int:
 
 
 STATIC_JS = """\
-// The published site is a read-only mirror: no Bun server, no
-// Favorites.numbers. The rating control stays exactly as it is — it is how a
-// tier is shown, and the scale is worth being able to open and read — but the
-// write behind it cannot land here, so it reverts and says why. The add and
-// edit forms are hidden instead: those are large, and a form that can only fail
-// is worse than no form.
+// The published site: no Bun server and no Favorites.numbers, so nothing of
+// Dan's can be changed here — friends read his ratings and notes, and keep
+// their own through their accounts (community.js), which talk to Supabase.
+//
+// The pages already show Dan's notes as text on this copy; this takes care of
+// the controls they share with the local site: the add and edit forms and the
+// short-list pins are hidden, and his tier pickers become plain badges.
 (() => {
   // Hidden, not removed. app.js finishes wiring these up after its data fetch
   // resolves — which is after this script runs — and setUpAddForm() throws on a
   // missing node, killing init() before it ever renders the film list.
   const style = document.createElement("style");
   style.textContent =
-    ".add-toggle,.add-form,.edit-title,.edit-details" + "{display:none!important}";
+    ".add-toggle,.add-form,.edit-title,.edit-details,select.badge.is-add,.pin:not(.is-on)" +
+    "{display:none!important}" +
+    ".pin{pointer-events:none}" +
+    "select.badge:disabled{opacity:1;cursor:default}";
   (document.head ?? document.documentElement).append(style);
 
-  // Say where the missing controls went, once, on any page that had some. The
-  // pages re-render after their fetch, so this is idempotent and re-applied.
-  const HID =
-    ".add-toggle,.add-form,.edit-title,.edit-details," +
-    // The add picker stays visible, but its write can't land here either.
-    "select.badge.is-add";
-  function note() {
-    if (document.getElementById("static-note")) return;
-    if (!document.querySelector(HID)) return;
-    const host = document.getElementById("main");
-    if (!host) return;
-    const line = document.createElement("p");
-    line.id = "static-note";
-    line.className = "hint static-note";
-    line.textContent =
-      "Read-only copy — adding a film and changing a rating happen on the local site, " +
-      "which writes them back into the spreadsheet.";
-    host.prepend(line);
-  }
-
+  // Dan's tier on each card and film page. A friend's own picker (is-yours)
+  // is left alone.
   const apply = () => {
-    note();
+    for (const select of document.querySelectorAll("select.badge:not(.is-yours):not(:disabled)")) {
+      select.disabled = true;
+    }
   };
 
   // Content renders after fetch, and re-renders on filter changes.
@@ -240,19 +240,18 @@ STATIC_JS = """\
   document.addEventListener("DOMContentLoaded", apply);
   apply();
 
-  // Nothing should be able to POST to an endpoint that isn't there.
+  // Nothing should be able to POST to the local server's endpoints, which
+  // aren't here. Requests elsewhere — Supabase, for accounts — go through.
   const inner = window.fetch;
   window.fetch = (input, init) => {
     const method = String(
       init?.method ?? (input instanceof Request ? input.method : "GET")
     ).toUpperCase();
-    if (method !== "GET" && method !== "HEAD") {
+    const target = new URL(input instanceof Request ? input.url : String(input), location.href);
+    if (target.origin === location.origin && method !== "GET" && method !== "HEAD") {
       return Promise.resolve(
         new Response(
-          JSON.stringify({
-            ok: false,
-            error: "read-only copy, so the change wasn't saved — make it on the local site",
-          }),
+          JSON.stringify({ ok: false, error: "Dan's list can only be changed on his own copy" }),
           { status: 405, headers: { "content-type": "application/json" } }
         )
       );
@@ -261,29 +260,6 @@ STATIC_JS = """\
   };
 })();
 """
-
-NOT_FOUND = """\
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Not found — Screened</title>
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🎬</text></svg>" />
-    <link rel="stylesheet" href="/styles.css" />
-  </head>
-  <body>
-    <header class="masthead">
-      <div class="wrap"><h1>Not found</h1></div>
-    </header>
-    <main class="wrap">
-      <p class="empty">That page isn't part of the published site.</p>
-      <p><a class="back" href="/">← All films</a></p>
-    </main>
-  </body>
-</html>
-"""
-
 
 if __name__ == "__main__":
     raise SystemExit(main())

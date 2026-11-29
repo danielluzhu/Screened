@@ -1,5 +1,8 @@
 const el = (id) => document.getElementById(id);
 
+// The published copy, read by friends: the note is shown, not edited.
+const READ_ONLY = document.documentElement.dataset.site === "public";
+
 let toastTimer;
 function toast(message, kind = "info") {
   const node = el("toast");
@@ -76,6 +79,15 @@ function render(character, data) {
   // Why they matter — saved into the sheet's own "Why" column.
   const section = text("section", "critique");
   section.append(text("h2", null, "Why they're a favourite"));
+  if (READ_ONLY) {
+    if (!character.why) return;
+    section.classList.add("is-read");
+    for (const para of character.why.split(/\n{2,}/)) {
+      if (para.trim()) section.append(text("p", "note-text", para.trim()));
+    }
+    main.append(section);
+    return;
+  }
   const area = document.createElement("textarea");
   area.id = "why-text";
   area.rows = 10;

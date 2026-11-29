@@ -2602,16 +2602,6 @@ a.sug-title:hover {
   color: var(--accent);
 }
 
-/* Only ever present on the published copy, inserted by static.js. */
-.static-note {
-  margin: 0 0 18px;
-  padding: 10px 12px;
-  border: 1px solid transparent;
-  border-left: 2px solid var(--accent);
-  border-radius: var(--r-sm);
-  background: var(--panel);
-}
-
 /* Marks a queue card as a film already on the list, waiting on a rating. */
 .chip-owned {
   padding: 2px 8px;
@@ -2919,5 +2909,441 @@ a.sug-title:hover {
   .tile .badge {
     top: 6px;
     right: 6px;
+  }
+}
+
+/* --- accounts ---------------------------------------------------------------
+   Sign-in in the masthead, the first-sign-in dialog, everyone's ratings on a
+   film, profiles and the People page. All of it is drawn by community.js,
+   profile.js and people.js, and none of it appears until accounts are set up. */
+.account {
+  position: absolute;
+  top: 6px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.account-button,
+.account-out,
+.review-remove,
+.setup-actions button,
+.add-rating button.primary {
+  appearance: none;
+  font: inherit;
+  font-weight: 600;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+}
+
+.account-button {
+  background: var(--panel-2);
+  color: var(--text);
+  border: 1px solid var(--line);
+  padding: 7px 16px;
+  font-size: var(--fs-sm);
+}
+
+.account-button:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.account-me {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  text-decoration: none;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.account-me:hover .account-name {
+  color: var(--accent);
+}
+
+.account-out,
+.review-remove {
+  background: none;
+  border: none;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  padding: 4px 6px;
+}
+
+.account-out:hover,
+.review-remove:hover {
+  color: var(--text);
+}
+
+.avatar {
+  flex: none;
+  border-radius: 50%;
+  object-fit: cover;
+  background: var(--panel-2);
+}
+
+.avatar.is-sm {
+  width: 28px;
+  height: 28px;
+}
+
+.avatar.is-md {
+  width: 44px;
+  height: 44px;
+}
+
+.avatar.is-lg {
+  width: 72px;
+  height: 72px;
+}
+
+.avatar.is-initial {
+  display: inline-grid;
+  place-items: center;
+  color: var(--text);
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.avatar.is-sm.is-initial {
+  font-size: var(--fs-sm);
+}
+
+.avatar.is-lg.is-initial {
+  font-size: var(--fs-xl);
+}
+
+/* First sign-in: name and profile address. */
+dialog.setup {
+  width: min(420px, calc(100vw - 32px));
+  padding: var(--space-6);
+  border: none;
+  border-radius: var(--r-md);
+  background: var(--panel);
+  color: var(--text);
+}
+
+dialog.setup::backdrop {
+  background: rgba(0, 0, 0, 0.65);
+}
+
+.setup-form h2 {
+  margin: 0 0 var(--space-2);
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: var(--fs-xl);
+}
+
+.setup-field {
+  display: grid;
+  gap: 6px;
+  margin-top: var(--space-4);
+  font-size: var(--fs-sm);
+  color: var(--muted);
+}
+
+.setup-field input {
+  background: var(--bg);
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 9px 12px;
+  font: inherit;
+}
+
+.setup-field input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.setup-url {
+  margin: 6px 0 0;
+  font-size: var(--fs-xs);
+}
+
+.setup-error {
+  min-height: 1.2em;
+  margin: var(--space-3) 0 0;
+  color: #e88a80;
+  font-size: var(--fs-sm);
+}
+
+.setup-actions {
+  display: flex;
+  gap: var(--space-3);
+  margin-top: var(--space-3);
+}
+
+.setup-actions button,
+.add-rating button.primary {
+  padding: 9px 20px;
+  border: 1px solid var(--accent);
+  background: var(--accent);
+  color: #14161b;
+}
+
+.setup-actions button.ghost {
+  background: none;
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.setup-actions button[disabled],
+.add-rating button[disabled] {
+  opacity: 0.6;
+  cursor: default;
+}
+
+/* Everyone's ratings on a film page. */
+.community {
+  margin: 28px 0;
+}
+
+.section-count {
+  color: var(--text);
+  letter-spacing: 0;
+}
+
+.your-review {
+  margin-bottom: var(--space-4);
+  color: var(--muted);
+}
+
+.your-review.critique {
+  padding: var(--space-4);
+  border-radius: var(--r-md);
+  background: var(--panel);
+}
+
+.your-review.critique textarea {
+  background: var(--bg);
+}
+
+.your-review-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  margin-bottom: var(--space-3);
+}
+
+.your-review .critique-actions button.ghost {
+  background: none;
+  border-color: var(--line);
+  color: var(--text);
+}
+
+.reviews {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.review {
+  padding: var(--space-4) 0;
+  border-top: 1px solid var(--line);
+}
+
+.review:first-child {
+  border-top: none;
+  padding-top: var(--space-2);
+}
+
+.review-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2) var(--space-3);
+}
+
+.review-who {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.review-who:hover .review-name {
+  color: var(--accent);
+}
+
+.review-name {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.review-meaning {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.review-when {
+  margin-left: auto;
+  color: var(--muted);
+  font-size: var(--fs-xs);
+}
+
+.review-note {
+  margin-top: var(--space-2);
+  padding-left: 36px;
+  max-width: 72ch;
+}
+
+.review-note p,
+.critique.is-read .note-text {
+  margin: 0 0 var(--space-2);
+  line-height: 1.65;
+  white-space: pre-line;
+}
+
+.critique.is-read {
+  max-width: 72ch;
+}
+
+.chip-toggle.is-static {
+  cursor: default;
+}
+
+.not-listed {
+  margin: 0 0 var(--space-4);
+}
+
+/* Profiles. */
+.profile-head {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.profile-who p {
+  margin: 4px 0 0;
+}
+
+.add-rating {
+  margin-bottom: var(--space-6);
+  max-width: 640px;
+}
+
+.add-rating input[type="search"] {
+  width: 100%;
+}
+
+.add-results {
+  list-style: none;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.add-option {
+  appearance: none;
+  width: 100%;
+  text-align: left;
+  background: var(--panel);
+  color: var(--text);
+  border: none;
+  border-radius: var(--r-sm);
+  padding: 10px 12px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.add-option:hover,
+.add-option:focus-visible {
+  background: var(--panel-2);
+}
+
+.add-option.is-lookup {
+  color: var(--accent);
+}
+
+.add-chosen {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: 10px 12px;
+  border-radius: var(--r-sm);
+  background: var(--panel-2);
+}
+
+.add-title {
+  flex: 1;
+  font-weight: 600;
+}
+
+.tile-blank-title {
+  position: absolute;
+  inset: 0 12px 35%;
+  display: grid;
+  place-items: center;
+  text-align: center;
+  font-family: var(--font-display);
+  font-size: var(--fs-xl);
+  line-height: 1.15;
+  color: var(--muted);
+}
+
+/* The People page. */
+.page-lede {
+  margin: var(--space-2) 0 var(--space-4);
+  color: var(--muted);
+}
+
+.people {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: var(--space-3);
+  margin-top: var(--space-4);
+}
+
+.person {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  padding: var(--space-4);
+  border-radius: var(--r-md);
+  background: var(--panel);
+  color: var(--text);
+  text-decoration: none;
+}
+
+.person:hover {
+  background: var(--panel-2);
+}
+
+.person-who {
+  display: grid;
+  gap: 2px;
+  min-width: 0;
+}
+
+.person-name {
+  font-weight: 600;
+}
+
+@media (max-width: 640px) {
+  .account {
+    right: 16px;
+    top: 2px;
+  }
+
+  /* The avatar alone is enough on a phone; the wordmark needs the room. */
+  .account-name {
+    display: none;
+  }
+
+  .review-note {
+    padding-left: 0;
+  }
+
+  .profile-head .avatar.is-lg {
+    width: 56px;
+    height: 56px;
   }
 }
