@@ -18,6 +18,7 @@ import time
 
 import genres as G
 import numbers_io as io
+import set_details
 import wikidata as wd
 
 CACHE = os.path.join(os.path.dirname(os.path.abspath(__file__)), ".wikidata-cache.json")
@@ -327,6 +328,10 @@ def main():
         sys.exit("label lookup failed; rerun to resume from cache")
     save_cache()
 
+    # Films given a year, so their posters and streaming links (keyed by
+    # title|year) can follow them once the sheet is saved.
+    dated = []
+
     def apply(table, rows):
         """Write resolved values; returns per-field counts."""
         years = directors = series = genres = countries = natives = 0
@@ -337,6 +342,7 @@ def main():
             row = rows[i]
             if row[io.COL_YEAR] is None and cand["years"]:
                 table.write(i, io.COL_YEAR, min(cand["years"]))
+                dated.append((title, min(cand["years"])))
                 years += 1
             if cand["directors"] and not row[io.COL_DIRECTOR]:
                 table.write(i, io.COL_DIRECTOR, ", ".join(names[q] for q in cand["directors"]))
@@ -397,7 +403,11 @@ def main():
         for col, name in HEADERS.items():
             if not fresh_table.cell(0, col).value:
                 fresh_table.write(0, col, name)
+        dated.clear()
         apply(fresh_table, fresh_table.rows(values_only=True))
+    for title, year in dated:
+        set_details.rekey_posters(title, None, year)
+        set_details.rekey_streaming(title, None, year)
     print("\nsaved")
 
 
