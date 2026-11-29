@@ -90,9 +90,9 @@ body {
 }
 
 /* Light thrown from a projector, which is the one image the name earns. Sits
-   behind the text, never takes a click, and is skipped on the detail pages
-   where the masthead is only a back link. */
-.masthead-home > .wrap::before {
+   behind the text and never takes a click. The same on every page, so the
+   header doesn't change as you move between them. */
+.masthead > .wrap::before {
   content: "";
   position: absolute;
   top: -300px;
@@ -113,16 +113,6 @@ body {
 /* Above the glow. */
 .masthead > .wrap {
   position: relative;
-}
-
-.eyebrow {
-  margin: 0 0 8px;
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--accent);
-  opacity: 0.85;
 }
 
 .masthead + main {
@@ -191,11 +181,13 @@ h1 {
   margin: 0;
 }
 
+/* The front page's one line of introduction, under the header rather than in
+   it, so the header is identical on every page. */
 .tagline {
-  margin: 12px 0 0;
-  max-width: 46ch;
+  margin: 0 0 20px;
+  max-width: 60ch;
   color: var(--muted);
-  font-size: var(--fs-lg);
+  font-size: var(--fs-md);
   line-height: 1.55;
   text-wrap: pretty;
 }
@@ -319,18 +311,37 @@ select:focus-visible,
   margin-bottom: 28px;
 }
 
-.tier-head {
+/* One section heading for the whole site: small capitals in the muted colour
+   with a rule running out to the edge. The tier groups on the front page and
+   the sections of a film page (Trailer, Dan's notes, Where to watch...) share
+   it, so the two pages read as one design. */
+.tier-head,
+.section-head,
+.trailer h2,
+.streaming h2,
+.related h2,
+.critique h2,
+.director-section h2,
+.fold > summary {
   display: flex;
   align-items: center;
   gap: 10px;
   margin: 0 0 12px;
   font-size: var(--fs-md);
+  font-weight: 700;
   color: var(--muted);
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
 
-.tier-head::after {
+.tier-head::after,
+.section-head::after,
+.trailer h2::after,
+.streaming h2::after,
+.related h2::after,
+.critique h2::after,
+.director-section h2::after,
+.fold > summary::after {
   content: "";
   flex: 1;
   height: 1px;
@@ -1314,11 +1325,6 @@ a.title-text:hover,
   margin-bottom: 28px;
 }
 
-.related h2,
-.critique h2 {
-  font-size: var(--fs-lg);
-  margin: 0 0 10px;
-}
 
 /* Quoted from Wikipedia. Set apart from Dan's notes and Full analysis — a rule down
    the side and a credit underneath — so someone else's words are never mistaken
@@ -1433,10 +1439,6 @@ a.title-text:hover,
   margin-bottom: 28px;
 }
 
-.director-section h2 {
-  font-size: var(--fs-lg);
-  margin: 0 0 10px;
-}
 
 .director-section ol {
   list-style: none;
@@ -1558,15 +1560,16 @@ a.score-card:hover {
 /* The trailer sits under the facts, above the folded sections. Capped well short
    of the wrap: a 16:9 video at full width would tower over the poster beside
    it and turn the page into a video page. */
+/* The section runs full width so its heading rule lines up with the others;
+   the video itself stays at a comfortable size. */
 .trailer {
   margin: 22px 0 28px;
+}
+
+.trailer-frame {
   max-width: 640px;
 }
 
-.trailer h2 {
-  font-size: var(--fs-lg);
-  margin: 0 0 10px;
-}
 
 /* aspect-ratio holds the box at 16:9 before the still or the player has
    loaded, so nothing below it jumps when either arrives. */
@@ -1662,10 +1665,6 @@ a.score-card:hover {
   margin-bottom: 28px;
 }
 
-.streaming h2 {
-  font-size: var(--fs-lg);
-  margin: 0 0 10px;
-}
 
 .services {
   display: flex;
@@ -1942,7 +1941,35 @@ li.gross .seen {
 }
 
 .fold + .fold {
-  margin-top: 12px;
+  margin-top: 16px;
+}
+
+/* A fold is a section heading you can open, not a panel: no fill, the
+   heading's rule instead of a box, and its contents flush with the rest of the
+   page. Full analysis, nested inside Dan's notes, stays a panel — it's the one
+   thing on the page that hides spoilers. */
+.fold {
+  background: none;
+  border-radius: 0;
+  overflow: visible;
+}
+
+.fold > summary {
+  padding: 6px 0;
+  margin: 0;
+}
+
+.fold > summary:hover {
+  background: none;
+  color: var(--text);
+}
+
+.fold > summary:focus-visible {
+  outline-offset: 2px;
+}
+
+.fold > .fold-body {
+  padding: 8px 0 0;
 }
 
 .fold + :not(.fold) {
@@ -2777,10 +2804,6 @@ a.sug-title:hover {
 
   .masthead {
     padding-top: 20px;
-  }
-
-  .tagline {
-    font-size: var(--fs-md);
   }
 
   .tabs {
