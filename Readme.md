@@ -88,12 +88,18 @@ resolved per request.
 The published copy is for friends to read, so nothing of Dan's can be changed
 there. Each page is marked `data-site="public"`, and on those pages his notes
 (film notes, the spoiler analysis, a character's "why") are drawn as text with
-no box to type in, and his tiers are plain badges. `docs/static.js` hides the
-add and edit forms and the short-list pins, and refuses any write to the site
-itself; requests to Supabase, for accounts, pass through. It hides rather than
-removes the forms, since `app.js` looks those nodes up by id after its data
-fetch resolves and a missing one throws before the film list ever renders. Edit
-locally, rebuild, push.
+no box to type in, and his tiers are plain badges. `public/static.js` hides
+the add and edit forms and the short-list and watching marks, and refuses any
+write to the site itself; requests to Supabase, for accounts, pass through. It
+hides rather than removes the forms, since `app.js` looks those nodes up by id
+after its data fetch resolves and a missing one throws before the film list
+ever renders. Edit locally, rebuild, push.
+
+With accounts on, the local server is locked the same way unless Dan is signed
+in: `community.js` marks the page `data-site="public"` and loads `static.js`
+before the page scripts run. It guesses from Supabase's saved session and the
+owner id it remembered last time, and reloads once if the guess was wrong, so
+the first sign-in on a browser takes a reload to bring the editors up.
 
 The build takes the base path as its one argument (`/Screened` by default);
 pass `/` if the site is served from a domain's root.

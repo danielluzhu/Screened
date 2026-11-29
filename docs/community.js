@@ -14,6 +14,62 @@
   const BASE = window.SITE_BASE ?? "";
   const enabled = Boolean(CONFIG.url && CONFIG.anonKey);
 
+  // The local site can change Dan's list, so with accounts on it's locked like
+  // the published one unless Dan is signed in. The page scripts decide whether
+  // to show editors as they load, before Supabase can say who's signed in, so
+  // this guesses from what Supabase keeps in localStorage — the session's user
+  // against the owner id saved last time — and reloads if the guess was wrong.
+  const LOCAL = document.documentElement.dataset.site !== "public";
+  const OWNER_KEY = "screened-owner-id";
+  const SESSION_KEY = enabled ? `sb-${new URL(CONFIG.url).hostname.split(".")[0]}-auth-token` : "";
+  const stored = (key) => {
+    try {
+      return localStorage.getItem(key);
+    } catch {
+      return null;
+    }
+  };
+  const unlocked = (() => {
+    if (!LOCAL || !enabled) return LOCAL;
+    try {
+      const owner = stored(OWNER_KEY);
+      return Boolean(owner) && JSON.parse(stored(SESSION_KEY))?.user?.id === owner;
+    } catch {
+      return false;
+    }
+  })();
+  if (LOCAL && !unlocked) {
+    document.documentElement.dataset.site = "public";
+    const script = document.createElement("script");
+    script.src = `${BASE}/static.js`;
+    document.head.append(script);
+  }
+
+  // Once the real answer is in: remember Dan's id, and reload if the page was
+  // built for the wrong person — on the first sign-in, or after signing out.
+  function checkLock() {
+    if (!LOCAL || !enabled) return;
+    const owner = state.profile?.is_owner ? state.profile.id : null;
+    try {
+      if (owner) localStorage.setItem(OWNER_KEY, owner);
+    } catch {}
+    if (Boolean(owner) === unlocked) {
+      try {
+        sessionStorage.removeItem("screened-relocked");
+      } catch {}
+      return;
+    }
+    // Once per page: if the guess somehow keeps coming out wrong, stay locked
+    // rather than reload forever.
+    try {
+      if (sessionStorage.getItem("screened-relocked") === location.href) return;
+      sessionStorage.setItem("screened-relocked", location.href);
+    } catch {
+      return;
+    }
+    location.reload();
+  }
+
   // The site's scale, minus "?" — a friend's rating is a rating or nothing.
   const TIERS = ["S", "A", "B", "C", "D", "E", "F"];
   const MEANING = {
@@ -128,6 +184,7 @@
       setTimeout(async () => {
         state.session = session;
         state.profile = session ? await loadProfile(sb, session.user).catch(() => null) : null;
+        checkLock();
         emit();
       });
     });
@@ -135,10 +192,12 @@
   }
 
   const ready = enabled
-    ? start().catch((err) => {
-        console.warn("accounts unavailable:", err);
-        return null;
-      })
+    ? start()
+        .then((st) => (checkLock(), st))
+        .catch((err) => {
+          console.warn("accounts unavailable:", err);
+          return null;
+        })
     : Promise.resolve(null);
 
   async function signIn() {
