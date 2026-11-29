@@ -5,6 +5,10 @@
   // Read off this script's own address, so nothing has to rewrite it, and used
   // by the pages that build links at run time (profiles, the People page).
   window.SITE_BASE = new URL(document.currentScript.src).pathname.replace(/\/site\.js$/, "");
+  // "?v=…" on the published copy, where build_static.py stamps every script
+  // with the build it belongs to; empty locally. Scripts loaded at run time
+  // carry it too, so a page never mixes files from two publishes.
+  window.SITE_VERSION = new URL(document.currentScript.src).search;
 
   // On a phone the tabs are one row that scrolls sideways, so the active tab
   // can start off-screen: "What to watch next" is the last of eight. Bring it

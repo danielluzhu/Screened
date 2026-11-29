@@ -145,7 +145,7 @@ function render(film, data) {
   if (window.community?.enabled) {
     const like = text("div", "film-like-box is-row");
     main.append(like);
-    window.community.mountFilmLike(like, film);
+    window.community.mountFilmLike?.(like, film);
   }
 
   if (READ_ONLY) {
@@ -158,7 +158,7 @@ function render(film, data) {
   if (window.community?.enabled) {
     const community = text("section", "community");
     main.append(community);
-    window.community.mountReviews(community, film, { heading: "Ratings and notes" });
+    window.community.mountReviews?.(community, film, { heading: "Ratings and notes" });
   }
 
   const note = text("section", "summary");
@@ -230,7 +230,7 @@ async function init() {
   // it. They're separate files so every other page skips the second.
   let data, otherFilms;
   try {
-    const [a, b] = await Promise.all([fetch("/Screened/api/data.json"), fetch("/Screened/api/other-films.json")]);
+    const [a, b] = await Promise.all([fetch("/Screened/api/data.json?v=c08f41f72a"), fetch("/Screened/api/other-films.json")]);
     if (!a.ok) throw new Error(`HTTP ${a.status}`);
     if (!b.ok) throw new Error(`HTTP ${b.status}`);
     [data, otherFilms] = await Promise.all([a.json(), b.json()]);

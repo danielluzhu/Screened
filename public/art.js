@@ -67,18 +67,33 @@
     return slot * (window.devicePixelRatio || 1) > thumb;
   }
 
-  // Fetch the original, then point the element at it. Assigning src only once
-  // the preload has finished means the browser already holds a decoded copy, so
-  // the swap paints in the same frame instead of blanking the slot first.
+  // Posters upgrade to thumbs.py's full-size WebP of the original, a quarter
+  // of the weight; other sets, and a poster without one yet, to the original.
+  function fullUrl(url) {
+    return setOf(url) === "posters"
+      ? url.replace(/^(.*)\/posters\/([^/]+)$/, (_, base, file) => `${base}/thumbs/posters-full/${file}.webp`)
+      : url;
+  }
+
+  // Fetch the full image, then point the element at it. Assigning src only
+  // once the preload has finished means the browser already holds a decoded
+  // copy, so the swap paints in the same frame instead of blanking the slot.
   function upgrade(img, url) {
     if (img.dataset.full !== url) return;
     delete img.dataset.full;
     const full = new Image();
     if (img.fetchPriority) full.fetchPriority = img.fetchPriority;
     full.addEventListener("load", () => {
-      img.src = url;
+      img.src = full.src;
     });
-    full.src = url;
+    full.addEventListener(
+      "error",
+      () => {
+        if (full.src !== new URL(url, location.href).href) full.src = url;
+      },
+      { once: true }
+    );
+    full.src = fullUrl(url);
   }
 
   function settle(img, url) {

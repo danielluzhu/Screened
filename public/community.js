@@ -41,7 +41,7 @@
   if (LOCAL && !unlocked) {
     document.documentElement.dataset.site = "public";
     const script = document.createElement("script");
-    script.src = `${BASE}/static.js`;
+    script.src = `${BASE}/static.js${window.SITE_VERSION ?? ""}`;
     document.head.append(script);
   }
 

@@ -145,7 +145,7 @@ function render(film, data) {
   if (window.community?.enabled) {
     const like = text("div", "film-like-box is-row");
     main.append(like);
-    window.community.mountFilmLike(like, film);
+    window.community.mountFilmLike?.(like, film);
   }
 
   if (READ_ONLY) {
@@ -158,7 +158,7 @@ function render(film, data) {
   if (window.community?.enabled) {
     const community = text("section", "community");
     main.append(community);
-    window.community.mountReviews(community, film, { heading: "Ratings and notes" });
+    window.community.mountReviews?.(community, film, { heading: "Ratings and notes" });
   }
 
   const note = text("section", "summary");

@@ -26,6 +26,7 @@ directly, so a push to main is the whole deploy.
     python3 scripts/build_static.py [base-path]     # default /Screened
 """
 
+import hashlib
 import json
 import os
 import re
@@ -63,10 +64,26 @@ STANDALONE = (
 )
 
 
+# A hash of everything the pages run on, stamped onto every script, stylesheet
+# and the data file as ?v=. Pages tells browsers to keep each file for ten
+# minutes, and it keeps them separately: after a publish a visitor could run
+# the new film.js against the old community.js and get a page that never
+# finishes loading. With the stamp, a page asks for its own build's files.
+VERSION = ""
+
+
+def build_version() -> str:
+    digest = hashlib.sha1()
+    for path in sorted(PUBLIC.glob("*.js")) + sorted(PUBLIC.glob("*.css")) + [ROOT / "data.json"]:
+        digest.update(path.name.encode())
+        digest.update(path.read_bytes())
+    return digest.hexdigest()[:10]
+
+
 def rewrite_js(src: str) -> str:
     # The one read endpoint becomes a file. Do this before the general pass so
     # the extensionless /api/data never reaches it.
-    src = src.replace('"/api/data"', f'"{BASE}/api/data.json"')
+    src = src.replace('"/api/data"', f'"{BASE}/api/data.json?v={VERSION}"')
 
     # Absolute references — "/posters/x.jpg", `/film/${slug}`, "/api/rating".
     names = "|".join(ROUTES + ASSETS + ("api",))
@@ -100,12 +117,17 @@ def rewrite_js(src: str) -> str:
 
 def rewrite_html(src: str, title: str | None = None) -> str:
     src = re.sub(r'(\b(?:href|src)=")/', rf"\1{BASE}/", src)
+    src = re.sub(
+        rf'(\b(?:href|src)="{re.escape(BASE)}/[\w.-]+\.(?:js|css))"', rf'\1?v={VERSION}"', src
+    )
     # Marks the published copy, where the pages show Dan's notes and ratings
     # as text rather than as editors (film.js, character.js, other.js).
     src = src.replace('<html lang="en">', '<html lang="en" data-site="public">', 1)
     if title:
         src = re.sub(r"<title>.*?</title>", f"<title>{esc(title)}</title>", src, count=1, flags=re.S)
-    return src.replace("</body>", f'  <script src="{BASE}/static.js"></script>\n  </body>')
+    return src.replace(
+        "</body>", f'  <script src="{BASE}/static.js?v={VERSION}"></script>\n  </body>'
+    )
 
 
 def esc(s: str) -> str:
@@ -120,6 +142,9 @@ def main() -> int:
     # do, and a no-op without Pillow — the pages fall back to the originals.
     print("thumbnails:")
     thumbs.refresh_all()
+
+    global VERSION
+    VERSION = build_version()
 
     if OUT.exists():
         shutil.rmtree(OUT)

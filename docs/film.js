@@ -386,7 +386,7 @@ function render(film, data) {
   if (window.community?.enabled) {
     const like = text("span", "film-like-box");
     rating.append(like);
-    window.community.mountFilmLike(like, film);
+    window.community.mountFilmLike?.(like, film);
   }
   heading.append(rating);
 
@@ -397,8 +397,9 @@ function render(film, data) {
   hero.append(head);
   main.append(hero);
 
-  // Trailer open; then Dan's notes, Summary and Reception folded shut, so the
-  // page opens on the film itself and the reading is there when wanted.
+  // Trailer and Dan's notes open; Summary and Reception folded shut, so the
+  // page opens on the film and his take on it, and the rest is there when
+  // wanted.
   const preview = trailerBox(film);
   if (preview) main.append(preview);
 
@@ -444,14 +445,19 @@ function render(film, data) {
   if (notes && (film.critique || film.analysis)) {
     notes.firstChild.append(text("span", "spoiler-has", "written"));
   }
-  if (notes) main.append(notes);
+  // Open from the start: the notes are what the page is for. The analysis
+  // inside stays folded, for its spoilers.
+  if (notes) {
+    notes.open = true;
+    main.append(notes);
+  }
 
   // Everyone else's ratings and notes, from their accounts or anonymous.
   // Dan's own are already above, so his row is left out of the list.
   if (window.community?.enabled) {
     const community = text("section", "community");
     main.append(community);
-    window.community.mountReviews(community, film, {
+    window.community.mountReviews?.(community, film, {
       heading: "Everyone else",
       skipOwner: true,
       ownerThread,
@@ -655,7 +661,7 @@ function facts(film, data) {
   const finish = async (result) => {
     if (!result) return read();
     try {
-      const res = await fetch("/Screened/api/data.json");
+      const res = await fetch("/Screened/api/data.json?v=c08f41f72a");
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const fresh = await res.json();
       LOGOS = fresh.serviceLogos ?? {};
@@ -808,7 +814,7 @@ async function init() {
   try {
     // Asked for together: the detail file doesn't depend on the index, so
     // waiting for one before starting the other would cost a round trip.
-    const [res, loaded] = await Promise.all([fetch("/Screened/api/data.json"), loadDetail(slug)]);
+    const [res, loaded] = await Promise.all([fetch("/Screened/api/data.json?v=c08f41f72a"), loadDetail(slug)]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
     LOGOS = data.serviceLogos ?? {};

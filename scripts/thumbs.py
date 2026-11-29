@@ -30,8 +30,9 @@ slow the first paint to save a request the page is already making lazily.
 The other three sets do cover their largest slot, so art.js leaves them alone
 and they are still loaded exactly once.
 
-Originals stay untouched and are what art.js upgrades to, and what the fallback
-loads. Keeping them matters twice over: they are the source these are rebuilt
+posters-full is the same posters at their own size, re-encoded as WebP, and is
+what art.js upgrades a poster to. Originals stay untouched and are what the
+fallback loads. Keeping them matters twice over: they are the source these are rebuilt
 from, and a newly added image works before this has run again.
 
 An image smaller than its target is copied across rather than blown up.
@@ -55,7 +56,14 @@ SETS = {
     "portraits": 176,
     "characters": 480,
     "shows": 600,
+    # The poster at its own size, as WebP: what art.js upgrades the placeholder
+    # to. The originals are JPEGs and PNGs, some of them 230KB for a 256px
+    # poster; as WebP the whole set is about a quarter of the weight.
+    "posters-full": None,
 }
+
+# Sets built from another set's originals.
+SOURCES = {"posters-full": "posters"}
 
 QUALITY = 80
 
@@ -78,7 +86,7 @@ def _build(src, dst, width):
         # WebP wants one of the first two, and alpha is never meaningful on a
         # poster or a portrait, so flatten everything.
         im = im.convert("RGB")
-        if im.width > width:
+        if width and im.width > width:
             im = im.resize((width, round(im.height * width / im.width)), Image.LANCZOS)
         im.save(dst, "WEBP", quality=QUALITY, method=6)
 
@@ -98,7 +106,7 @@ def refresh(name, force=False, prune=False, quiet=False):
             print("  thumbs: Pillow not installed, skipping (pages use full images)")
         return 0, 0, 0
 
-    src_dir = os.path.join(PUBLIC, name)
+    src_dir = os.path.join(PUBLIC, SOURCES.get(name, name))
     if not os.path.isdir(src_dir):
         return 0, 0, 0
     dst_dir = os.path.join(THUMBS, name)

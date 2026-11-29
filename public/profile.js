@@ -333,7 +333,7 @@
     // A film added from Wikidata has no page of its own on GitHub Pages.
     if (rest.startsWith("other/")) {
       const script = document.createElement("script");
-      script.src = `${BASE}/other.js`;
+      script.src = `${BASE}/other.js${window.SITE_VERSION ?? ""}`;
       document.body.append(script);
       return;
     }

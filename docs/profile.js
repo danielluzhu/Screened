@@ -39,7 +39,7 @@
   // Everything a rating could point at: Dan's list, the directors' other films,
   // and films people have added. Keyed by slug.
   async function loadCatalog() {
-    const [a, b] = await Promise.all([fetch("/Screened/api/data.json"), fetch("/Screened/api/other-films.json")]);
+    const [a, b] = await Promise.all([fetch("/Screened/api/data.json?v=c08f41f72a"), fetch("/Screened/api/other-films.json")]);
     if (!a.ok) throw new Error(`HTTP ${a.status}`);
     const data = await a.json();
     const others = b.ok ? await b.json() : [];
@@ -333,7 +333,7 @@
     // A film added from Wikidata has no page of its own on GitHub Pages.
     if (rest.startsWith("other/")) {
       const script = document.createElement("script");
-      script.src = `${BASE}/other.js`;
+      script.src = `${BASE}/other.js${window.SITE_VERSION ?? ""}`;
       document.body.append(script);
       return;
     }
