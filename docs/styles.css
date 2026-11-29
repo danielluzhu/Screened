@@ -3204,6 +3204,38 @@ dialog.setup::backdrop {
   max-width: 72ch;
 }
 
+/* Dan's notes on the published copy: a comment, set like a friend's review
+   but on a panel, with the analysis folded in under the notes. */
+.dan-comment {
+  max-width: 72ch;
+  padding: var(--space-4);
+  border-radius: var(--r-md);
+  background: var(--panel);
+}
+
+.dan-comment .review-note {
+  margin-top: var(--space-3);
+}
+
+.dan-comment .review-note p:last-child {
+  margin-bottom: 0;
+}
+
+.dan-comment .spoilers {
+  margin: var(--space-4) 0 0 36px;
+  background: var(--panel-2);
+}
+
+.dan-comment .spoilers > summary:hover {
+  background: var(--line);
+}
+
+@media (max-width: 640px) {
+  .dan-comment .spoilers {
+    margin-left: 0;
+  }
+}
+
 .chip-toggle.is-static {
   cursor: default;
 }

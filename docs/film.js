@@ -410,18 +410,17 @@ function render(film, data) {
     })
   );
 
-  // On the published copy an empty analysis is left out rather than shown
-  // as a fold with nothing in it.
-  const notes = fold(
-    "Dan's notes",
-    "notes",
-    notesBox,
-    READ_ONLY && !film.analysis ? null : details
-  );
-  if (film.critique || film.analysis) {
+  // On the published copy Dan's notes are a comment that can't be edited,
+  // and a film he hasn't written about has no notes section at all.
+  const notes = READ_ONLY
+    ? film.critique || film.analysis
+      ? fold("Dan's notes", "notes", danComment(film, film.analysis ? details : null))
+      : null
+    : fold("Dan's notes", "notes", notesBox, details);
+  if (notes && (film.critique || film.analysis)) {
     notes.firstChild.append(text("span", "spoiler-has", "written"));
   }
-  main.append(notes);
+  if (notes) main.append(notes);
 
   // Everyone else's ratings and notes, from their accounts. Dan's own are
   // already above, so his row is left out of the list.
@@ -667,6 +666,44 @@ function readNote({ cls, value, field }) {
     if (para.trim()) section.append(text("p", "note-text", para.trim()));
   }
   return section;
+}
+
+// Dan's notes on the published copy, set like a friend's review: who wrote
+// it and the rating, then the notes, with the analysis folded inside.
+function danComment(film, analysis) {
+  const card = text("article", "dan-comment");
+  const top = text("div", "review-top");
+  const who = text("a", "review-who");
+  who.href = "/Screened/";
+  const owner = { name: "Dan" };
+  let face = window.community?.avatar(owner) ?? text("span", "avatar is-sm is-initial", "D");
+  who.append(face, text("span", "review-name", "Dan"));
+  const badge = text("span", "badge", film.tier);
+  badge.dataset.tier = film.tier;
+  top.append(who, badge, text("span", "review-meaning", TIER_MEANING[film.tier] ?? ""));
+  card.append(top);
+
+  if (film.critique) {
+    const body = text("div", "review-note");
+    for (const para of film.critique.split(/\n{2,}/)) {
+      if (para.trim()) body.append(text("p", null, para.trim()));
+    }
+    card.append(body);
+  }
+  if (analysis) card.append(analysis);
+
+  // His Google picture, once accounts are on and he has signed in.
+  if (window.community?.enabled)
+    window.community
+      .profileByHandle("dan")
+        .then((p) => {
+        if (!p?.avatar_url) return;
+        const img = window.community.avatar(p);
+        face.replaceWith(img);
+        face = img;
+      })
+      .catch(() => {});
+  return card;
 }
 
 // One editor, used for both the open notes and the hidden analysis.
