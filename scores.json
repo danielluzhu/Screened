@@ -62,6 +62,21 @@
       "url": "https://www.rottentomatoes.com/m/3_idiots"
     }
   },
+  "96 minutes|2025": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt34381460",
+      "score": 5.8,
+      "url": "https://www.imdb.com/title/tt34381460/",
+      "votes": 1872
+    },
+    "letterboxd": {
+      "id": "96-minutes-2025",
+      "score": 2.84,
+      "url": "https://letterboxd.com/film/96-minutes-2025/",
+      "votes": 6980
+    }
+  },
   "A Sun|2019": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -209,6 +224,21 @@
       "url": "https://www.rottentomatoes.com/m/avengers_infinity_war"
     }
   },
+  "Backrooms|2026": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt26657236",
+      "score": 6.7,
+      "url": "https://www.imdb.com/title/tt26657236/",
+      "votes": 257503
+    },
+    "letterboxd": {
+      "id": "backrooms-2026",
+      "score": 3.29,
+      "url": "https://letterboxd.com/film/backrooms-2026/",
+      "votes": 3586404
+    }
+  },
   "Ballerina|2023": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -291,6 +321,21 @@
       "critics": 97,
       "id": "m/blackberry",
       "url": "https://www.rottentomatoes.com/m/blackberry"
+    }
+  },
+  "Blackberry|2023": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt21867434",
+      "score": 7.3,
+      "url": "https://www.imdb.com/title/tt21867434/",
+      "votes": 74599
+    },
+    "letterboxd": {
+      "id": "blackberry-2023",
+      "score": 3.77,
+      "url": "https://letterboxd.com/film/blackberry-2023/",
+      "votes": 301609
     }
   },
   "Borat|2006": {
@@ -386,6 +431,21 @@
       "url": "https://www.rottentomatoes.com/m/concrete_utopia"
     }
   },
+  "Crazy Rich Asians|2018": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt3104988",
+      "score": 6.9,
+      "url": "https://www.imdb.com/title/tt3104988/",
+      "votes": 213991
+    },
+    "letterboxd": {
+      "id": "crazy-rich-asians",
+      "score": 3.54,
+      "url": "https://letterboxd.com/film/crazy-rich-asians/",
+      "votes": 1114585
+    }
+  },
   "Creed 3|": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -407,6 +467,21 @@
       "url": "https://www.rottentomatoes.com/m/creed_iii"
     }
   },
+  "Creed 3|2023": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt11145118",
+      "score": 6.7,
+      "url": "https://www.imdb.com/title/tt11145118/",
+      "votes": 112670
+    },
+    "letterboxd": {
+      "id": "creed-iii",
+      "score": 3.44,
+      "url": "https://letterboxd.com/film/creed-iii/",
+      "votes": 494516
+    }
+  },
   "Creed|": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -426,6 +501,21 @@
       "critics": 95,
       "id": "m/creed_2015",
       "url": "https://www.rottentomatoes.com/m/creed_2015"
+    }
+  },
+  "Creed|2015": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt3076658",
+      "score": 7.6,
+      "url": "https://www.imdb.com/title/tt3076658/",
+      "votes": 342710
+    },
+    "letterboxd": {
+      "id": "creed",
+      "score": 3.83,
+      "url": "https://letterboxd.com/film/creed/",
+      "votes": 867482
     }
   },
   "Dawn of the Planet of the Apes|2014": {
@@ -491,6 +581,21 @@
       "url": "https://www.rottentomatoes.com/m/dear_ex"
     }
   },
+  "Dear Ex|2018": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt8443704",
+      "score": 7.3,
+      "url": "https://www.imdb.com/title/tt8443704/",
+      "votes": 8238
+    },
+    "letterboxd": {
+      "id": "dear-ex",
+      "score": 3.89,
+      "url": "https://letterboxd.com/film/dear-ex/",
+      "votes": 38396
+    }
+  },
   "Dear You|2026": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -510,6 +615,21 @@
       "critics": 91,
       "id": "m/dear_you",
       "url": "https://www.rottentomatoes.com/m/dear_you"
+    }
+  },
+  "Decision to Leave|2022": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt12477480",
+      "score": 7.2,
+      "url": "https://www.imdb.com/title/tt12477480/",
+      "votes": 72378
+    },
+    "letterboxd": {
+      "id": "decision-to-leave",
+      "score": 4.0,
+      "url": "https://letterboxd.com/film/decision-to-leave/",
+      "votes": 435545
     }
   },
   "Demon Slayer: Kimetsu no Yaiba – Infinity Castle|2025": {
@@ -596,6 +716,21 @@
       "url": "https://www.rottentomatoes.com/m/legend_of_drunken_master"
     }
   },
+  "Drunken Master|1978": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt0080179",
+      "score": 7.4,
+      "url": "https://www.imdb.com/title/tt0080179/",
+      "votes": 48764
+    },
+    "letterboxd": {
+      "id": "drunken-master",
+      "score": 3.81,
+      "url": "https://letterboxd.com/film/drunken-master/",
+      "votes": 70410
+    }
+  },
   "Dune: Part Two|2024": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -659,6 +794,21 @@
       "url": "https://www.rottentomatoes.com/m/eat_drink_man_woman"
     }
   },
+  "Evil Unbound|2025": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt33028976",
+      "score": 3.3,
+      "url": "https://www.imdb.com/title/tt33028976/",
+      "votes": 1806
+    },
+    "letterboxd": {
+      "id": "731-evil-unbound",
+      "score": 2.53,
+      "url": "https://letterboxd.com/film/731-evil-unbound/",
+      "votes": 1088
+    }
+  },
   "Fearless|2006": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -701,6 +851,21 @@
       "url": "https://www.rottentomatoes.com/m/finding_nemo"
     }
   },
+  "Flash Point|2007": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt0992911",
+      "score": 6.7,
+      "url": "https://www.imdb.com/title/tt0992911/",
+      "votes": 14773
+    },
+    "letterboxd": {
+      "id": "flash-point",
+      "score": 3.38,
+      "url": "https://letterboxd.com/film/flash-point/",
+      "votes": 8049
+    }
+  },
   "Forrest Gump|1994": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -741,6 +906,21 @@
       "critics": 95,
       "id": "m/full_river_red",
       "url": "https://www.rottentomatoes.com/m/full_river_red"
+    }
+  },
+  "Grave of the Fireflies|1988": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt0095327",
+      "score": 8.5,
+      "url": "https://www.imdb.com/title/tt0095327/",
+      "votes": 402386
+    },
+    "letterboxd": {
+      "id": "grave-of-the-fireflies",
+      "score": 4.48,
+      "url": "https://letterboxd.com/film/grave-of-the-fireflies/",
+      "votes": 1453787
     }
   },
   "Hard Boiled|1992": {
@@ -806,6 +986,21 @@
       "url": "https://www.rottentomatoes.com/m/harold_and_kumar_go_to_white_castle"
     }
   },
+  "Her Story|2024": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt31807233",
+      "score": 7.5,
+      "url": "https://www.imdb.com/title/tt31807233/",
+      "votes": 2661
+    },
+    "letterboxd": {
+      "id": "her-story-2024",
+      "score": 3.92,
+      "url": "https://letterboxd.com/film/her-story-2024/",
+      "votes": 6960
+    }
+  },
   "Hero|2002": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -846,6 +1041,36 @@
       "critics": null,
       "id": "m/hi_mom_2021",
       "url": "https://www.rottentomatoes.com/m/hi_mom_2021"
+    }
+  },
+  "Hope|2026": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt27369017",
+      "score": 6.5,
+      "url": "https://www.imdb.com/title/tt27369017/",
+      "votes": 37584
+    },
+    "letterboxd": {
+      "id": "hope-2026",
+      "score": 3.14,
+      "url": "https://letterboxd.com/film/hope-2026/",
+      "votes": 288947
+    }
+  },
+  "How to make millions before grandma dies|2024": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt31392609",
+      "score": 7.9,
+      "url": "https://www.imdb.com/title/tt31392609/",
+      "votes": 23984
+    },
+    "letterboxd": {
+      "id": "how-to-make-millions-before-grandma-dies",
+      "score": 4.37,
+      "url": "https://letterboxd.com/film/how-to-make-millions-before-grandma-dies/",
+      "votes": 312240
     }
   },
   "In the Mood for Love|2000": {
@@ -1487,6 +1712,21 @@
       "url": "https://www.rottentomatoes.com/m/parasite_2019"
     }
   },
+  "Passengers|2016": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt1355644",
+      "score": 7.0,
+      "url": "https://www.imdb.com/title/tt1355644/",
+      "votes": 509078
+    },
+    "letterboxd": {
+      "id": "passengers-2016",
+      "score": 2.94,
+      "url": "https://letterboxd.com/film/passengers-2016/",
+      "votes": 782221
+    }
+  },
   "Past Lives|2023": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -1613,6 +1853,21 @@
       "url": "https://www.rottentomatoes.com/m/project_hail_mary"
     }
   },
+  "Project Hail Mary|2026": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt12042730",
+      "score": 8.2,
+      "url": "https://www.imdb.com/title/tt12042730/",
+      "votes": 612354
+    },
+    "letterboxd": {
+      "id": "project-hail-mary",
+      "score": 4.31,
+      "url": "https://letterboxd.com/film/project-hail-mary/",
+      "votes": 4851324
+    }
+  },
   "Rise of the Planet of the Apes|2011": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -1632,6 +1887,21 @@
       "critics": 82,
       "id": "m/rise_of_the_planet_of_the_apes",
       "url": "https://www.rottentomatoes.com/m/rise_of_the_planet_of_the_apes"
+    }
+  },
+  "SPL Sha Po Lang|2005": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt0478024",
+      "score": 6.9,
+      "url": "https://www.imdb.com/title/tt0478024/",
+      "votes": 14133
+    },
+    "letterboxd": {
+      "id": "spl-kill-zone",
+      "score": 3.48,
+      "url": "https://letterboxd.com/film/spl-kill-zone/",
+      "votes": 9718
     }
   },
   "Searching|2018": {
@@ -1994,6 +2264,21 @@
       "votes": 22076
     }
   },
+  "The Lychee Road|2025": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt34388866",
+      "score": 6.8,
+      "url": "https://www.imdb.com/title/tt34388866/",
+      "votes": 2031
+    },
+    "letterboxd": {
+      "id": "the-lychee-road",
+      "score": 3.47,
+      "url": "https://letterboxd.com/film/the-lychee-road/",
+      "votes": 2855
+    }
+  },
   "The Odyssey|2026": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -2013,6 +2298,21 @@
       "critics": 94,
       "id": "m/the_odyssey_2026",
       "url": "https://www.rottentomatoes.com/m/the_odyssey_2026"
+    }
+  },
+  "The Substance|2024": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt17526714",
+      "score": 7.2,
+      "url": "https://www.imdb.com/title/tt17526714/",
+      "votes": 477723
+    },
+    "letterboxd": {
+      "id": "the-substance",
+      "score": 3.72,
+      "url": "https://letterboxd.com/film/the-substance/",
+      "votes": 4029572
     }
   },
   "The Wandering Earth|2019": {
@@ -2076,6 +2376,21 @@
       "critics": 63,
       "id": "m/those_who_wish_me_dead",
       "url": "https://www.rottentomatoes.com/m/those_who_wish_me_dead"
+    }
+  },
+  "Those who wish me dead|2020": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt3215824",
+      "score": 6.0,
+      "url": "https://www.imdb.com/title/tt3215824/",
+      "votes": 84196
+    },
+    "letterboxd": {
+      "id": "those-who-wish-me-dead",
+      "score": 2.75,
+      "url": "https://letterboxd.com/film/those-who-wish-me-dead/",
+      "votes": 101330
     }
   },
   "Time Still Turns the Pages|2023": {
@@ -2241,6 +2556,21 @@
       "critics": 83,
       "id": "m/the_wandering_earth_ii",
       "url": "https://www.rottentomatoes.com/m/the_wandering_earth_ii"
+    }
+  },
+  "Wandering Earth 2|2023": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt13539646",
+      "score": 6.6,
+      "url": "https://www.imdb.com/title/tt13539646/",
+      "votes": 16897
+    },
+    "letterboxd": {
+      "id": "the-wandering-earth-ii",
+      "score": 3.27,
+      "url": "https://letterboxd.com/film/the-wandering-earth-ii/",
+      "votes": 9190
     }
   },
   "War for the Planet of the Apes|2017": {
@@ -2426,6 +2756,45 @@
       "url": "https://www.rottentomatoes.com/m/zootopia"
     }
   },
+  "article 20|2024": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt28258332",
+      "score": 6.9,
+      "url": "https://www.imdb.com/title/tt28258332/",
+      "votes": 1634
+    },
+    "letterboxd": {
+      "id": "article-20",
+      "score": 3.1,
+      "url": "https://letterboxd.com/film/article-20/",
+      "votes": 1286
+    }
+  },
+  "breaking through|2022": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt13743198",
+      "score": 6.5,
+      "url": "https://www.imdb.com/title/tt13743198/",
+      "votes": 41
+    }
+  },
+  "everything everywhere all at once|2022": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt6710474",
+      "score": 7.7,
+      "url": "https://www.imdb.com/title/tt6710474/",
+      "votes": 667477
+    },
+    "letterboxd": {
+      "id": "everything-everywhere-all-at-once",
+      "score": 4.23,
+      "url": "https://letterboxd.com/film/everything-everywhere-all-at-once/",
+      "votes": 4255165
+    }
+  },
   "keanu|": {
     "fetched": "2026-09-22",
     "imdb": {
@@ -2445,6 +2814,75 @@
       "critics": 78,
       "id": "m/keanu_2016",
       "url": "https://www.rottentomatoes.com/m/keanu_2016"
+    }
+  },
+  "keanu|2016": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt4139124",
+      "score": 6.2,
+      "url": "https://www.imdb.com/title/tt4139124/",
+      "votes": 56576
+    },
+    "letterboxd": {
+      "id": "keanu",
+      "score": 3.03,
+      "url": "https://letterboxd.com/film/keanu/",
+      "votes": 83806
+    }
+  },
+  "shadow|2018": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt6864046",
+      "score": 7.0,
+      "url": "https://www.imdb.com/title/tt6864046/",
+      "votes": 20230
+    },
+    "letterboxd": {
+      "id": "shadow-2018",
+      "score": 3.64,
+      "url": "https://letterboxd.com/film/shadow-2018/",
+      "votes": 33658
+    }
+  },
+  "sleepless in seattle|1993": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt0108160",
+      "score": 6.8,
+      "url": "https://www.imdb.com/title/tt0108160/",
+      "votes": 212467
+    },
+    "letterboxd": {
+      "id": "sleepless-in-seattle",
+      "score": 3.49,
+      "url": "https://letterboxd.com/film/sleepless-in-seattle/",
+      "votes": 390316
+    }
+  },
+  "suzume|2022": {
+    "fetched": "2026-11-29",
+    "imdb": {
+      "id": "tt16428256",
+      "score": 7.6,
+      "url": "https://www.imdb.com/title/tt16428256/",
+      "votes": 67567
+    },
+    "letterboxd": {
+      "id": "suzume",
+      "score": 3.83,
+      "url": "https://letterboxd.com/film/suzume/",
+      "votes": 479257
+    }
+  },
+  "the boy and the heron|2023": {
+    "fetched": "2026-11-29",
+    "letterboxd": {
+      "id": "the-boy-and-the-heron",
+      "score": 3.9,
+      "url": "https://letterboxd.com/film/the-boy-and-the-heron/",
+      "votes": 1347060
     }
   }
 }

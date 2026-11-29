@@ -230,7 +230,7 @@ async function init() {
   // it. They're separate files so every other page skips the second.
   let data, otherFilms;
   try {
-    const [a, b] = await Promise.all([fetch("/Screened/api/data.json?v=c08f41f72a"), fetch("/Screened/api/other-films.json")]);
+    const [a, b] = await Promise.all([fetch("/Screened/api/data.json?v=01353072c5"), fetch("/Screened/api/other-films.json")]);
     if (!a.ok) throw new Error(`HTTP ${a.status}`);
     if (!b.ok) throw new Error(`HTTP ${b.status}`);
     [data, otherFilms] = await Promise.all([a.json(), b.json()]);

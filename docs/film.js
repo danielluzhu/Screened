@@ -136,13 +136,16 @@ function wikiText(body, entry) {
   const box = text("div", "summary");
   box.append(text("p", "summary-text", body));
   const credit = text("p", "summary-credit");
-  credit.append(document.createTextNode("From "));
+  // Films with no English article are translated from another Wikipedia,
+  // and say so.
+  credit.append(document.createTextNode(entry.language ? "Translated from " : "From "));
   const link = text("a", null, entry.article || "Wikipedia");
   link.href = entry.url;
   link.target = "_blank";
   link.rel = "noopener noreferrer";
   credit.append(link);
-  credit.append(document.createTextNode(" on Wikipedia, CC BY-SA 4.0."));
+  const wiki = entry.language ? `${entry.language} Wikipedia` : "Wikipedia";
+  credit.append(document.createTextNode(` on ${wiki}, CC BY-SA 4.0.`));
   box.append(credit);
   return box;
 }
@@ -661,7 +664,7 @@ function facts(film, data) {
   const finish = async (result) => {
     if (!result) return read();
     try {
-      const res = await fetch("/Screened/api/data.json?v=c08f41f72a");
+      const res = await fetch("/Screened/api/data.json?v=01353072c5");
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const fresh = await res.json();
       LOGOS = fresh.serviceLogos ?? {};
@@ -814,7 +817,7 @@ async function init() {
   try {
     // Asked for together: the detail file doesn't depend on the index, so
     // waiting for one before starting the other would cost a round trip.
-    const [res, loaded] = await Promise.all([fetch("/Screened/api/data.json?v=c08f41f72a"), loadDetail(slug)]);
+    const [res, loaded] = await Promise.all([fetch("/Screened/api/data.json?v=01353072c5"), loadDetail(slug)]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
     LOGOS = data.serviceLogos ?? {};

@@ -99,6 +99,16 @@
     }
   },
   "2046-2004": {
+    "summary": {
+      "article": "2046 (film)",
+      "hasReception": true,
+      "reception": "On review aggregator Rotten Tomatoes, the film has an approval rating of 87% based on 119 reviews, with an average rating of 7.40/10. The website's critical consensus reads, \"Director Wong Kar-Wai has created in 2046 another visually stunning, atmospheric, and melancholy movie about unrequited love and loneliness.\" On Metacritic, the film has a weighted average score of 78 out of 100 based on 34 critic reviews, indicating \"generally favorable reviews\". One of the most positive reviews came from Manohla Dargis in The New York Times, who called the film \"an unqualified triumph\", and praised Zhang Ziyi's performance, saying: \"Ms. Zhang's shockingly intense performance burns a hole in the film that gives everything, including all the other relationships, a sense of terrific urgency.\" Dargis also describes the film:\"Routinely criticized for his weak narratives, Mr. Wong is one of the few filmmakers working in commercial cinema who refuse to be enslaved by traditional storytelling.",
+      "sentences": 6,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "2046 is a 2004 romantic drama film written, produced and directed by Wong Kar-wai. An international co-production between Hong Kong, France, Italy, China and Germany, it is a loose sequel to Wong's films Days of Being Wild (1990) and In the Mood for Love (2000). It follows the aftermath of Chow Mo-wan's unconsummated affair with Su Li-zhen in 1960s Hong Kong.",
+      "summary": "2046 is a 2004 romantic drama film written, produced and directed by Wong Kar-wai. An international co-production between Hong Kong, France, Italy, China and Germany, it is a loose sequel to Wong's films Days of Being Wild (1990) and In the Mood for Love (2000). It follows the aftermath of Chow Mo-wan's unconsummated affair with Su Li-zhen in 1960s Hong Kong. On review aggregator Rotten Tomatoes, the film has an approval rating of 87% based on 119 reviews, with an average rating of 7.40/10. The website's critical consensus reads, \"Director Wong Kar-Wai has created in 2046 another visually stunning, atmospheric, and melancholy movie about unrequited love and loneliness.\" On Metacritic, the film has a weighted average score of 78 out of 100 based on 34 critic reviews, indicating \"generally favorable reviews\". One of the most positive reviews came from Manohla Dargis in The New York Times, who called the film \"an unqualified triumph\", and praised Zhang Ziyi's performance, saying: \"Ms. Zhang's shockingly intense performance burns a hole in the film that gives everything, including all the other relationships, a sense of terrific urgency.\" Dargis also describes the film:\"Routinely criticized for his weak narratives, Mr. Wong is one of the few filmmakers working in commercial cinema who refuse to be enslaved by traditional storytelling.",
+      "url": "https://en.wikipedia.org/wiki/2046_(film)"
+    },
     "trailer": {
       "channel": "KucukPrensinGezegeni",
       "id": "3Tz6KgPfeuk",
@@ -147,13 +157,57 @@
       "url": "https://www.youtube.com/watch?v=K0eDlFX9GMc"
     }
   },
-  "5-centimeters-per-second": {
+  "5-centimeters-per-second-2007": {
+    "summary": {
+      "article": "5 Centimeters per Second",
+      "hasReception": true,
+      "reception": "The film was awarded Best Animated Feature Film at the 2007 Asia Pacific Screen Awards. The film won the Lancia Platinum Grand Prize at the Future Film Festival for best movie in animation or special effects. It won the Award for Best Animated Feature Film at the 2007 Asia Pacific Screen Awards. The limited edition DVD of the film was ranked 3rd on the Tohan charts between 18 and 24 July 2007, while the regular edition of the film was ranked 7th.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "5 Centimeters per Second (Japanese: 秒速5センチメートル, Hepburn: Byōsoku Go Senchimētoru) is a 2007 Japanese animated coming-of-age romantic drama film written and directed by Makoto Shinkai. The film consists of three segments in triptych style, each following a period in the life of the protagonist Takaki Tōno and his relationships with the girls around him. It theatrically premiered in Japan on 3 March 2007. It received a novelization in November 2007 and a manga adaptation illustrated by Seike Yukiko in 2010. Natsuki Imai, a Japanese television and film director known for her 2007 film Koizora, views 5 Centimeters per Second as a film \"completely for adults even though it is an anime\".",
+      "summary": "5 Centimeters per Second (Japanese: 秒速5センチメートル, Hepburn: Byōsoku Go Senchimētoru) is a 2007 Japanese animated coming-of-age romantic drama film written and directed by Makoto Shinkai. The film consists of three segments in triptych style, each following a period in the life of the protagonist Takaki Tōno and his relationships with the girls around him. It theatrically premiered in Japan on 3 March 2007. The film was awarded Best Animated Feature Film at the 2007 Asia Pacific Screen Awards. It received a novelization in November 2007 and a manga adaptation illustrated by Seike Yukiko in 2010. Natsuki Imai, a Japanese television and film director known for her 2007 film Koizora, views 5 Centimeters per Second as a film \"completely for adults even though it is an anime\". The film won the Lancia Platinum Grand Prize at the Future Film Festival for best movie in animation or special effects. It won the Award for Best Animated Feature Film at the 2007 Asia Pacific Screen Awards. The limited edition DVD of the film was ranked 3rd on the Tohan charts between 18 and 24 July 2007, while the regular edition of the film was ranked 7th.",
+      "url": "https://en.wikipedia.org/wiki/5_Centimeters_per_Second"
+    },
     "trailer": {
-      "channel": "Crunchyroll Extras Deutschland",
-      "id": "xqQmBoaU-d4",
-      "seconds": 89,
-      "title": "5 Centimeters per Second (Anime) -- Trailer",
-      "url": "https://www.youtube.com/watch?v=xqQmBoaU-d4"
+      "channel": "GKIDS Films",
+      "id": "xTFGbhH7to0",
+      "seconds": 62,
+      "title": "5 CENTIMETERS PER SECOND (Live Action) | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=xTFGbhH7to0"
+    }
+  },
+  "96-minutes-2025": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt34381460",
+        "score": 5.8,
+        "url": "https://www.imdb.com/title/tt34381460/",
+        "votes": 1872
+      },
+      "letterboxd": {
+        "id": "96-minutes-2025",
+        "score": 2.84,
+        "url": "https://letterboxd.com/film/96-minutes-2025/",
+        "votes": 6980
+      }
+    },
+    "summary": {
+      "article": "96 Minutes (2025 film)",
+      "hasReception": false,
+      "reception": "",
+      "sentences": 4,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "96 Minutes (Chinese: 96分鐘; Tongyong Pinyin: jiǒu shí liòu fēn jhōng) is a 2025 Taiwanese disaster action thriller film directed by Hung Tzu-hsuan and produced by Chou Chieh-chung. The film stars Austin Lin, Vivian Sung, Wang Po-chieh, and Lee Lee-zen. It is notable as the first Taiwanese disaster film centered on the Taiwan High Speed Rail system. The film premiered as the opening film of the 27th Taipei Film Festival on 20 June 2025 and was released theatrically in Taiwan on 5 September 2025.",
+      "summary": "96 Minutes (Chinese: 96分鐘; Tongyong Pinyin: jiǒu shí liòu fēn jhōng) is a 2025 Taiwanese disaster action thriller film directed by Hung Tzu-hsuan and produced by Chou Chieh-chung. The film stars Austin Lin, Vivian Sung, Wang Po-chieh, and Lee Lee-zen. It is notable as the first Taiwanese disaster film centered on the Taiwan High Speed Rail system. The film premiered as the opening film of the 27th Taipei Film Festival on 20 June 2025 and was released theatrically in Taiwan on 5 September 2025.",
+      "url": "https://en.wikipedia.org/wiki/96_Minutes_(2025_film)"
+    },
+    "trailer": {
+      "channel": "Dajoe Films ads",
+      "id": "LlBbg5oKGuI",
+      "seconds": 125,
+      "title": "96 minutes official trailer 2025",
+      "url": "https://www.youtube.com/watch?v=LlBbg5oKGuI"
     }
   },
   "a-brighter-summer-day-1991": {
@@ -371,6 +425,40 @@
       "url": "https://www.youtube.com/watch?v=wvSwg5gv88w"
     }
   },
+  "article-20-2024": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt28258332",
+        "score": 6.9,
+        "url": "https://www.imdb.com/title/tt28258332/",
+        "votes": 1634
+      },
+      "letterboxd": {
+        "id": "article-20",
+        "score": 3.1,
+        "url": "https://letterboxd.com/film/article-20/",
+        "votes": 1286
+      }
+    },
+    "summary": {
+      "article": "Article 20",
+      "hasReception": true,
+      "reception": "The final box office of the film is 2.454 billion yuan, breaking 9 film history records and ranking 28th on the current box office list of Chinese film history. The film was the 23rd highest grossing film of 2024.",
+      "sentences": 7,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Article 20 (Chinese: 第二十条) is a 2024 Chinese drama film directed by Zhang Yimou, and stars Lei Jiayin, Ma Li, Zhao Liying and Gao Ye. The film tells the story of a prosecutor who has reached middle age and wants to seize the last opportunity to work at the Municipal Procuratorate. The film juxtaposes his career and family life with the similar struggle in both. Article 20 was released in theaters in China on February 10, 2024, in IMAX, CINITY, Dolby Vision and other formats. The title originates from Article 20 of the Criminal Law of the People's Republic of China, the statute of \"legitimate defense (Chinese: 正当防卫)\".",
+      "summary": "Article 20 (Chinese: 第二十条) is a 2024 Chinese drama film directed by Zhang Yimou, and stars Lei Jiayin, Ma Li, Zhao Liying and Gao Ye. The film tells the story of a prosecutor who has reached middle age and wants to seize the last opportunity to work at the Municipal Procuratorate. The film juxtaposes his career and family life with the similar struggle in both. Article 20 was released in theaters in China on February 10, 2024, in IMAX, CINITY, Dolby Vision and other formats. The title originates from Article 20 of the Criminal Law of the People's Republic of China, the statute of \"legitimate defense (Chinese: 正当防卫)\". The final box office of the film is 2.454 billion yuan, breaking 9 film history records and ranking 28th on the current box office list of Chinese film history. The film was the 23rd highest grossing film of 2024.",
+      "url": "https://en.wikipedia.org/wiki/Article_20"
+    },
+    "trailer": {
+      "channel": "CMC Pictures",
+      "id": "l9B5whUyI6Y",
+      "seconds": 96,
+      "title": "Article 20 International Trailer｜《第二十条》国际预告",
+      "url": "https://www.youtube.com/watch?v=l9B5whUyI6Y"
+    }
+  },
   "ashes-of-time-1994": {
     "summary": {
       "article": "Ashes of Time",
@@ -569,6 +657,40 @@
       "url": "https://www.youtube.com/watch?v=6ZfuNTqbHE8"
     }
   },
+  "backrooms-2026": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt26657236",
+        "score": 6.7,
+        "url": "https://www.imdb.com/title/tt26657236/",
+        "votes": 257503
+      },
+      "letterboxd": {
+        "id": "backrooms-2026",
+        "score": 3.29,
+        "url": "https://letterboxd.com/film/backrooms-2026/",
+        "votes": 3586404
+      }
+    },
+    "summary": {
+      "article": "Backrooms (film)",
+      "hasReception": true,
+      "reception": "It received positive reviews from critics and grossed $400.4 million worldwide, becoming A24's highest-grossing film to date and making Parsons the youngest filmmaker to reach number one at both the United States and global box offices. Backrooms is the third-highest-grossing horror film of 2026, and the fifth-highest-grossing independent film of all time. Backrooms received generally positive reviews from critics. On the review aggregator website Rotten Tomatoes, 85% of 325 critics' reviews are positive, with an average rating of 7.4/10. The website's consensus reads: \"A startlingly assured feature debut from director Kane Parsons, Backrooms bends the liminal spaces that have haunted the internet for years into a horror film that's as mesmerizing as it is terrifying.\" Metacritic, which uses a weighted average, assigned the film a score of 76 out of 100, based on 47 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"B−\" on an A+ to F scale, while those surveyed by PostTrak gave it a 68% positive score, with 53% saying they would definitely recommend it.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Backrooms is a 2026 American science fiction psychological horror film directed and co-scored by Kane Parsons in his feature directorial debut, and written by Will Soodik. It is based on Parsons's web series which was inspired by the \"Backrooms\" creepypasta. In the film, furniture store owner Clark (Chiwetel Ejiofor) and his therapist Mary (Renate Reinsve) discover a dimension of seemingly endless liminal spaces accessed through the store's basement.",
+      "summary": "Backrooms is a 2026 American science fiction psychological horror film directed and co-scored by Kane Parsons in his feature directorial debut, and written by Will Soodik. It is based on Parsons's web series which was inspired by the \"Backrooms\" creepypasta. In the film, furniture store owner Clark (Chiwetel Ejiofor) and his therapist Mary (Renate Reinsve) discover a dimension of seemingly endless liminal spaces accessed through the store's basement. It received positive reviews from critics and grossed $400.4 million worldwide, becoming A24's highest-grossing film to date and making Parsons the youngest filmmaker to reach number one at both the United States and global box offices. Backrooms is the third-highest-grossing horror film of 2026, and the fifth-highest-grossing independent film of all time. Backrooms received generally positive reviews from critics. On the review aggregator website Rotten Tomatoes, 85% of 325 critics' reviews are positive, with an average rating of 7.4/10. The website's consensus reads: \"A startlingly assured feature debut from director Kane Parsons, Backrooms bends the liminal spaces that have haunted the internet for years into a horror film that's as mesmerizing as it is terrifying.\" Metacritic, which uses a weighted average, assigned the film a score of 76 out of 100, based on 47 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"B−\" on an A+ to F scale, while those surveyed by PostTrak gave it a 68% positive score, with 53% saying they would definitely recommend it.",
+      "url": "https://en.wikipedia.org/wiki/Backrooms_(film)"
+    },
+    "trailer": {
+      "channel": "A24",
+      "id": "0HjdiohVOik",
+      "seconds": 138,
+      "title": "Backrooms | Official Trailer HD | A24",
+      "url": "https://www.youtube.com/watch?v=0HjdiohVOik"
+    }
+  },
   "ballerina-2023": {
     "scores": {
       "fetched": "2026-09-22",
@@ -727,26 +849,20 @@
       "url": "https://www.youtube.com/watch?v=lAwL6CK-D_Q"
     }
   },
-  "blackberry": {
+  "blackberry-2023": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt21867434",
         "score": 7.3,
         "url": "https://www.imdb.com/title/tt21867434/",
-        "votes": 72904
+        "votes": 74599
       },
       "letterboxd": {
         "id": "blackberry-2023",
         "score": 3.77,
         "url": "https://letterboxd.com/film/blackberry-2023/",
-        "votes": 289384
-      },
-      "rottenTomatoes": {
-        "audience": 94,
-        "critics": 97,
-        "id": "m/blackberry",
-        "url": "https://www.rottentomatoes.com/m/blackberry"
+        "votes": 301609
       }
     },
     "summary": {
@@ -760,11 +876,11 @@
       "url": "https://en.wikipedia.org/wiki/BlackBerry_(film)"
     },
     "trailer": {
-      "channel": "CBC",
-      "id": "d0oskTqbi0I",
-      "seconds": 64,
-      "title": "BlackBerry | Official Trailer",
-      "url": "https://www.youtube.com/watch?v=d0oskTqbi0I"
+      "channel": "Rapid Trailer",
+      "id": "AVwA2kLJlzc",
+      "seconds": 171,
+      "title": "BLACKBERRY Official Trailer (2023)",
+      "url": "https://www.youtube.com/watch?v=AVwA2kLJlzc"
     }
   },
   "borat-2006": {
@@ -805,6 +921,34 @@
       "seconds": 147,
       "title": "BORAT - Trailer - (2006)",
       "url": "https://www.youtube.com/watch?v=dL6_G1z6ymw"
+    }
+  },
+  "breaking-through-2022": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt13743198",
+        "score": 6.5,
+        "url": "https://www.imdb.com/title/tt13743198/",
+        "votes": 41
+      }
+    },
+    "summary": {
+      "article": "Breaking Through (2022 film)",
+      "hasReception": false,
+      "reception": "",
+      "sentences": 3,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Breaking Through (Chinese: 我心飞扬; pinyin: Wǒ xīn fēi yáng; trans. \"Float in the Sky\") is a 2022 Chinese sports drama film from director Wang Fangfang, and stars Meng Meiqi and Xia Yu. The film, which is based on true events of short-track speed skater Yang Yang, follows the Chinese national short-track speed skating team as they attempt to prevail in winning a gold medal at the 2002 Winter Olympics in Salt Lake City, Utah.",
+      "summary": "Breaking Through (Chinese: 我心飞扬; pinyin: Wǒ xīn fēi yáng; trans. \"Float in the Sky\") is a 2022 Chinese sports drama film from director Wang Fangfang, and stars Meng Meiqi and Xia Yu. The film, which is based on true events of short-track speed skater Yang Yang, follows the Chinese national short-track speed skating team as they attempt to prevail in winning a gold medal at the 2002 Winter Olympics in Salt Lake City, Utah.",
+      "url": "https://en.wikipedia.org/wiki/Breaking_Through_(2022_film)"
+    },
+    "trailer": {
+      "channel": "Far East Films",
+      "id": "OuQJbjUyCyc",
+      "seconds": 78,
+      "title": "Breaking Through (2022) 我心飞扬 - Movie Trailer - Far East Films",
+      "url": "https://www.youtube.com/watch?v=OuQJbjUyCyc"
     }
   },
   "brokeback-mountain-2005": {
@@ -974,35 +1118,54 @@
       "url": "https://www.youtube.com/watch?v=57CJngvMoqg"
     }
   },
-  "crazy-rich-asians-2016": {
+  "crazy-rich-asians-2018": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt3104988",
+        "score": 6.9,
+        "url": "https://www.imdb.com/title/tt3104988/",
+        "votes": 213991
+      },
+      "letterboxd": {
+        "id": "crazy-rich-asians",
+        "score": 3.54,
+        "url": "https://letterboxd.com/film/crazy-rich-asians/",
+        "votes": 1114585
+      }
+    },
+    "summary": {
+      "article": "Crazy Rich Asians",
+      "hasReception": true,
+      "reception": "It received nominations for two Golden Globe Awards (including Best Motion Picture – Musical or Comedy), three NAACP Image Awards (including Outstanding Motion Picture), four Critics' Choice Awards (winning Best Comedy), and a Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture. On review aggregation website Rotten Tomatoes, the film holds an approval rating of 91%, based on 373 reviews, with an average rating of 7.7/10. The website's critical consensus reads: \"With a terrific cast and a surfeit of visual razzle dazzle, Crazy Rich Asians takes a satisfying step forward for screen representation while deftly drawing inspiration from the classic – and still effective – rom-com formula.\" On Metacritic, the film has a weighted average score of 74 out of 100, based on 50 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale, while PostTrak reported filmgoers gave it an 85% positive score and a 65% \"definite recommend\".",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Crazy Rich Asians is a 2018 American romantic comedy drama film directed by Jon M. Chu from a screenplay by Peter Chiarelli and Adele Lim, based on the 2013 novel by Kevin Kwan. The film stars Constance Wu, Henry Golding, Gemma Chan, Lisa Lu, Awkwafina, Ken Jeong, and Michelle Yeoh. As of November 2025, two sequels based on the novel's follow-ups China Rich Girlfriend and Rich People Problems have been in and out of development for over seven years.",
+      "summary": "Crazy Rich Asians is a 2018 American romantic comedy drama film directed by Jon M. Chu from a screenplay by Peter Chiarelli and Adele Lim, based on the 2013 novel by Kevin Kwan. The film stars Constance Wu, Henry Golding, Gemma Chan, Lisa Lu, Awkwafina, Ken Jeong, and Michelle Yeoh. It received nominations for two Golden Globe Awards (including Best Motion Picture – Musical or Comedy), three NAACP Image Awards (including Outstanding Motion Picture), four Critics' Choice Awards (winning Best Comedy), and a Screen Actors Guild Award for Outstanding Performance by a Cast in a Motion Picture. As of November 2025, two sequels based on the novel's follow-ups China Rich Girlfriend and Rich People Problems have been in and out of development for over seven years. On review aggregation website Rotten Tomatoes, the film holds an approval rating of 91%, based on 373 reviews, with an average rating of 7.7/10. The website's critical consensus reads: \"With a terrific cast and a surfeit of visual razzle dazzle, Crazy Rich Asians takes a satisfying step forward for screen representation while deftly drawing inspiration from the classic – and still effective – rom-com formula.\" On Metacritic, the film has a weighted average score of 74 out of 100, based on 50 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale, while PostTrak reported filmgoers gave it an 85% positive score and a 65% \"definite recommend\".",
+      "url": "https://en.wikipedia.org/wiki/Crazy_Rich_Asians"
+    },
     "trailer": {
-      "channel": "Warner Bros.",
-      "id": "ZQ-YX-5bAs0",
-      "seconds": 145,
-      "title": "CRAZY RICH ASIANS - Official Trailer",
-      "url": "https://www.youtube.com/watch?v=ZQ-YX-5bAs0"
+      "channel": "Roadshow Films",
+      "id": "14ZHRBfpeNg",
+      "seconds": 166,
+      "title": "CRAZY RICH ASIANS | Official Trailer | 2018 [HD]",
+      "url": "https://www.youtube.com/watch?v=14ZHRBfpeNg"
     }
   },
-  "creed": {
+  "creed-2015": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt3076658",
         "score": 7.6,
         "url": "https://www.imdb.com/title/tt3076658/",
-        "votes": 340260
+        "votes": 342710
       },
       "letterboxd": {
         "id": "creed",
         "score": 3.83,
         "url": "https://letterboxd.com/film/creed/",
-        "votes": 832972
-      },
-      "rottenTomatoes": {
-        "audience": 89,
-        "critics": 95,
-        "id": "m/creed_2015",
-        "url": "https://www.rottentomatoes.com/m/creed_2015"
+        "votes": 867482
       }
     },
     "summary": {
@@ -1011,38 +1174,32 @@
       "reception": "The Los Angeles Times reported that the film received \"early critical raves\". On review aggregator website Rotten Tomatoes, the film holds an approval rating of 95% based on 315 reviews, with an average rating of 7.90/10. The website's critical consensus reads, \"Creed brings the Rocky franchise off the mat for a surprisingly effective seventh round that extends the boxer's saga in interesting new directions while staying true to its classic predecessors' roots.\" On Metacritic, the film has a weighted average score of 82 out of 100, based on 42 critics. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale, while PostTrak reported filmgoers gave it an overall positive score of 85%.",
       "sentences": 9,
       "source": "Wikipedia (CC BY-SA 4.0)",
-      "story": "Creed is a 2015 American sports drama film directed by Ryan Coogler, who co-wrote the screenplay with Aaron Covington. It is the seventh installment in the Rocky franchise, and serves as a spin-off/sequel to Rocky Balboa (2006). It stars Michael B. The film was followed by Creed II (2018) and Creed III (2023). The film is the first film in the franchise to have been produced by Stallone.",
-      "summary": "Creed is a 2015 American sports drama film directed by Ryan Coogler, who co-wrote the screenplay with Aaron Covington. It is the seventh installment in the Rocky franchise, and serves as a spin-off/sequel to Rocky Balboa (2006). It stars Michael B. The film was followed by Creed II (2018) and Creed III (2023). The film is the first film in the franchise to have been produced by Stallone. The Los Angeles Times reported that the film received \"early critical raves\". On review aggregator website Rotten Tomatoes, the film holds an approval rating of 95% based on 315 reviews, with an average rating of 7.90/10. The website's critical consensus reads, \"Creed brings the Rocky franchise off the mat for a surprisingly effective seventh round that extends the boxer's saga in interesting new directions while staying true to its classic predecessors' roots.\" On Metacritic, the film has a weighted average score of 82 out of 100, based on 42 critics. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale, while PostTrak reported filmgoers gave it an overall positive score of 85%.",
+      "story": "Creed is a 2015 American sports drama film directed by Ryan Coogler, who co-wrote the screenplay with Aaron Covington. It is the seventh installment in the Rocky franchise, and serves as a spin-off/sequel to Rocky Balboa (2006). It stars Michael B. The film was followed by Creed II (2018) and Creed III (2023). The film is the first film in the franchise to have been produced by Stallone and the first he has not written.",
+      "summary": "Creed is a 2015 American sports drama film directed by Ryan Coogler, who co-wrote the screenplay with Aaron Covington. It is the seventh installment in the Rocky franchise, and serves as a spin-off/sequel to Rocky Balboa (2006). It stars Michael B. The film was followed by Creed II (2018) and Creed III (2023). The film is the first film in the franchise to have been produced by Stallone and the first he has not written. The Los Angeles Times reported that the film received \"early critical raves\". On review aggregator website Rotten Tomatoes, the film holds an approval rating of 95% based on 315 reviews, with an average rating of 7.90/10. The website's critical consensus reads, \"Creed brings the Rocky franchise off the mat for a surprisingly effective seventh round that extends the boxer's saga in interesting new directions while staying true to its classic predecessors' roots.\" On Metacritic, the film has a weighted average score of 82 out of 100, based on 42 critics. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale, while PostTrak reported filmgoers gave it an overall positive score of 85%.",
       "url": "https://en.wikipedia.org/wiki/Creed_(film)"
     },
     "trailer": {
-      "channel": "Warner Bros.",
-      "id": "Uv554B7YHk4",
-      "seconds": 164,
-      "title": "Creed - Official Trailer [HD]",
-      "url": "https://www.youtube.com/watch?v=Uv554B7YHk4"
+      "channel": "Roadshow Films",
+      "id": "cZtk65L2i5Y",
+      "seconds": 161,
+      "title": "Creed (2015) Official Trailer [HD]",
+      "url": "https://www.youtube.com/watch?v=cZtk65L2i5Y"
     }
   },
-  "creed-3": {
+  "creed-3-2023": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt11145118",
         "score": 6.7,
         "url": "https://www.imdb.com/title/tt11145118/",
-        "votes": 111225
+        "votes": 112670
       },
       "letterboxd": {
         "id": "creed-iii",
         "score": 3.44,
         "url": "https://letterboxd.com/film/creed-iii/",
-        "votes": 477351
-      },
-      "rottenTomatoes": {
-        "audience": 95,
-        "critics": 89,
-        "id": "m/creed_iii",
-        "url": "https://www.rottentomatoes.com/m/creed_iii"
+        "votes": 494516
       }
     },
     "summary": {
@@ -1056,11 +1213,11 @@
       "url": "https://en.wikipedia.org/wiki/Creed_III"
     },
     "trailer": {
-      "channel": "KinoCheck Action",
-      "id": "A5Ir4PonZ48",
-      "seconds": 160,
-      "title": "CREED 3 Trailer 2 (2023)",
-      "url": "https://www.youtube.com/watch?v=A5Ir4PonZ48"
+      "channel": "KinoCheck Trailers",
+      "id": "eMcAw_aIzss",
+      "seconds": 162,
+      "title": "CREED 3 Trailer (2023)",
+      "url": "https://www.youtube.com/watch?v=eMcAw_aIzss"
     }
   },
   "crouching-tiger-hidden-dragon-2000": {
@@ -1083,6 +1240,17 @@
     }
   },
   "crystal-sky-of-yesterday-2018": {
+    "summary": {
+      "article": "昨日青空",
+      "hasReception": false,
+      "language": "Chinese",
+      "reception": "",
+      "sentences": 5,
+      "source": "Chinese Wikipedia (CC BY-SA 4.0), translated",
+      "story": "Crystal Sky of Yesterday (Chinese: 昨日青空) is an animated film directed by Xi Chao and written by Pocket Chocolate, adapted from Pocket Chocolate's comic of the same name. Light in tone, it is set in 1999 in Lanxi, a small town modelled on Lanxi in Zhejiang, and tells a coming-of-age story of friendship, family and love among four students in their final year of high school: Tu Xiaoyi, Yao Zhetian, Qi Jingxuan and Huasheng. On the first day of the school year, Tu Xiaoyi is paired with Yao Zhetian to make the class bulletin board, and falls for her. With the college entrance exam approaching, Tu comes to terms with where he stands with Yao, gives up on the exam and resolves to draw comics. The film was originally due in Chinese cinemas on 10 August 2018; after being moved up to 27 July and previewed on 21 and 22 July, it was abruptly pulled on 23 July and finally released on 26 October.",
+      "summary": "Crystal Sky of Yesterday (Chinese: 昨日青空) is an animated film directed by Xi Chao and written by Pocket Chocolate, adapted from Pocket Chocolate's comic of the same name. Light in tone, it is set in 1999 in Lanxi, a small town modelled on Lanxi in Zhejiang, and tells a coming-of-age story of friendship, family and love among four students in their final year of high school: Tu Xiaoyi, Yao Zhetian, Qi Jingxuan and Huasheng. On the first day of the school year, Tu Xiaoyi is paired with Yao Zhetian to make the class bulletin board, and falls for her. With the college entrance exam approaching, Tu comes to terms with where he stands with Yao, gives up on the exam and resolves to draw comics. The film was originally due in Chinese cinemas on 10 August 2018; after being moved up to 27 July and previewed on 21 and 22 July, it was abruptly pulled on 23 July and finally released on 26 October.",
+      "url": "https://zh.wikipedia.org/wiki/%E6%98%A8%E6%97%A5%E9%9D%92%E7%A9%BA"
+    },
     "trailer": {
       "channel": "Irish Spencer",
       "id": "9HoSwjc2Va4",
@@ -1141,6 +1309,13 @@
       "story": "Dahufa (simplified Chinese: 大护法; traditional Chinese: 大護法; pinyin: Dàhùfǎ) is a 2017 Chinese animated fantasy film. The film is directed by Bu Sifan and produced by Angie Lam. It stars voice cast of Xiao Liansha, Feng Sheng, King Shih-Chieh, and Zhang Youwu.",
       "summary": "Dahufa (simplified Chinese: 大护法; traditional Chinese: 大護法; pinyin: Dàhùfǎ) is a 2017 Chinese animated fantasy film. The film is directed by Bu Sifan and produced by Angie Lam. It stars voice cast of Xiao Liansha, Feng Sheng, King Shih-Chieh, and Zhang Youwu. It was the first film in China that was self-rated (Chinese: 自主分级) PG-13 by the film's producers.",
       "url": "https://en.wikipedia.org/wiki/Dahufa"
+    },
+    "trailer": {
+      "channel": "LUXCinemaTV",
+      "id": "oz01zSHrM-k",
+      "seconds": 103,
+      "title": "金馬獎最佳動畫長片入圍作品【大護法】電影預告 12/3(五) 逆境求生",
+      "url": "https://www.youtube.com/watch?v=oz01zSHrM-k"
     }
   },
   "dawn-of-the-planet-of-the-apes-2014": {
@@ -1223,27 +1398,38 @@
       "url": "https://www.youtube.com/watch?v=gCiaOqq9KmU"
     }
   },
-  "dear-ex": {
+  "dear-ex-2018": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt8443704",
         "score": 7.3,
         "url": "https://www.imdb.com/title/tt8443704/",
-        "votes": 8165
+        "votes": 8238
       },
       "letterboxd": {
         "id": "dear-ex",
         "score": 3.89,
         "url": "https://letterboxd.com/film/dear-ex/",
-        "votes": 37459
-      },
-      "rottenTomatoes": {
-        "audience": 86,
-        "critics": 90,
-        "id": "m/dear_ex",
-        "url": "https://www.rottentomatoes.com/m/dear_ex"
+        "votes": 38396
       }
+    },
+    "summary": {
+      "article": "Dear Ex",
+      "hasReception": true,
+      "reception": "At the 55th Golden Horse Awards, it earned eight nominations, including Best Feature Film and Best Leading Actor (for Chiu), and won in three categories: Best Leading Actress (for Hsieh), Best Original Film Song (for \"Bali Song\"), and Best Film Editing. The film also won Best Narrative Feature, Best Actor (for Chiu), Best Actress (for Hsieh), and the Press Award at the 20th Taipei Film Awards. On the review aggregator website Rotten Tomatoes, 90% of 10 critics' reviews are positive, with an average rating of 6.5/10.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Dear Ex (Chinese: 誰先愛上他的; lit. 'Who Fell in Love with Him First?') is a 2018 Taiwanese drama film directed by Mag Hsu and Hsu Chih-yen, from a screenplay by Lu Shih-yuan and Mag Hsu. It stars Roy Chiu, Hsieh Ying-xuan, Spark Chen, and Joseph Huang. It follows a teenager becoming trapped in the middle of a bitter feud between his willful mother and a free-spirited man, who is both the lover and insurance beneficiary of his recently deceased father. Karen Han of The New York Times called Dear Ex \"a remarkably affecting and cogent picture\" and remarked, \"At points, the film threatens to tip over into melodrama, but the directors Mag Hsu and Hsu Chih-yen always right the ship, balancing oversaturated flashbacks with a nuanced portrait of love that endures both trials and time.\" Andrew Lapin of NPR opined, \"The film may pale in comparison to The Cakemaker, which told its story with more nuance and sensory detail. But Dear Ex's narrative hiccups and tonal missteps seem less blaring by the time it enters its affecting homestretch […].",
+      "summary": "Dear Ex (Chinese: 誰先愛上他的; lit. 'Who Fell in Love with Him First?') is a 2018 Taiwanese drama film directed by Mag Hsu and Hsu Chih-yen, from a screenplay by Lu Shih-yuan and Mag Hsu. It stars Roy Chiu, Hsieh Ying-xuan, Spark Chen, and Joseph Huang. It follows a teenager becoming trapped in the middle of a bitter feud between his willful mother and a free-spirited man, who is both the lover and insurance beneficiary of his recently deceased father. At the 55th Golden Horse Awards, it earned eight nominations, including Best Feature Film and Best Leading Actor (for Chiu), and won in three categories: Best Leading Actress (for Hsieh), Best Original Film Song (for \"Bali Song\"), and Best Film Editing. The film also won Best Narrative Feature, Best Actor (for Chiu), Best Actress (for Hsieh), and the Press Award at the 20th Taipei Film Awards. On the review aggregator website Rotten Tomatoes, 90% of 10 critics' reviews are positive, with an average rating of 6.5/10. Karen Han of The New York Times called Dear Ex \"a remarkably affecting and cogent picture\" and remarked, \"At points, the film threatens to tip over into melodrama, but the directors Mag Hsu and Hsu Chih-yen always right the ship, balancing oversaturated flashbacks with a nuanced portrait of love that endures both trials and time.\" Andrew Lapin of NPR opined, \"The film may pale in comparison to The Cakemaker, which told its story with more nuance and sensory detail. But Dear Ex's narrative hiccups and tonal missteps seem less blaring by the time it enters its affecting homestretch […].",
+      "url": "https://en.wikipedia.org/wiki/Dear_Ex"
+    },
+    "trailer": {
+      "channel": "Netflix Malaysia",
+      "id": "cZuDMECORFE",
+      "seconds": 101,
+      "title": "Dear Ex | Official Trailer [HD] Netflix",
+      "url": "https://www.youtube.com/watch?v=cZuDMECORFE"
     }
   },
   "dear-you-2026": {
@@ -1268,12 +1454,56 @@
         "url": "https://www.rottentomatoes.com/m/dear_you"
       }
     },
+    "summary": {
+      "article": "Dear You (film)",
+      "hasReception": true,
+      "reception": "Despite being a low-budget independent film with a mostly amateur cast and lacking significant promotion, it unexpectedly went viral on China's social media and became a sleeper hit in the box office. The film initially accumulated a user rating of 9/10 on the Chinese online database Douban, and later climbed to 9.3, making it one of the highest-rated domestic drama films on the platform in the past decade. In a review, China's official newspaper, People's Daily, praised the film for its ability to evoke emotions and capture the essence of the overseas Chinese community's memories and bonds; it also commended Lan for highlighting the compassion and kindness of the Chaoshan people through the film.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Dear You (simplified Chinese: 给阿嬷的情书; traditional Chinese: 給阿嬤的情書; lit. 'Love Letters to Grandma') is a 2026 Chinese family drama film directed and co-written by Lan Hongchun. It stars a largely non-professional cast featuring Li Sitong, Wang Yantong, Wu Shaoqing, Zheng Runqi and Wang Xiaohui, alongside Thai actress Usha Seamkhum. The film is primarily in Chaoshanese (Teochew), spoken in the Chaoshan region of eastern Guangdong. In Singapore, its Mandarin release sparked public and parliamentary debates regarding the Speak Mandarin Campaign. Meanwhile, the film influenced political campaigns during state elections in Malaysia. Simon You of IGN China gave the film a 9/10, saying that Dear You used \"sincere\" storytelling to accumulate emotions in ordinary details, showcasing the unique value of China's cinema.",
+      "summary": "Dear You (simplified Chinese: 给阿嬷的情书; traditional Chinese: 給阿嬤的情書; lit. 'Love Letters to Grandma') is a 2026 Chinese family drama film directed and co-written by Lan Hongchun. It stars a largely non-professional cast featuring Li Sitong, Wang Yantong, Wu Shaoqing, Zheng Runqi and Wang Xiaohui, alongside Thai actress Usha Seamkhum. The film is primarily in Chaoshanese (Teochew), spoken in the Chaoshan region of eastern Guangdong. In Singapore, its Mandarin release sparked public and parliamentary debates regarding the Speak Mandarin Campaign. Meanwhile, the film influenced political campaigns during state elections in Malaysia. Despite being a low-budget independent film with a mostly amateur cast and lacking significant promotion, it unexpectedly went viral on China's social media and became a sleeper hit in the box office. The film initially accumulated a user rating of 9/10 on the Chinese online database Douban, and later climbed to 9.3, making it one of the highest-rated domestic drama films on the platform in the past decade. Simon You of IGN China gave the film a 9/10, saying that Dear You used \"sincere\" storytelling to accumulate emotions in ordinary details, showcasing the unique value of China's cinema. In a review, China's official newspaper, People's Daily, praised the film for its ability to evoke emotions and capture the essence of the overseas Chinese community's memories and bonds; it also commended Lan for highlighting the compassion and kindness of the Chaoshan people through the film.",
+      "url": "https://en.wikipedia.org/wiki/Dear_You_(film)"
+    },
     "trailer": {
       "channel": "ONE Media +",
       "id": "zndGtY2ADOo",
       "seconds": 118,
       "title": "DEAR YOU Official Trailer (2026)",
       "url": "https://www.youtube.com/watch?v=zndGtY2ADOo"
+    }
+  },
+  "decision-to-leave-2022": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt12477480",
+        "score": 7.2,
+        "url": "https://www.imdb.com/title/tt12477480/",
+        "votes": 72378
+      },
+      "letterboxd": {
+        "id": "decision-to-leave",
+        "score": 4.0,
+        "url": "https://letterboxd.com/film/decision-to-leave/",
+        "votes": 435545
+      }
+    },
+    "summary": {
+      "article": "Decision to Leave",
+      "hasReception": true,
+      "reception": "It was selected as the South Korean entry for Best International Feature Film at the 95th Academy Awards, making the December shortlist. Among the accolades and nominations it received are two BAFTA Award nominations at the 76th British Academy Film Awards, for Best Film Not in the English Language and Best Direction, seven wins from 13 nominations at the 43rd Blue Dragon Film Awards and three wins from seven nominations at the 59th Baeksang Arts Awards. On Rotten Tomatoes, 94% of 239 reviews of the film are positive, with an average rating of 8.30/10. The website's critics consensus reads: \"If Decision to Leave isn't quite on the same level as Park Chan-wook's masterpieces, this romantic thriller is still a remarkable achievement by any other metric.\" Metacritic assigned the film a weighted average score of 85 out of 100 based on 44 critic reviews, indicating \"universal acclaim\". David Rooney of The Hollywood Reporter, praising the director Park Chan-wook, wrote: \"A world-class artist at the top of his game...all while navigating multilayered plots that continue to deliver surprises right up until the end.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Decision to Leave (Korean: 헤어질 결심; RR: Heeojil gyeolsim; lit. 'Resolution to Break Up') is a 2022 South Korean neo-noir romantic mystery film directed, co-written and produced by Park Chan-wook. The film follows married detective Jang Hae-jun (Park Hae-il), whose investigation of a man's death leads him to the man's widow, Chinese immigrant Song Seo-rae (Tang Wei). Hae-jun's investigation of Seo-rae as a suspect gradually leads him to develop feelings towards her.",
+      "summary": "Decision to Leave (Korean: 헤어질 결심; RR: Heeojil gyeolsim; lit. 'Resolution to Break Up') is a 2022 South Korean neo-noir romantic mystery film directed, co-written and produced by Park Chan-wook. The film follows married detective Jang Hae-jun (Park Hae-il), whose investigation of a man's death leads him to the man's widow, Chinese immigrant Song Seo-rae (Tang Wei). Hae-jun's investigation of Seo-rae as a suspect gradually leads him to develop feelings towards her. It was selected as the South Korean entry for Best International Feature Film at the 95th Academy Awards, making the December shortlist. Among the accolades and nominations it received are two BAFTA Award nominations at the 76th British Academy Film Awards, for Best Film Not in the English Language and Best Direction, seven wins from 13 nominations at the 43rd Blue Dragon Film Awards and three wins from seven nominations at the 59th Baeksang Arts Awards. On Rotten Tomatoes, 94% of 239 reviews of the film are positive, with an average rating of 8.30/10. The website's critics consensus reads: \"If Decision to Leave isn't quite on the same level as Park Chan-wook's masterpieces, this romantic thriller is still a remarkable achievement by any other metric.\" Metacritic assigned the film a weighted average score of 85 out of 100 based on 44 critic reviews, indicating \"universal acclaim\". David Rooney of The Hollywood Reporter, praising the director Park Chan-wook, wrote: \"A world-class artist at the top of his game...all while navigating multilayered plots that continue to deliver surprises right up until the end.",
+      "url": "https://en.wikipedia.org/wiki/Decision_to_Leave"
+    },
+    "trailer": {
+      "channel": "MUBI",
+      "id": "Bmoy73lhs-s",
+      "seconds": 111,
+      "title": "DECISION TO LEAVE | Official Trailer | Now Streaming on MUBI",
+      "url": "https://www.youtube.com/watch?v=Bmoy73lhs-s"
     }
   },
   "demon-slayer-kimetsu-no-yaiba-infinity-castle-2025": {
@@ -1435,6 +1665,21 @@
     }
   },
   "drunken-master-1978": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt0080179",
+        "score": 7.4,
+        "url": "https://www.imdb.com/title/tt0080179/",
+        "votes": 48764
+      },
+      "letterboxd": {
+        "id": "drunken-master",
+        "score": 3.81,
+        "url": "https://letterboxd.com/film/drunken-master/",
+        "votes": 70410
+      }
+    },
     "summary": {
       "article": "Drunken Master",
       "hasReception": false,
@@ -1630,6 +1875,74 @@
       "url": "https://www.youtube.com/watch?v=5T8GHGqvtOw"
     }
   },
+  "everything-everywhere-all-at-once-2022": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt6710474",
+        "score": 7.7,
+        "url": "https://www.imdb.com/title/tt6710474/",
+        "votes": 667477
+      },
+      "letterboxd": {
+        "id": "everything-everywhere-all-at-once",
+        "score": 4.23,
+        "url": "https://letterboxd.com/film/everything-everywhere-all-at-once/",
+        "votes": 4255165
+      }
+    },
+    "summary": {
+      "article": "Everything Everywhere All at Once",
+      "hasReception": true,
+      "reception": "At the 95th Academy Awards, it won seven out of the eleven awards it was nominated for: Best Picture, Best Actress (Yeoh), Best Supporting Actor (Quan), Best Supporting Actress (Curtis), Best Director and Best Original Screenplay for Kwan and Scheinert, and Best Editing. The film also won two Golden Globe Awards, five Critics' Choice Awards (including Best Picture), a BAFTA Award, and a record four SAG Awards (including Best Ensemble). The film garnered widespread critical acclaim. On the review aggregator website Rotten Tomatoes, 93% of 407 critics' reviews are positive, with an average rating of 8.5/10. The website's consensus reads: \"Led by an outstanding Michelle Yeoh, Everything Everywhere All at Once lives up to its title with an expertly calibrated assault on the senses.\" Metacritic, which uses a weighted average, assigned the film a score of 81 out of 100, based on 55 critics, indicating \"universal acclaim\".",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Everything Everywhere All at Once is a 2022 American absurdist comedy-drama film written and directed by Daniel Kwan and Daniel Scheinert (collectively known as Daniels) who produced it with Anthony and Joe Russo and Jonathan Wang. The film incorporates media from several genres, including surreal comedy, science fiction, fantasy, martial arts films, and immigrant narrative. Michelle Yeoh stars as Evelyn Quan Wang, a Chinese-American immigrant who, while being audited by the IRS, discovers that she must connect with parallel universe versions of herself to prevent a powerful being from destroying the multiverse.",
+      "summary": "Everything Everywhere All at Once is a 2022 American absurdist comedy-drama film written and directed by Daniel Kwan and Daniel Scheinert (collectively known as Daniels) who produced it with Anthony and Joe Russo and Jonathan Wang. The film incorporates media from several genres, including surreal comedy, science fiction, fantasy, martial arts films, and immigrant narrative. Michelle Yeoh stars as Evelyn Quan Wang, a Chinese-American immigrant who, while being audited by the IRS, discovers that she must connect with parallel universe versions of herself to prevent a powerful being from destroying the multiverse. At the 95th Academy Awards, it won seven out of the eleven awards it was nominated for: Best Picture, Best Actress (Yeoh), Best Supporting Actor (Quan), Best Supporting Actress (Curtis), Best Director and Best Original Screenplay for Kwan and Scheinert, and Best Editing. The film also won two Golden Globe Awards, five Critics' Choice Awards (including Best Picture), a BAFTA Award, and a record four SAG Awards (including Best Ensemble). The film garnered widespread critical acclaim. On the review aggregator website Rotten Tomatoes, 93% of 407 critics' reviews are positive, with an average rating of 8.5/10. The website's consensus reads: \"Led by an outstanding Michelle Yeoh, Everything Everywhere All at Once lives up to its title with an expertly calibrated assault on the senses.\" Metacritic, which uses a weighted average, assigned the film a score of 81 out of 100, based on 55 critics, indicating \"universal acclaim\".",
+      "url": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once"
+    },
+    "trailer": {
+      "channel": "Lionsgate Movies",
+      "id": "XJCwaMyo3bc",
+      "seconds": 163,
+      "title": "Everything Everywhere All At Once (2022 Movie) Official Trailer – Michelle Yeoh, Stephanie Hsu",
+      "url": "https://www.youtube.com/watch?v=XJCwaMyo3bc"
+    }
+  },
+  "evil-unbound-2025": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt33028976",
+        "score": 3.3,
+        "url": "https://www.imdb.com/title/tt33028976/",
+        "votes": 1806
+      },
+      "letterboxd": {
+        "id": "731-evil-unbound",
+        "score": 2.53,
+        "url": "https://letterboxd.com/film/731-evil-unbound/",
+        "votes": 1088
+      }
+    },
+    "summary": {
+      "article": "Evil Unbound",
+      "hasReception": false,
+      "reception": "The film received negative reviews and experienced review bombing online, leading to review site Douban not displaying its average rating.",
+      "sentences": 4,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Evil Unbound (Chinese: 731) is a 2025 Chinese historical drama film co-written and directed by Zhao Linshan, and starring Jiang Wu, Wang Zhiwen, and Li Naiwen. The film follows the story of atrocities committed by the Imperial Japanese Army's Unit 731 during the Second Sino-Japanese War and World War II. The film premiered in Harbin on 17 September 2025 with wide-release in China on 18 September 2025, coinciding with the 94th anniversary of the September 18 Incident, which marked the start of Empire of Japan's invasion of China.",
+      "summary": "Evil Unbound (Chinese: 731) is a 2025 Chinese historical drama film co-written and directed by Zhao Linshan, and starring Jiang Wu, Wang Zhiwen, and Li Naiwen. The film follows the story of atrocities committed by the Imperial Japanese Army's Unit 731 during the Second Sino-Japanese War and World War II. The film premiered in Harbin on 17 September 2025 with wide-release in China on 18 September 2025, coinciding with the 94th anniversary of the September 18 Incident, which marked the start of Empire of Japan's invasion of China. The film received negative reviews and experienced review bombing online, leading to review site Douban not displaying its average rating.",
+      "url": "https://en.wikipedia.org/wiki/Evil_Unbound"
+    },
+    "trailer": {
+      "channel": "AsianFilmFans",
+      "id": "Ig5s2jtCM0I",
+      "seconds": 72,
+      "title": "EVIL UNBOUND 731 - Trailer 2 (2025) 南京照相馆 [Wu Jiang, Zhiwen Wang, Irene Wan]",
+      "url": "https://www.youtube.com/watch?v=Ig5s2jtCM0I"
+    }
+  },
   "exiled-2006": {
     "summary": {
       "article": "Exiled (2006 film)",
@@ -1777,6 +2090,22 @@
       "story": "Fireflies in the Sun (Chinese: 误杀2) is a 2021 Chinese crime thriller film produced by Chen Sicheng, directed by Dai Mo, and starring Xiao Yang, Janice Man, and Simon Yam. Although the film reunites the same production team and the lead actor of Sheep Without a Shepherd, it is not a direct sequel to that film or its source Drishyam. It is a remake of the 2002 American thriller drama film John Q., which was directed by Nick Cassavetes and starring Denzel Washington. It follows the story of Lin Rilang, a father and husband whose son is diagnosed with an enlarged heart and gives all his efforts to collect money for his son's operation. The film premiered in China on 17 December 2021.",
       "summary": "Fireflies in the Sun (Chinese: 误杀2) is a 2021 Chinese crime thriller film produced by Chen Sicheng, directed by Dai Mo, and starring Xiao Yang, Janice Man, and Simon Yam. Although the film reunites the same production team and the lead actor of Sheep Without a Shepherd, it is not a direct sequel to that film or its source Drishyam. It is a remake of the 2002 American thriller drama film John Q., which was directed by Nick Cassavetes and starring Denzel Washington. It follows the story of Lin Rilang, a father and husband whose son is diagnosed with an enlarged heart and gives all his efforts to collect money for his son's operation. The film premiered in China on 17 December 2021.",
       "url": "https://en.wikipedia.org/wiki/Fireflies_in_the_Sun"
+    },
+    "trailer": {
+      "channel": "Far East Films",
+      "id": "BAB1krfi1RE",
+      "seconds": 99,
+      "title": "Sheep Without a Shepherd II (2021) 误杀2 - Movie Trailer - Far East Films",
+      "url": "https://www.youtube.com/watch?v=BAB1krfi1RE"
+    }
+  },
+  "fishes-flew-away-2025": {
+    "trailer": {
+      "channel": "new chinese movies",
+      "id": "4dwCFMQ-OSc",
+      "seconds": 59,
+      "title": "轻于鸿毛 Fishes Flew Away 2025 电影预告片 (中文字幕)",
+      "url": "https://www.youtube.com/watch?v=4dwCFMQ-OSc"
     }
   },
   "fist-of-fury-1972": {
@@ -1798,13 +2127,76 @@
       "url": "https://www.youtube.com/watch?v=jo9p60FeZ64"
     }
   },
+  "fist-of-legend-1994": {
+    "summary": {
+      "article": "Fist of Legend",
+      "hasReception": true,
+      "reception": "The film is considered one of Jet Li's best films, and one of the best martial arts films of all time. The film holds a 100% rating on Rotten Tomatoes. In the United Kingdom, the film (released as Jet Li's Fist of Legend) was watched by 1.1 million viewers on television in 2004, making it the year's seventh most-watched foreign-language film on television (below six other Hong Kong action films).",
+      "sentences": 7,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Fist of Legend (精武英雄) is a 1994 Hong Kong martial arts film directed by Gordon Chan from a screenplay by Chan, Lam Kee-to, and Kim Yip. It features martial arts choreography by Yuen Woo-ping and was produced by Jet Li, who also starred in the lead role of Chen Zhen. It is a remake of the 1972 martial arts film Fist of Fury starring Bruce Lee. It was released by Golden Harvest on 22 December 1994.",
+      "summary": "Fist of Legend (精武英雄) is a 1994 Hong Kong martial arts film directed by Gordon Chan from a screenplay by Chan, Lam Kee-to, and Kim Yip. It features martial arts choreography by Yuen Woo-ping and was produced by Jet Li, who also starred in the lead role of Chen Zhen. It is a remake of the 1972 martial arts film Fist of Fury starring Bruce Lee. It was released by Golden Harvest on 22 December 1994. The film is considered one of Jet Li's best films, and one of the best martial arts films of all time. The film holds a 100% rating on Rotten Tomatoes. In the United Kingdom, the film (released as Jet Li's Fist of Legend) was watched by 1.1 million viewers on television in 2004, making it the year's seventh most-watched foreign-language film on television (below six other Hong Kong action films).",
+      "url": "https://en.wikipedia.org/wiki/Fist_of_Legend"
+    },
+    "trailer": {
+      "channel": "StudioMars",
+      "id": "C1Gbj33ZjJQ",
+      "seconds": 167,
+      "title": "Fist of Legend (1994) Official Trailer HD English Sub",
+      "url": "https://www.youtube.com/watch?v=C1Gbj33ZjJQ"
+    }
+  },
   "flash-point-2007": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt0992911",
+        "score": 6.7,
+        "url": "https://www.imdb.com/title/tt0992911/",
+        "votes": 14773
+      },
+      "letterboxd": {
+        "id": "flash-point",
+        "score": 3.38,
+        "url": "https://letterboxd.com/film/flash-point/",
+        "votes": 8049
+      }
+    },
+    "summary": {
+      "article": "Flash Point (film)",
+      "hasReception": true,
+      "reception": "It was a box office hit during its two-month theatrical run in China, despite receiving mixed reviews. In mainland China, Flash Point grossed a total of RMB15 million (US$1.98 million) in its first three days of release, according to its Hong Kong production and sales house Mandarin Films. While in Hong Kong, it grossed over HK$3.67 million (US$470,047) on its opening weekend. At the end of its box office run in Hong Kong, the film had grossed a total of over HK$10 million.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Flash Point (traditional Chinese: 導火綫; simplified Chinese: 导火线) is a 2007 Hong Kong action film directed by Wilson Yip and written by Szeto Kam-Yuen and Nicholl Tang. It stars Donnie Yen, Shan Dong-bing, Nansun Shi and Zhang Zhao, alongside Louis Koo, Collin Chou, Lui Leung-wai, Fan Bingbing and Xing Yu. Yen plays Ma Jun, a police sergeant who plants his partner Wilson (Louis Koo) as a mole in a pursuit against a triad led by three Vietnamese brothers (played by Chou, Lui and Xing). It had also premiered at the \"Midnight Madness\" program of the 2007 Toronto International Film Festival. Flash Point was later given a limited theatrical release in North America on 14 March 2008, before being released on DVD by The Weinstein Company as part of Dragon Dynasty's collection of films. Flash Point opened in Hong Kong on 26 July 2007 and in China on 9 August 2007.",
+      "summary": "Flash Point (traditional Chinese: 導火綫; simplified Chinese: 导火线) is a 2007 Hong Kong action film directed by Wilson Yip and written by Szeto Kam-Yuen and Nicholl Tang. It stars Donnie Yen, Shan Dong-bing, Nansun Shi and Zhang Zhao, alongside Louis Koo, Collin Chou, Lui Leung-wai, Fan Bingbing and Xing Yu. Yen plays Ma Jun, a police sergeant who plants his partner Wilson (Louis Koo) as a mole in a pursuit against a triad led by three Vietnamese brothers (played by Chou, Lui and Xing). It was a box office hit during its two-month theatrical run in China, despite receiving mixed reviews. It had also premiered at the \"Midnight Madness\" program of the 2007 Toronto International Film Festival. Flash Point was later given a limited theatrical release in North America on 14 March 2008, before being released on DVD by The Weinstein Company as part of Dragon Dynasty's collection of films. Flash Point opened in Hong Kong on 26 July 2007 and in China on 9 August 2007. In mainland China, Flash Point grossed a total of RMB15 million (US$1.98 million) in its first three days of release, according to its Hong Kong production and sales house Mandarin Films. While in Hong Kong, it grossed over HK$3.67 million (US$470,047) on its opening weekend. At the end of its box office run in Hong Kong, the film had grossed a total of over HK$10 million.",
+      "url": "https://en.wikipedia.org/wiki/Flash_Point_(film)"
+    },
     "trailer": {
       "channel": "天馬電影 Pegasus Motion Pictures Official",
       "id": "2BVfX1aC9Nc",
       "seconds": 154,
       "title": "《導火綫》預告 Flash Point Trailer (2007)",
       "url": "https://www.youtube.com/watch?v=2BVfX1aC9Nc"
+    }
+  },
+  "florida-project-2017": {
+    "summary": {
+      "article": "The Florida Project",
+      "hasReception": true,
+      "reception": "The slice of life plot focuses on the summertime adventures of a six-year-old girl who lives with her unemployed single mother in a budget motel in Kissimmee, Florida. Prince's work earned her a Critics' Choice Movie Award for Best Young Performer, while Dafoe was judged to have given \"his finest performance in recent memory\", receiving Best Supporting Actor nods at the Academy Awards, Golden Globes, SAG Awards, Critics Choice Awards, and BAFTA Awards. Both the National Board of Review and the American Film Institute named The Florida Project one of the top ten films of the year. The Florida Project received critical acclaim upon its release, with particular praise for Baker's direction and the performances of Dafoe, Prince, and Vinaite. On review aggregator website Rotten Tomatoes, it has an approval rating of 96% based on 320 reviews, with an average rating of 8.8/10; the site's \"critics consensus\" reads: \"The Florida Project offers a colorfully empathetic look at an underrepresented part of the population that proves absorbing even as it raises sobering questions about modern America.\" On Metacritic, the film has a weighted average score of 92 out of 100 based on reviews from 44 critics.",
+      "sentences": 7,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "The Florida Project is a 2017 American drama film directed by Sean Baker, written by Baker and Chris Bergoch, and starring Bria Vinaite in her film debut, Brooklynn Prince, and Willem Dafoe, with Valeria Cotto, Christopher Rivera, and Caleb Landry Jones in supporting roles. It was many of the cast members' first film appearance.",
+      "summary": "The Florida Project is a 2017 American drama film directed by Sean Baker, written by Baker and Chris Bergoch, and starring Bria Vinaite in her film debut, Brooklynn Prince, and Willem Dafoe, with Valeria Cotto, Christopher Rivera, and Caleb Landry Jones in supporting roles. It was many of the cast members' first film appearance. The slice of life plot focuses on the summertime adventures of a six-year-old girl who lives with her unemployed single mother in a budget motel in Kissimmee, Florida. Prince's work earned her a Critics' Choice Movie Award for Best Young Performer, while Dafoe was judged to have given \"his finest performance in recent memory\", receiving Best Supporting Actor nods at the Academy Awards, Golden Globes, SAG Awards, Critics Choice Awards, and BAFTA Awards. Both the National Board of Review and the American Film Institute named The Florida Project one of the top ten films of the year. The Florida Project received critical acclaim upon its release, with particular praise for Baker's direction and the performances of Dafoe, Prince, and Vinaite. On review aggregator website Rotten Tomatoes, it has an approval rating of 96% based on 320 reviews, with an average rating of 8.8/10; the site's \"critics consensus\" reads: \"The Florida Project offers a colorfully empathetic look at an underrepresented part of the population that proves absorbing even as it raises sobering questions about modern America.\" On Metacritic, the film has a weighted average score of 92 out of 100 based on reviews from 44 critics.",
+      "url": "https://en.wikipedia.org/wiki/The_Florida_Project"
+    },
+    "trailer": {
+      "channel": "A24",
+      "id": "WwQ-NH1rRT4",
+      "seconds": 135,
+      "title": "The Florida Project | Official Trailer HD | A24",
+      "url": "https://www.youtube.com/watch?v=WwQ-NH1rRT4"
     }
   },
   "forrest-gump-1994": {
@@ -1983,6 +2375,21 @@
     }
   },
   "grave-of-the-fireflies-1988": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt0095327",
+        "score": 8.5,
+        "url": "https://www.imdb.com/title/tt0095327/",
+        "votes": 402386
+      },
+      "letterboxd": {
+        "id": "grave-of-the-fireflies",
+        "score": 4.48,
+        "url": "https://letterboxd.com/film/grave-of-the-fireflies/",
+        "votes": 1453787
+      }
+    },
     "summary": {
       "article": "Grave of the Fireflies",
       "hasReception": true,
@@ -2002,6 +2409,16 @@
     }
   },
   "happy-together-1997": {
+    "summary": {
+      "article": "Happy Together (1997 film)",
+      "hasReception": true,
+      "reception": "In 2016, the film was ranked the 3rd greatest LGBT film of all time in the British Film Institute poll. In 2018, it was ranked the 71st greatest foreign-language film of all time in the BBC poll. The film was generally well received in Hong Kong and has since been heavily analyzed by many Chinese and Hong Kongese scholars and film critics such as Rey Chow (周蕾) and 陳劍梅. A Hong Kong film review site called it an \"elliptical, quicksilver experiment\" that is \"pure Wong Kar-Wai, which is equal parts longing, regret, and pathetic beauty\" and applauding it for its cinematography. Edward Guthmann, of the San Francisco Chronicle, gave the film an ecstatic review, lavishing praise on Wong for his innovative cinematography and directorial approach; whilst naming Jack Kerouac and William Burroughs amongst those who would have been impressed by his film.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Happy Together (Chinese: 春光乍洩) is a 1997 Hong Kong romantic drama film written and directed by Wong Kar-wai and starring Leslie Cheung and Tony Leung Chiu-wai as a turbulent gay couple. The English title is inspired by the Turtles' 1967 song, which is covered by Danny Chung on the soundtrack. The Chinese title (previously used for Michelangelo Antonioni's Blowup) is an idiomatic expression suggesting \"the exposure of something intimate\". Due to the international recognition that the film received, it was reviewed in several major U.S. publications.",
+      "summary": "Happy Together (Chinese: 春光乍洩) is a 1997 Hong Kong romantic drama film written and directed by Wong Kar-wai and starring Leslie Cheung and Tony Leung Chiu-wai as a turbulent gay couple. The English title is inspired by the Turtles' 1967 song, which is covered by Danny Chung on the soundtrack. The Chinese title (previously used for Michelangelo Antonioni's Blowup) is an idiomatic expression suggesting \"the exposure of something intimate\". In 2016, the film was ranked the 3rd greatest LGBT film of all time in the British Film Institute poll. In 2018, it was ranked the 71st greatest foreign-language film of all time in the BBC poll. The film was generally well received in Hong Kong and has since been heavily analyzed by many Chinese and Hong Kongese scholars and film critics such as Rey Chow (周蕾) and 陳劍梅. A Hong Kong film review site called it an \"elliptical, quicksilver experiment\" that is \"pure Wong Kar-Wai, which is equal parts longing, regret, and pathetic beauty\" and applauding it for its cinematography. Due to the international recognition that the film received, it was reviewed in several major U.S. publications. Edward Guthmann, of the San Francisco Chronicle, gave the film an ecstatic review, lavishing praise on Wong for his innovative cinematography and directorial approach; whilst naming Jack Kerouac and William Burroughs amongst those who would have been impressed by his film.",
+      "url": "https://en.wikipedia.org/wiki/Happy_Together_(1997_film)"
+    },
     "trailer": {
       "channel": "Block 2 Distribution",
       "id": "5VPvFaAWX9U",
@@ -2149,6 +2566,40 @@
       "url": "https://www.youtube.com/watch?v=PGHj4z9INZU"
     }
   },
+  "her-story-2024": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt31807233",
+        "score": 7.5,
+        "url": "https://www.imdb.com/title/tt31807233/",
+        "votes": 2661
+      },
+      "letterboxd": {
+        "id": "her-story-2024",
+        "score": 3.92,
+        "url": "https://letterboxd.com/film/her-story-2024/",
+        "votes": 6960
+      }
+    },
+    "summary": {
+      "article": "Her Story (2024 film)",
+      "hasReception": true,
+      "reception": "The film received critical acclaim for its screenplay, direction and performances. On Chinese movie review website Douban, it is listed as the highest-rated Chinese-language film of 2024.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Her Story (Chinese: 好东西; pinyin: Hǎo dōngxi; lit. 'Good Things') is a 2024 Chinese comedy-drama film directed by Shao Yihui, and starring Song Jia, Zhong Chuxi, Zeng Mumei and Zhang Yu. The story revolves around Wang Tiemei, a single mother, and her child who move into a new home and become acquainted with their neighbor, Xiao Ye. The two women, each with contrasting personalities, form a unique bond. Weixing Huang from China Youth Daily stated that \"Her Story carries a somewhat complex array of themes. It’s not a perfect film, but that doesn’t take away from its strength as an outstanding realist work that confronts women’s experiences and addresses issues such as gender relations and parenting. With a warm and unguarded tone, it speaks directly to the heart. As Wang Tiemei says in a press release at the end of the film: “It is precisely because we are optimistic and confident enough that we can face tragedy head-on.” Compared to other films in the same genre, Her Story adopts a more lighthearted and humorous narrative approach.",
+      "summary": "Her Story (Chinese: 好东西; pinyin: Hǎo dōngxi; lit. 'Good Things') is a 2024 Chinese comedy-drama film directed by Shao Yihui, and starring Song Jia, Zhong Chuxi, Zeng Mumei and Zhang Yu. The story revolves around Wang Tiemei, a single mother, and her child who move into a new home and become acquainted with their neighbor, Xiao Ye. The two women, each with contrasting personalities, form a unique bond. The film received critical acclaim for its screenplay, direction and performances. On Chinese movie review website Douban, it is listed as the highest-rated Chinese-language film of 2024. Weixing Huang from China Youth Daily stated that \"Her Story carries a somewhat complex array of themes. It’s not a perfect film, but that doesn’t take away from its strength as an outstanding realist work that confronts women’s experiences and addresses issues such as gender relations and parenting. With a warm and unguarded tone, it speaks directly to the heart. As Wang Tiemei says in a press release at the end of the film: “It is precisely because we are optimistic and confident enough that we can face tragedy head-on.” Compared to other films in the same genre, Her Story adopts a more lighthearted and humorous narrative approach.",
+      "url": "https://en.wikipedia.org/wiki/Her_Story_(2024_film)"
+    },
+    "trailer": {
+      "channel": "華語預告片精選 X 熊貓竹Panda Bamboo",
+      "id": "o-o91w1VauM",
+      "seconds": 92,
+      "title": "📽️     好東西 |官方預告片(2024)|  Her Story  |Official Trailer(2024)",
+      "url": "https://www.youtube.com/watch?v=o-o91w1VauM"
+    }
+  },
   "hero-2002": {
     "scores": {
       "fetched": "2026-09-22",
@@ -2249,6 +2700,31 @@
     }
   },
   "hope-2026": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt27369017",
+        "score": 6.5,
+        "url": "https://www.imdb.com/title/tt27369017/",
+        "votes": 37584
+      },
+      "letterboxd": {
+        "id": "hope-2026",
+        "score": 3.14,
+        "url": "https://letterboxd.com/film/hope-2026/",
+        "votes": 288947
+      }
+    },
+    "summary": {
+      "article": "Hope (2026 film)",
+      "hasReception": true,
+      "reception": "Hope had its world premiere in the main competition of the 2026 Cannes Film Festival on May 17, 2026, where it competed for the Palme d'Or. The film received generally positive reviews from critics, with criticisms towards the visual effects. On review aggregation website Rotten Tomatoes, 80% of 189 critics' reviews are positive, with an average rating of 7.1/10. The website’s consensus reads: \"An unhinged sci-fi epic that boasts awe-inspiring production design and amusingly quaint visual effects, Na Hong-jin's Hope gets the adrenaline pumping whenever it focuses on the unraveling of its hapless human heroes.\"  On Metacritic, the film has a score of 67 out of 100, based on reviews from 37 critics, indicating \"generally favorable\" reviews.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Hope (Korean: 호프) is a 2026 South Korean epic science fiction monster film written, directed, and co-produced by Na Hong-jin. Featuring an ensemble cast including Hwang Jung-min, Zo In-sung, Jung Ho-yeon, Taylor Russell, Cameron Britton, Alicia Vikander, and Michael Fassbender, the film centers on a village police chief and his rookie deputy who must defend his local community from a mysterious creature, while a local hunting party finds itself being hunted deep in the mountains. It was released theatrically by Plus M Entertainment in South Korea on July 15. Nicholas Barber from BBC gave the movie four out of five stars.",
+      "summary": "Hope (Korean: 호프) is a 2026 South Korean epic science fiction monster film written, directed, and co-produced by Na Hong-jin. Featuring an ensemble cast including Hwang Jung-min, Zo In-sung, Jung Ho-yeon, Taylor Russell, Cameron Britton, Alicia Vikander, and Michael Fassbender, the film centers on a village police chief and his rookie deputy who must defend his local community from a mysterious creature, while a local hunting party finds itself being hunted deep in the mountains. Hope had its world premiere in the main competition of the 2026 Cannes Film Festival on May 17, 2026, where it competed for the Palme d'Or. It was released theatrically by Plus M Entertainment in South Korea on July 15. The film received generally positive reviews from critics, with criticisms towards the visual effects. On review aggregation website Rotten Tomatoes, 80% of 189 critics' reviews are positive, with an average rating of 7.1/10. The website’s consensus reads: \"An unhinged sci-fi epic that boasts awe-inspiring production design and amusingly quaint visual effects, Na Hong-jin's Hope gets the adrenaline pumping whenever it focuses on the unraveling of its hapless human heroes.\"  On Metacritic, the film has a score of 67 out of 100, based on reviews from 37 critics, indicating \"generally favorable\" reviews. Nicholas Barber from BBC gave the movie four out of five stars.",
+      "url": "https://en.wikipedia.org/wiki/Hope_(2026_film)"
+    },
     "trailer": {
       "channel": "MUBI",
       "id": "mYRc2Gl7geY",
@@ -2274,6 +2750,40 @@
       "seconds": 102,
       "title": "'' house of flying daggers '' - official trailer 2004.",
       "url": "https://www.youtube.com/watch?v=Q2wESvbtVLE"
+    }
+  },
+  "how-to-make-millions-before-grandma-dies-2024": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt31392609",
+        "score": 7.9,
+        "url": "https://www.imdb.com/title/tt31392609/",
+        "votes": 23984
+      },
+      "letterboxd": {
+        "id": "how-to-make-millions-before-grandma-dies",
+        "score": 4.37,
+        "url": "https://letterboxd.com/film/how-to-make-millions-before-grandma-dies/",
+        "votes": 312240
+      }
+    },
+    "summary": {
+      "article": "How to Make Millions Before Grandma Dies",
+      "hasReception": true,
+      "reception": "It received praise from critics for its direction, screenplay, cast performances, music, and heavy emotional weight. The film was selected as Thailand's entry for Best International Feature Film at the 97th Academy Awards and became Thailand's first submission to advance to the 15-film shortlist, but was not nominated. On the review aggregator website Rotten Tomatoes, 100% of 39 critics' reviews are positive, with an average rating of 7.9/10. The site's critical consensus reads, \"A comedy of generational manners that blossoms into a sweet tearjerker, How to Make Millions Before Grandma Dies bets big on earnestness and hits the jackpot.\" Audiences polled by Rotten Tomatoes gave the film an average rating of 96%, and audiences rated the film 8.9/10 based on 140,000 reviews on the Chinese review platform Douban. Metacritic, which uses a weighted average, assigned the film a score of 74 out of 100, based on 10 critics, indicating \"generally favorable\" reviews.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "How to Make Millions Before Grandma Dies, known in Thai as Lahn Mah, is a 2024 Thai comedy drama film directed by Pat Boonnitipat (in his directorial debut) from a screenplay written by Pat and Thodsapon Thiptinnakorn. It stars Putthipong Assaratanakul and Usha Seamkhum in their debut feature film roles. In the film, M (Putthipong), a university dropout low on money, volunteers to take care of his terminally ill grandmother (Usha) in the hope of pocketing her inheritance.",
+      "summary": "How to Make Millions Before Grandma Dies, known in Thai as Lahn Mah, is a 2024 Thai comedy drama film directed by Pat Boonnitipat (in his directorial debut) from a screenplay written by Pat and Thodsapon Thiptinnakorn. It stars Putthipong Assaratanakul and Usha Seamkhum in their debut feature film roles. In the film, M (Putthipong), a university dropout low on money, volunteers to take care of his terminally ill grandmother (Usha) in the hope of pocketing her inheritance. It received praise from critics for its direction, screenplay, cast performances, music, and heavy emotional weight. The film was selected as Thailand's entry for Best International Feature Film at the 97th Academy Awards and became Thailand's first submission to advance to the 15-film shortlist, but was not nominated. On the review aggregator website Rotten Tomatoes, 100% of 39 critics' reviews are positive, with an average rating of 7.9/10. The site's critical consensus reads, \"A comedy of generational manners that blossoms into a sweet tearjerker, How to Make Millions Before Grandma Dies bets big on earnestness and hits the jackpot.\" Audiences polled by Rotten Tomatoes gave the film an average rating of 96%, and audiences rated the film 8.9/10 based on 140,000 reviews on the Chinese review platform Douban. Metacritic, which uses a weighted average, assigned the film a score of 74 out of 100, based on 10 critics, indicating \"generally favorable\" reviews.",
+      "url": "https://en.wikipedia.org/wiki/How_to_Make_Millions_Before_Grandma_Dies"
+    },
+    "trailer": {
+      "channel": "Netflix Malaysia",
+      "id": "0lpXPWKpSY4",
+      "seconds": 181,
+      "title": "How to Make Millions Before Grandma Dies | Official Trailer | Netflix",
+      "url": "https://www.youtube.com/watch?v=0lpXPWKpSY4"
     }
   },
   "howl-s-moving-castle-2004": {
@@ -2594,6 +3104,25 @@
       "url": "https://www.youtube.com/watch?v=BSwVBI_HcFo"
     }
   },
+  "john-wick-2014": {
+    "summary": {
+      "article": "John Wick (film)",
+      "hasReception": true,
+      "reception": "John Wick received generally positive reviews. On the website Rotten Tomatoes, the film has an 86% approval rating from the aggregated reviews of 225 critics and an average score of 6.9/10. The consensus reads; \"Stylish, thrilling, and giddily kinetic, John Wick serves as a satisfying return to action for Keanu Reeves – and what looks like it could be the first of a franchise\". The film has a score of 68 out of 100 on Metacritic based on 40 critics, indicating \"generally favorable\" reviews.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "John Wick is a 2014 American action thriller film directed by Chad Stahelski and written by Derek Kolstad. Keanu Reeves stars as John Wick, a legendary hitman who comes out of retirement to seek revenge against the men who killed his dog, a final gift from his recently deceased wife. The film also stars Michael Nyqvist, Alfie Allen, Adrianne Palicki, Bridget Moynahan, Dean Winters, Ian McShane, John Leguizamo, and Willem Dafoe. John Wick began a successful franchise which includes three sequels, John Wick: Chapter 2 (2017), John Wick: Chapter 3 – Parabellum (2019), and John Wick: Chapter 4 (2023), the prequel television series The Continental (2023), and the spin-off film Ballerina (2025), as well as video games and comic books. It is seen as having revitalized the action genre and popularized long single takes with choreographed, detailed action.",
+      "summary": "John Wick is a 2014 American action thriller film directed by Chad Stahelski and written by Derek Kolstad. Keanu Reeves stars as John Wick, a legendary hitman who comes out of retirement to seek revenge against the men who killed his dog, a final gift from his recently deceased wife. The film also stars Michael Nyqvist, Alfie Allen, Adrianne Palicki, Bridget Moynahan, Dean Winters, Ian McShane, John Leguizamo, and Willem Dafoe. John Wick began a successful franchise which includes three sequels, John Wick: Chapter 2 (2017), John Wick: Chapter 3 – Parabellum (2019), and John Wick: Chapter 4 (2023), the prequel television series The Continental (2023), and the spin-off film Ballerina (2025), as well as video games and comic books. It is seen as having revitalized the action genre and popularized long single takes with choreographed, detailed action. John Wick received generally positive reviews. On the website Rotten Tomatoes, the film has an 86% approval rating from the aggregated reviews of 225 critics and an average score of 6.9/10. The consensus reads; \"Stylish, thrilling, and giddily kinetic, John Wick serves as a satisfying return to action for Keanu Reeves – and what looks like it could be the first of a franchise\". The film has a score of 68 out of 100 on Metacritic based on 40 critics, indicating \"generally favorable\" reviews.",
+      "url": "https://en.wikipedia.org/wiki/John_Wick_(film)"
+    },
+    "trailer": {
+      "channel": "Roadshow Films",
+      "id": "RRUdo1bcrhU",
+      "seconds": 144,
+      "title": "John Wick (2014) Official Trailer [HD]",
+      "url": "https://www.youtube.com/watch?v=RRUdo1bcrhU"
+    }
+  },
   "joker-2019": {
     "summary": {
       "article": "Joker (2019 film)",
@@ -2653,27 +3182,38 @@
       "url": "https://www.youtube.com/watch?v=uPzOyzsnmio"
     }
   },
-  "keanu": {
+  "keanu-2016": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt4139124",
         "score": 6.2,
         "url": "https://www.imdb.com/title/tt4139124/",
-        "votes": 56040
+        "votes": 56576
       },
       "letterboxd": {
         "id": "keanu",
         "score": 3.03,
         "url": "https://letterboxd.com/film/keanu/",
-        "votes": 78948
-      },
-      "rottenTomatoes": {
-        "audience": 55,
-        "critics": 78,
-        "id": "m/keanu_2016",
-        "url": "https://www.rottentomatoes.com/m/keanu_2016"
+        "votes": 83806
       }
+    },
+    "summary": {
+      "article": "Keanu (film)",
+      "hasReception": true,
+      "reception": "It received generally positive reviews from critics and was a commercial success. It grossed $20 million against its $15 million budget. On Rotten Tomatoes, the film holds an approval rating of 78% based on 182 reviews, with an average rating of 6.40/10. The site's critical consensus reads, \"Keanu's absurd premise and compulsively watchable starring duo add up to an agreeably fast-paced comedy that hits more than enough targets to make up for the misses.\" On Metacritic, the film has a weighted average score of 63 out of 100, based on 35 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Keanu is a 2016 American buddy action comedy film directed by Peter Atencio (in his feature length directorial debut), and written by Jordan Peele and Alex Rubens. The film stars Peele and Keegan-Michael Key in their first film as lead actors following five seasons of their sketch TV series. It also features Tiffany Haddish, Method Man, Nia Long, Will Forte, and Keanu Reeves as the voice of the title character.",
+      "summary": "Keanu is a 2016 American buddy action comedy film directed by Peter Atencio (in his feature length directorial debut), and written by Jordan Peele and Alex Rubens. The film stars Peele and Keegan-Michael Key in their first film as lead actors following five seasons of their sketch TV series. It also features Tiffany Haddish, Method Man, Nia Long, Will Forte, and Keanu Reeves as the voice of the title character. It received generally positive reviews from critics and was a commercial success. It grossed $20 million against its $15 million budget. On Rotten Tomatoes, the film holds an approval rating of 78% based on 182 reviews, with an average rating of 6.40/10. The site's critical consensus reads, \"Keanu's absurd premise and compulsively watchable starring duo add up to an agreeably fast-paced comedy that hits more than enough targets to make up for the misses.\" On Metacritic, the film has a weighted average score of 63 out of 100, based on 35 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale.",
+      "url": "https://en.wikipedia.org/wiki/Keanu_(film)"
+    },
+    "trailer": {
+      "channel": "Warner Bros.",
+      "id": "K9zy27apgI8",
+      "seconds": 151,
+      "title": "Keanu - Official Trailer [HD]",
+      "url": "https://www.youtube.com/watch?v=K9zy27apgI8"
     }
   },
   "kiki-s-delivery-service-1989": {
@@ -3389,6 +3929,17 @@
     }
   },
   "neko-samurai-2014": {
+    "summary": {
+      "article": "猫侍",
+      "hasReception": false,
+      "language": "Japanese",
+      "reception": "",
+      "sentences": 5,
+      "source": "Japanese Wikipedia (CC BY-SA 4.0), translated",
+      "story": "Neko Samurai (Japanese: 猫侍) is a Japanese period television drama first broadcast in October 2013, and a theatrical film version was released on 1 March 2014. It is the tenth in AMG's series of animal dramas, and the first set in the Edo period; it was filmed at Nikkō Edomura with the park's full cooperation. Madarame Kyūtarō (Kazuki Kitamura), a former sword instructor of the Kaga domain once feared as \"the Mottled Demon\", has lost his position and goes alone to Edo, where he lives in poverty as a rōnin. Sent to kill a cat named Tamanojō, he ends up living with her instead, and struggles with caring for her as much as with making a living, until the two become as close as family. In the film version it is revealed that he was dismissed for refusing to act as second at a ritual suicide.",
+      "summary": "Neko Samurai (Japanese: 猫侍) is a Japanese period television drama first broadcast in October 2013, and a theatrical film version was released on 1 March 2014. It is the tenth in AMG's series of animal dramas, and the first set in the Edo period; it was filmed at Nikkō Edomura with the park's full cooperation. Madarame Kyūtarō (Kazuki Kitamura), a former sword instructor of the Kaga domain once feared as \"the Mottled Demon\", has lost his position and goes alone to Edo, where he lives in poverty as a rōnin. Sent to kill a cat named Tamanojō, he ends up living with her instead, and struggles with caring for her as much as with making a living, until the two become as close as family. In the film version it is revealed that he was dismissed for refusing to act as second at a ritual suicide.",
+      "url": "https://ja.wikipedia.org/wiki/%E7%8C%AB%E4%BE%8D"
+    },
     "trailer": {
       "channel": "Dreambox Media",
       "id": "V7vuR6FNiUI",
@@ -3604,6 +4155,25 @@
       "url": "https://www.youtube.com/watch?v=6vWSoSki3XI"
     }
   },
+  "once-upon-a-time-in-the-middle-east-2026": {
+    "summary": {
+      "article": "Once Upon a Time in the Middle East",
+      "hasReception": true,
+      "reception": "It was selected as the Chinese entry for Best International Feature Film at the 99th Academy Awards. On the review aggregator website Rotten Tomatoes, the film holds an approval rating of 100% based on 15 reviews, with an average rating of 8.7/10. Once Upon a Time in the Middle East received exceptionally positive reviews on Chinese-language websites, earning an 8.7, 9.7, and 9.9 out of 10 score on Douban, Maoyan, and Tao Piao Piao respectively. Several critics praised Shen Teng's dramatic range and described his \"restrained\" performance as a departure from his previous comedic roles.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Once Upon a Time in the Middle East (Chinese: 欢迎来龙餐馆; pinyin: Huānyíng lái Lóng Cānguǎn; Arabic: مرحبًا بكم في مطعمِ التنينِ, romanized: Marhaban bikum fi maṭ'am al-tannin, lit. 'Welcome to the Loong Restaurant') is a 2026 Chinese war film written and directed by Wen Muye and starring Shen Teng and Jiang Qiming. It tells the story of Xu Fu, a philanthropic chef at a Chinese restaurant in the fictional city of Bahata in the Middle East. When a war erupts with the United States, he transforms his restaurant into a refuge for a group of orphans trapped in the city, but he is caught in the crossfire. Wen explained that he did not want to \"limit it to any particular war\" in history and emphasized the film's timeless and universal human themes, saying that the film's story could even be playing out in the present day. The South China Morning Post commended the film for its \"thundering action and heart-wrenching tension\", with the caveat that the messaging was \"never subtle\".",
+      "summary": "Once Upon a Time in the Middle East (Chinese: 欢迎来龙餐馆; pinyin: Huānyíng lái Lóng Cānguǎn; Arabic: مرحبًا بكم في مطعمِ التنينِ, romanized: Marhaban bikum fi maṭ'am al-tannin, lit. 'Welcome to the Loong Restaurant') is a 2026 Chinese war film written and directed by Wen Muye and starring Shen Teng and Jiang Qiming. It tells the story of Xu Fu, a philanthropic chef at a Chinese restaurant in the fictional city of Bahata in the Middle East. When a war erupts with the United States, he transforms his restaurant into a refuge for a group of orphans trapped in the city, but he is caught in the crossfire. Wen explained that he did not want to \"limit it to any particular war\" in history and emphasized the film's timeless and universal human themes, saying that the film's story could even be playing out in the present day. It was selected as the Chinese entry for Best International Feature Film at the 99th Academy Awards. On the review aggregator website Rotten Tomatoes, the film holds an approval rating of 100% based on 15 reviews, with an average rating of 8.7/10. Once Upon a Time in the Middle East received exceptionally positive reviews on Chinese-language websites, earning an 8.7, 9.7, and 9.9 out of 10 score on Douban, Maoyan, and Tao Piao Piao respectively. The South China Morning Post commended the film for its \"thundering action and heart-wrenching tension\", with the caveat that the messaging was \"never subtle\". Several critics praised Shen Teng's dramatic range and described his \"restrained\" performance as a departure from his previous comedic roles.",
+      "url": "https://en.wikipedia.org/wiki/Once_Upon_a_Time_in_the_Middle_East"
+    },
+    "trailer": {
+      "channel": "ONE Media +",
+      "id": "wKBTfrR8DHY",
+      "seconds": 157,
+      "title": "ONCE UPON A TIME IN THE MIDDLE EAST Official Trailer (2026)",
+      "url": "https://www.youtube.com/watch?v=wKBTfrR8DHY"
+    }
+  },
   "one-battle-after-another-2025": {
     "scores": {
       "fetched": "2026-09-22",
@@ -3800,6 +4370,40 @@
       "seconds": 112,
       "title": "Parasite 기생충 - Official Trailer",
       "url": "https://www.youtube.com/watch?v=SEUXfv87Wpk"
+    }
+  },
+  "passengers-2016": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt1355644",
+        "score": 7.0,
+        "url": "https://www.imdb.com/title/tt1355644/",
+        "votes": 509078
+      },
+      "letterboxd": {
+        "id": "passengers-2016",
+        "score": 2.94,
+        "url": "https://letterboxd.com/film/passengers-2016/",
+        "votes": 782221
+      }
+    },
+    "summary": {
+      "article": "Passengers (2016 film)",
+      "hasReception": true,
+      "reception": "The film received mixed reviews from critics, although the performances of Lawrence and Pratt were praised, and grossed $303 million against a $110–150 million budget. It was nominated for Best Original Score and Best Production Design at the 89th Academy Awards. On Rotten Tomatoes, Passengers holds an approval rating of 30% based on 287 reviews, with an average rating of 5/10. The website's critical consensus reads: \"Passengers proves Chris Pratt and Jennifer Lawrence work well together–and that even their chemistry isn't enough to overcome a fatally flawed story.\" On Metacritic, the film has a weighted average score of 41 out of 100, based on 48 critics, indicating \"mixed or average reviews.\" Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, while PostTrak reported filmgoers gave it a 77% overall positive score.",
+      "sentences": 7,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Passengers is a 2016 American science fiction romance film directed by Morten Tyldum, written by Jon Spaihts and starring Jennifer Lawrence and Chris Pratt. The supporting cast includes Michael Sheen, Laurence Fishburne, and Andy Garcia. The film follows two passengers on an interstellar spacecraft carrying thousands of people to a colony on a 120-year journey from Earth, when the two are awakened 90 years early from their suspended hibernation.",
+      "summary": "Passengers is a 2016 American science fiction romance film directed by Morten Tyldum, written by Jon Spaihts and starring Jennifer Lawrence and Chris Pratt. The supporting cast includes Michael Sheen, Laurence Fishburne, and Andy Garcia. The film follows two passengers on an interstellar spacecraft carrying thousands of people to a colony on a 120-year journey from Earth, when the two are awakened 90 years early from their suspended hibernation. The film received mixed reviews from critics, although the performances of Lawrence and Pratt were praised, and grossed $303 million against a $110–150 million budget. It was nominated for Best Original Score and Best Production Design at the 89th Academy Awards. On Rotten Tomatoes, Passengers holds an approval rating of 30% based on 287 reviews, with an average rating of 5/10. The website's critical consensus reads: \"Passengers proves Chris Pratt and Jennifer Lawrence work well together–and that even their chemistry isn't enough to overcome a fatally flawed story.\" On Metacritic, the film has a weighted average score of 41 out of 100, based on 48 critics, indicating \"mixed or average reviews.\" Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, while PostTrak reported filmgoers gave it a 77% overall positive score.",
+      "url": "https://en.wikipedia.org/wiki/Passengers_(2016_film)"
+    },
+    "trailer": {
+      "channel": "Sony Pictures Entertainment",
+      "id": "7BWWWQzTpNU",
+      "seconds": 163,
+      "title": "PASSENGERS - Official Trailer (HD)",
+      "url": "https://www.youtube.com/watch?v=7BWWWQzTpNU"
     }
   },
   "past-lives-2023": {
@@ -4059,27 +4663,38 @@
       "url": "https://www.youtube.com/watch?v=4OiMOHRDs14"
     }
   },
-  "project-hail-mary": {
+  "project-hail-mary-2026": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt12042730",
         "score": 8.2,
         "url": "https://www.imdb.com/title/tt12042730/",
-        "votes": 551923
+        "votes": 612354
       },
       "letterboxd": {
         "id": "project-hail-mary",
         "score": 4.31,
         "url": "https://letterboxd.com/film/project-hail-mary/",
-        "votes": 4479151
-      },
-      "rottenTomatoes": {
-        "audience": 95,
-        "critics": 95,
-        "id": "m/project_hail_mary",
-        "url": "https://www.rottentomatoes.com/m/project_hail_mary"
+        "votes": 4851324
       }
+    },
+    "summary": {
+      "article": "Project Hail Mary (film)",
+      "hasReception": true,
+      "reception": "It received critical acclaim and was a commercial success, grossing over $685 million worldwide and becoming the seventh-highest-grossing film of 2026. On the review aggregator website Rotten Tomatoes, 95% of 430 critics' reviews are positive, with an average rating of 8.2/10. The website's consensus reads: \"A visually dazzling space odyssey that's carried along effortlessly by the gravitational pull of Ryan Gosling at his most winning, Project Hail Mary is a near-miraculous fusion of smarts and heart.\" Metacritic, which uses a weighted average, assigned the film a score of 77 out of 100, based on 60 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an \"A\" on an A+ to F scale.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Project Hail Mary is a 2026 American science fiction film produced and directed by Phil Lord and Christopher Miller and written by Drew Goddard, based on the 2021 novel by Andy Weir. It stars Ryan Gosling, who also produced the film, as Ryland Grace, with Sandra Hüller, James Ortiz, and Lionel Boyce in supporting roles. The story follows Ryland Grace, a middle school teacher who awakens aboard an interstellar spacecraft with no memory of how he got there. Project Hail Mary premiered in London on March 9, 2026, and was released in the United States by Amazon MGM Studios on March 20, with Sony Pictures Releasing International releasing in other territories. The film received an average rating of 8 out of 10 from Cine21.",
+      "summary": "Project Hail Mary is a 2026 American science fiction film produced and directed by Phil Lord and Christopher Miller and written by Drew Goddard, based on the 2021 novel by Andy Weir. It stars Ryan Gosling, who also produced the film, as Ryland Grace, with Sandra Hüller, James Ortiz, and Lionel Boyce in supporting roles. The story follows Ryland Grace, a middle school teacher who awakens aboard an interstellar spacecraft with no memory of how he got there. Project Hail Mary premiered in London on March 9, 2026, and was released in the United States by Amazon MGM Studios on March 20, with Sony Pictures Releasing International releasing in other territories. It received critical acclaim and was a commercial success, grossing over $685 million worldwide and becoming the seventh-highest-grossing film of 2026. On the review aggregator website Rotten Tomatoes, 95% of 430 critics' reviews are positive, with an average rating of 8.2/10. The website's consensus reads: \"A visually dazzling space odyssey that's carried along effortlessly by the gravitational pull of Ryan Gosling at his most winning, Project Hail Mary is a near-miraculous fusion of smarts and heart.\" Metacritic, which uses a weighted average, assigned the film a score of 77 out of 100, based on 60 critics, indicating \"generally favorable\" reviews. Audiences polled by CinemaScore gave the film an \"A\" on an A+ to F scale. The film received an average rating of 8 out of 10 from Cine21.",
+      "url": "https://en.wikipedia.org/wiki/Project_Hail_Mary_(film)"
+    },
+    "trailer": {
+      "channel": "Sony Pictures New Zealand Official",
+      "id": "H6r2vHk3fL0",
+      "seconds": 182,
+      "title": "PROJECT HAIL MARY - Official Trailer - In Cinemas March, 2026",
+      "url": "https://www.youtube.com/watch?v=H6r2vHk3fL0"
     }
   },
   "pulp-fiction-1994": {
@@ -4335,6 +4950,40 @@
       "url": "https://www.youtube.com/watch?v=GWhUEKyTU6I"
     }
   },
+  "shadow-2018": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt6864046",
+        "score": 7.0,
+        "url": "https://www.imdb.com/title/tt6864046/",
+        "votes": 20230
+      },
+      "letterboxd": {
+        "id": "shadow-2018",
+        "score": 3.64,
+        "url": "https://letterboxd.com/film/shadow-2018/",
+        "votes": 33658
+      }
+    },
+    "summary": {
+      "article": "Shadow (2018 film)",
+      "hasReception": true,
+      "reception": "Shadow was lauded by critics upon its release for its cinematography and set design. On the film review aggregator website Rotten Tomatoes, the film has an approval rating of 94% based on 103 reviews and an average rating of 7.6/10. The website's critical consensus reads, \"Beautifully filmed and inventively choreographed, Shadow is a thrilling and visually sumptuous wuxia epic that finds director Zhang Yimou near peak form.\" On Metacritic, the film has an average score of 81 out of 100, based on 25 critics, indicating \"universal acclaim\".",
+      "sentences": 6,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Shadow (影; pinyin: Yǐng) is a 2018 wuxia film directed by Zhang Yimou, starring Deng Chao, Sun Li, Zheng Kai, Wang Qianyuan, Hu Jun, Wang Jingchun, Guan Xiaotong, and Leo Wu. A Chinese-Hong Kong co-production, the story is adapted from the play Jingzhou of the Three Kingdoms (三国·荆州) by Zhu Sujin, who also wrote the screenplay for the 2010 television series Three Kingdoms. It was screened at the 75th Venice International Film Festival, the 2018 Toronto International Film Festival, and the 2018 BFI London Film Festival. It was theatrically released in Hong Kong on 17 January 2019, as well as in Australia, Canada, Ireland, New Zealand, the United Kingdom, and the United States within 2019.",
+      "summary": "Shadow (影; pinyin: Yǐng) is a 2018 wuxia film directed by Zhang Yimou, starring Deng Chao, Sun Li, Zheng Kai, Wang Qianyuan, Hu Jun, Wang Jingchun, Guan Xiaotong, and Leo Wu. A Chinese-Hong Kong co-production, the story is adapted from the play Jingzhou of the Three Kingdoms (三国·荆州) by Zhu Sujin, who also wrote the screenplay for the 2010 television series Three Kingdoms. It was screened at the 75th Venice International Film Festival, the 2018 Toronto International Film Festival, and the 2018 BFI London Film Festival. It was theatrically released in Hong Kong on 17 January 2019, as well as in Australia, Canada, Ireland, New Zealand, the United Kingdom, and the United States within 2019. Shadow was lauded by critics upon its release for its cinematography and set design. On the film review aggregator website Rotten Tomatoes, the film has an approval rating of 94% based on 103 reviews and an average rating of 7.6/10. The website's critical consensus reads, \"Beautifully filmed and inventively choreographed, Shadow is a thrilling and visually sumptuous wuxia epic that finds director Zhang Yimou near peak form.\" On Metacritic, the film has an average score of 81 out of 100, based on 25 critics, indicating \"universal acclaim\".",
+      "url": "https://en.wikipedia.org/wiki/Shadow_(2018_film)"
+    },
+    "trailer": {
+      "channel": "FilmIsNow Action Movies",
+      "id": "BqHg2pRed3M",
+      "seconds": 135,
+      "title": "SHADOW (2019) US Trailer | Zhang Yimou Epic Action Movie",
+      "url": "https://www.youtube.com/watch?v=BqHg2pRed3M"
+    }
+  },
   "shang-chi-and-the-legend-of-the-ten-rings-2021": {
     "scores": {
       "fetched": "2026-09-22",
@@ -4375,6 +5024,25 @@
       "url": "https://www.youtube.com/watch?v=8YjFbMbfXaQ"
     }
   },
+  "sheep-without-a-shepherd-2019": {
+    "summary": {
+      "article": "Sheep Without a Shepherd",
+      "hasReception": true,
+      "reception": "It became the 9th highest-grossing Chinese film in 2019, grossing US$199 million. The film holds an approval rating of 100% on Rotten Tomatoes based on 15 reviews with an average rating of 7.3/10. It received a 73 out of 100 score on Metacritic based on five reviews. It was nominated at the 6th Douban Film Annual Awards for the category of Top Rated Chinese Movie.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Sheep Without a Shepherd (Chinese: 误杀; pinyin: Wù Shā; lit. 'Manslaughter') is a 2019 Chinese crime drama film directed by Sam Quah (柯汶利) and produced by Chen Sicheng. It is an official remake of the 2013 Indian Malayalam film Drishyam. The film stars Xiao Yang, Tan Zhuo, and Joan Chen. Sheep Without a Shepherd was released in China on 13 December 2019 in conventional and IMAX formats.",
+      "summary": "Sheep Without a Shepherd (Chinese: 误杀; pinyin: Wù Shā; lit. 'Manslaughter') is a 2019 Chinese crime drama film directed by Sam Quah (柯汶利) and produced by Chen Sicheng. It is an official remake of the 2013 Indian Malayalam film Drishyam. The film stars Xiao Yang, Tan Zhuo, and Joan Chen. Sheep Without a Shepherd was released in China on 13 December 2019 in conventional and IMAX formats. It became the 9th highest-grossing Chinese film in 2019, grossing US$199 million. The film holds an approval rating of 100% on Rotten Tomatoes based on 15 reviews with an average rating of 7.3/10. It received a 73 out of 100 score on Metacritic based on five reviews. It was nominated at the 6th Douban Film Annual Awards for the category of Top Rated Chinese Movie.",
+      "url": "https://en.wikipedia.org/wiki/Sheep_Without_a_Shepherd"
+    },
+    "trailer": {
+      "channel": "Artsploitation Films",
+      "id": "FdrZWCpmCsA",
+      "seconds": 93,
+      "title": "Sheep Without A Shepherd | Official Trailer",
+      "url": "https://www.youtube.com/watch?v=FdrZWCpmCsA"
+    }
+  },
   "shortcomings-2023": {
     "scores": {
       "fetched": "2026-09-22",
@@ -4413,6 +5081,40 @@
       "seconds": 124,
       "title": "SHORTCOMINGS | Official Trailer (2023)",
       "url": "https://www.youtube.com/watch?v=6fLypuUnAfw"
+    }
+  },
+  "sleepless-in-seattle-1993": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt0108160",
+        "score": 6.8,
+        "url": "https://www.imdb.com/title/tt0108160/",
+        "votes": 212467
+      },
+      "letterboxd": {
+        "id": "sleepless-in-seattle",
+        "score": 3.49,
+        "url": "https://letterboxd.com/film/sleepless-in-seattle/",
+        "votes": 390316
+      }
+    },
+    "summary": {
+      "article": "Sleepless in Seattle",
+      "hasReception": true,
+      "reception": "Several critics and media publications agree that Sleepless in Seattle is one of the greatest romantic-comedy films of all time. Sleepless in Seattle received positive reviews upon release. Critics particularly praised Hanks and Ryan's performances and chemistry in the lead roles. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale. Rolling Stone film critic Peter Travers lauded Sleepless in Seattle as \"the hippest, frankest and funniest date movie around\", praising the leads' performances and Ephron's writing for poking fun at classic romance films \"without for a second denying their potency.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Sleepless in Seattle is a 1993 American romantic comedy film directed by Nora Ephron, from a screenplay written by Jeff Arch, David S. Ward and Ephron. Starring Tom Hanks and Meg Ryan, the film follows a journalist (Ryan) who becomes enamored with a widowed architect (Hanks) after his young son calls in to a talk-radio program requesting a new wife for his grieving father. The film is also credited with establishing Ephron as a celebrated romantic comedy filmmaker.",
+      "summary": "Sleepless in Seattle is a 1993 American romantic comedy film directed by Nora Ephron, from a screenplay written by Jeff Arch, David S. Ward and Ephron. Starring Tom Hanks and Meg Ryan, the film follows a journalist (Ryan) who becomes enamored with a widowed architect (Hanks) after his young son calls in to a talk-radio program requesting a new wife for his grieving father. Several critics and media publications agree that Sleepless in Seattle is one of the greatest romantic-comedy films of all time. The film is also credited with establishing Ephron as a celebrated romantic comedy filmmaker. Sleepless in Seattle received positive reviews upon release. Critics particularly praised Hanks and Ryan's performances and chemistry in the lead roles. Audiences polled by CinemaScore gave the film an average grade of \"A\" on an A+ to F scale. Rolling Stone film critic Peter Travers lauded Sleepless in Seattle as \"the hippest, frankest and funniest date movie around\", praising the leads' performances and Ephron's writing for poking fun at classic romance films \"without for a second denying their potency.",
+      "url": "https://en.wikipedia.org/wiki/Sleepless_in_Seattle"
+    },
+    "trailer": {
+      "channel": "Oldschool_Movie_Trailers",
+      "id": "WaRoFtWmtf8",
+      "seconds": 183,
+      "title": "Sleepless in Seattle (1993) Official Trailer",
+      "url": "https://www.youtube.com/watch?v=WaRoFtWmtf8"
     }
   },
   "snowpiercer-2013": {
@@ -4535,6 +5237,40 @@
       "url": "https://www.youtube.com/watch?v=ByXuk9QqQkk"
     }
   },
+  "spl-sha-po-lang-2005": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt0478024",
+        "score": 6.9,
+        "url": "https://www.imdb.com/title/tt0478024/",
+        "votes": 14133
+      },
+      "letterboxd": {
+        "id": "spl-kill-zone",
+        "score": 3.48,
+        "url": "https://letterboxd.com/film/spl-kill-zone/",
+        "votes": 9718
+      }
+    },
+    "summary": {
+      "article": "SPL: Sha Po Lang",
+      "hasReception": true,
+      "reception": "On Rotten Tomatoes the film has an aggregate review score of 80% based on 5 critic reviews.",
+      "sentences": 6,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "SPL: Sha Po Lang (Chinese: 殺破狼, released in the United States as Kill Zone) is a 2005 Hong Kong action film directed by Wilson Yip and written by Yip, Szeto Kam-Yuen and Jack Ng. It stars Donnie Yen, Sammo Hung, Simon Yam, and Wu Jing. The film was released theatrically in Hong Kong on 18 November 2005. Yam portrays a police detective who, suffering from cancer and about to retire, resorts to illegal means in order to catch a ruthless triad boss. The title Sha Po Lang refers to three words derived from Chinese astrology that each represent a different star capable of good or evil depending on their position in the heavens.",
+      "summary": "SPL: Sha Po Lang (Chinese: 殺破狼, released in the United States as Kill Zone) is a 2005 Hong Kong action film directed by Wilson Yip and written by Yip, Szeto Kam-Yuen and Jack Ng. It stars Donnie Yen, Sammo Hung, Simon Yam, and Wu Jing. The film was released theatrically in Hong Kong on 18 November 2005. Yam portrays a police detective who, suffering from cancer and about to retire, resorts to illegal means in order to catch a ruthless triad boss. The title Sha Po Lang refers to three words derived from Chinese astrology that each represent a different star capable of good or evil depending on their position in the heavens. On Rotten Tomatoes the film has an aggregate review score of 80% based on 5 critic reviews.",
+      "url": "https://en.wikipedia.org/wiki/SPL:_Sha_Po_Lang"
+    },
+    "trailer": {
+      "channel": "John Martinez",
+      "id": "mdyJjU4QAEc",
+      "seconds": 124,
+      "title": "SPL Sha po lang Trailer 4",
+      "url": "https://www.youtube.com/watch?v=mdyJjU4QAEc"
+    }
+  },
   "suzhou-river-2000": {
     "summary": {
       "article": "Suzhou River (film)",
@@ -4552,6 +5288,40 @@
       "seconds": 101,
       "title": "Suzhou River | Official Trailer HD | Strand Releasing",
       "url": "https://www.youtube.com/watch?v=yQHbhnYrcmg"
+    }
+  },
+  "suzume-2022": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt16428256",
+        "score": 7.6,
+        "url": "https://www.imdb.com/title/tt16428256/",
+        "votes": 67567
+      },
+      "letterboxd": {
+        "id": "suzume",
+        "score": 3.83,
+        "url": "https://letterboxd.com/film/suzume/",
+        "votes": 479257
+      }
+    },
+    "summary": {
+      "article": "Suzume",
+      "hasReception": true,
+      "reception": "The film grossed US$315 million worldwide, becoming the fourth-highest-grossing anime film at the time and the fourth-highest-grossing film of 2022 in Japan. Among its numerous accolades, the film was nominated for Best Animated Feature at the 81st Golden Globe Awards and received seven nominations at the 51st Annie Awards. On the review aggregator website Rotten Tomatoes, 96% of 137 critics' reviews are positive, with rated reviews having an average of 7.9/10.",
+      "sentences": 6,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Suzume (Japanese: すずめの戸締まり, Hepburn: Suzume no Tojimari; lit. 'Suzume's Locking Up') is a 2022 Japanese animated coming-of-age fantasy adventure film written and directed by Makoto Shinkai. The third and final installment of Shinkai's Disaster trilogy, following Your Name (2016) and Weathering with You (2019), the film follows seventeen-year-old high school girl Suzume Iwato and young stranger Souta Munakata, who team up to prevent a series of disasters across Japan by sealing doors from the colossal, supernatural worm that causes earthquakes after being released. Produced by CoMix Wave Films with Story Inc. handling production produce, it features the voices of Nanoka Hara and Hokuto Matsumura, with character designs by Masayoshi Tanaka, animation direction by Kenichi Tsuchiya, and art direction by Takumi Tanji.",
+      "summary": "Suzume (Japanese: すずめの戸締まり, Hepburn: Suzume no Tojimari; lit. 'Suzume's Locking Up') is a 2022 Japanese animated coming-of-age fantasy adventure film written and directed by Makoto Shinkai. The third and final installment of Shinkai's Disaster trilogy, following Your Name (2016) and Weathering with You (2019), the film follows seventeen-year-old high school girl Suzume Iwato and young stranger Souta Munakata, who team up to prevent a series of disasters across Japan by sealing doors from the colossal, supernatural worm that causes earthquakes after being released. Produced by CoMix Wave Films with Story Inc. handling production produce, it features the voices of Nanoka Hara and Hokuto Matsumura, with character designs by Masayoshi Tanaka, animation direction by Kenichi Tsuchiya, and art direction by Takumi Tanji. The film grossed US$315 million worldwide, becoming the fourth-highest-grossing anime film at the time and the fourth-highest-grossing film of 2022 in Japan. Among its numerous accolades, the film was nominated for Best Animated Feature at the 81st Golden Globe Awards and received seven nominations at the 51st Annie Awards. On the review aggregator website Rotten Tomatoes, 96% of 137 critics' reviews are positive, with rated reviews having an average of 7.9/10.",
+      "url": "https://en.wikipedia.org/wiki/Suzume"
+    },
+    "trailer": {
+      "channel": "Crunchyroll",
+      "id": "IfKNOUUtyCA",
+      "seconds": 112,
+      "title": "Suzume | OFFICIAL TRAILER",
+      "url": "https://www.youtube.com/watch?v=IfKNOUUtyCA"
     }
   },
   "the-admiral-roaring-currents-2014": {
@@ -4691,6 +5461,34 @@
       "seconds": 117,
       "title": "The Best Is Yet to Come - Trailer - Stockholm International Film Festival 2020",
       "url": "https://www.youtube.com/watch?v=ROAgQ1jVDQc"
+    }
+  },
+  "the-boy-and-the-heron-2023": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "letterboxd": {
+        "id": "the-boy-and-the-heron",
+        "score": 3.9,
+        "url": "https://letterboxd.com/film/the-boy-and-the-heron/",
+        "votes": 1347060
+      }
+    },
+    "summary": {
+      "article": "The Boy and the Heron",
+      "hasReception": true,
+      "reception": "The film received critical acclaim and grossed US$294.2 million worldwide, making it the sixth highest-grossing Japanese film of all time. Among its numerous accolades, the film was named by the National Board of Review as one of the top 10 films of 2023 and won Best Animated Feature Film at the Academy Awards, the BAFTA Awards, the Golden Globe Awards, and the Japanese Academy Film Prize. On the review aggregator website Rotten Tomatoes, 96% of 275 critics' reviews are positive, with an average rating of 8.50/10. The website's consensus reads: \"Soulfully exploring thought-provoking themes through a beautifully animated lens, The Boy and the Heron is another Miyazaki masterpiece.\" On Metacritic, the film has a weighted average score of 91 out of 100 based on 55 critic reviews, indicating \"universal acclaim\". Audiences polled by CinemaScore gave the English-dubbed version of the film an average grade of \"A−\" on an A+ to F scale.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "The Boy and the Heron (Japanese: 君たちはどう生きるか, Hepburn: Kimitachi wa Dō Ikiru ka; lit. 'How Do You Live?') is a 2023 Japanese animated fantasy film written and directed by Hayao Miyazaki. The film's Japanese title references the 1937 novel How Do You Live? by Genzaburō Yoshino, but is not an adaptation of it. Produced by Studio Ghibli, the film stars the voices of Soma Santoki, Masaki Suda, Ko Shibasaki, Aimyon, Yoshino Kimura, Takuya Kimura, Kaoru Kobayashi, and Shinobu Otake.",
+      "summary": "The Boy and the Heron (Japanese: 君たちはどう生きるか, Hepburn: Kimitachi wa Dō Ikiru ka; lit. 'How Do You Live?') is a 2023 Japanese animated fantasy film written and directed by Hayao Miyazaki. The film's Japanese title references the 1937 novel How Do You Live? by Genzaburō Yoshino, but is not an adaptation of it. Produced by Studio Ghibli, the film stars the voices of Soma Santoki, Masaki Suda, Ko Shibasaki, Aimyon, Yoshino Kimura, Takuya Kimura, Kaoru Kobayashi, and Shinobu Otake. The film received critical acclaim and grossed US$294.2 million worldwide, making it the sixth highest-grossing Japanese film of all time. Among its numerous accolades, the film was named by the National Board of Review as one of the top 10 films of 2023 and won Best Animated Feature Film at the Academy Awards, the BAFTA Awards, the Golden Globe Awards, and the Japanese Academy Film Prize. On the review aggregator website Rotten Tomatoes, 96% of 275 critics' reviews are positive, with an average rating of 8.50/10. The website's consensus reads: \"Soulfully exploring thought-provoking themes through a beautifully animated lens, The Boy and the Heron is another Miyazaki masterpiece.\" On Metacritic, the film has a weighted average score of 91 out of 100 based on 55 critic reviews, indicating \"universal acclaim\". Audiences polled by CinemaScore gave the English-dubbed version of the film an average grade of \"A−\" on an A+ to F scale.",
+      "url": "https://en.wikipedia.org/wiki/The_Boy_and_the_Heron"
+    },
+    "trailer": {
+      "channel": "Warner Bros. India",
+      "id": "658aukjP5G0",
+      "seconds": 111,
+      "title": "The Boy And The Heron | Official English Dubbed Trailer",
+      "url": "https://www.youtube.com/watch?v=658aukjP5G0"
     }
   },
   "the-dark-knight-2008": {
@@ -4969,6 +5767,26 @@
       "url": "https://www.youtube.com/watch?v=xrLY0wO06l4"
     }
   },
+  "the-hutong-cowboy-2024": {
+    "summary": {
+      "article": "爆款好人",
+      "hasReception": false,
+      "language": "Chinese",
+      "reception": "",
+      "sentences": 5,
+      "source": "Chinese Wikipedia (CC BY-SA 4.0), translated",
+      "story": "The Hutong Cowboy (Chinese: 爆款好人) is a Chinese comedy film co-directed by Ning Hao and Xu Lei, starring Ge You, Li Xueqin, Yang Haoyu, Sang Ping, Liu Mintao, Wei Xiao, Lü Xing and Lilifuqiao, with special appearances by Wu Lei and Jia Bing. It was released in mainland China on 1 October 2024. The film is a feature-length sequel to \"Beijing Good Man\", the segment Ning Hao directed for the 2020 anthology My People, My Homeland. It tells the comic story of what befalls Zhang Beijing around his son's engagement banquet. It is Ning Hao's first feature co-directed with another director, and Xu Lei's second feature after his debut, Sherlock on the Plain (平原上的夏洛克).",
+      "summary": "The Hutong Cowboy (Chinese: 爆款好人) is a Chinese comedy film co-directed by Ning Hao and Xu Lei, starring Ge You, Li Xueqin, Yang Haoyu, Sang Ping, Liu Mintao, Wei Xiao, Lü Xing and Lilifuqiao, with special appearances by Wu Lei and Jia Bing. It was released in mainland China on 1 October 2024. The film is a feature-length sequel to \"Beijing Good Man\", the segment Ning Hao directed for the 2020 anthology My People, My Homeland. It tells the comic story of what befalls Zhang Beijing around his son's engagement banquet. It is Ning Hao's first feature co-directed with another director, and Xu Lei's second feature after his debut, Sherlock on the Plain (平原上的夏洛克).",
+      "url": "https://zh.wikipedia.org/wiki/%E7%88%86%E6%AC%BE%E5%A5%BD%E4%BA%BA"
+    },
+    "trailer": {
+      "channel": "Dannis Heath",
+      "id": "aPJkNqpSTGU",
+      "seconds": 95,
+      "title": "电影《爆款好人 (The Hutong Cowboy)》\"意外走红\" 版预告",
+      "url": "https://www.youtube.com/watch?v=aPJkNqpSTGU"
+    }
+  },
   "the-killer-1989": {
     "summary": {
       "article": "The Killer (1989 film)",
@@ -5090,6 +5908,40 @@
       "url": "https://www.youtube.com/watch?v=ehO-3Xk72Wk"
     }
   },
+  "the-lychee-road-2025": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt34388866",
+        "score": 6.8,
+        "url": "https://www.imdb.com/title/tt34388866/",
+        "votes": 2031
+      },
+      "letterboxd": {
+        "id": "the-lychee-road",
+        "score": 3.47,
+        "url": "https://letterboxd.com/film/the-lychee-road/",
+        "votes": 2855
+      }
+    },
+    "summary": {
+      "article": "The Lychee Road",
+      "hasReception": true,
+      "reception": "After being released, \"China’s box office surged over the July 18–20 weekend\" and dominated the leaderboard. Some people critique the movie as being able to resonate with modern youth in the workplace as it blended \"historical legend with modern workplace satire and relatable personal struggles.\"\nMa Boyong, the original author of the novel Lychees of Chang'an, attended the premiere and praised the film as \"more layered and emotionally resonant\" than his novel.",
+      "sentences": 6,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "The Lychee Road (Chinese: 长安的荔枝) is a 2025 Chinese historical comedy film co-written, directed by and starring Da Peng. The film is adapted from Ma Boyong's 2021 novel Lychees of Chang'an, inspired by Yang Guifei's famous fondness for lychees. The story follows a lowly official, Li Shande, who is tasked with transporting fresh lychees from Lingnan to Chang'an, some 5,000 li (2,500 km) away, for the birthday of Yang Guifei. The film premiered in China on 18 July 2025.",
+      "summary": "The Lychee Road (Chinese: 长安的荔枝) is a 2025 Chinese historical comedy film co-written, directed by and starring Da Peng. The film is adapted from Ma Boyong's 2021 novel Lychees of Chang'an, inspired by Yang Guifei's famous fondness for lychees. The story follows a lowly official, Li Shande, who is tasked with transporting fresh lychees from Lingnan to Chang'an, some 5,000 li (2,500 km) away, for the birthday of Yang Guifei. The film premiered in China on 18 July 2025. After being released, \"China’s box office surged over the July 18–20 weekend\" and dominated the leaderboard. Some people critique the movie as being able to resonate with modern youth in the workplace as it blended \"historical legend with modern workplace satire and relatable personal struggles.\"\nMa Boyong, the original author of the novel Lychees of Chang'an, attended the premiere and praised the film as \"more layered and emotionally resonant\" than his novel.",
+      "url": "https://en.wikipedia.org/wiki/The_Lychee_Road"
+    },
+    "trailer": {
+      "channel": "CMC Pictures",
+      "id": "lUplYnsc6Xk",
+      "seconds": 109,
+      "title": "The Lychee Road International Trailer | 《长安的荔枝》国际预告片",
+      "url": "https://www.youtube.com/watch?v=lUplYnsc6Xk"
+    }
+  },
   "the-mission-1999": {
     "summary": {
       "article": "The Mission (1999 film)",
@@ -5166,6 +6018,40 @@
       "seconds": 98,
       "title": "Giants Do Fall......The Story of David Official Trailer",
       "url": "https://www.youtube.com/watch?v=SoVYZFp9yAk"
+    }
+  },
+  "the-substance-2024": {
+    "scores": {
+      "fetched": "2026-11-29",
+      "imdb": {
+        "id": "tt17526714",
+        "score": 7.2,
+        "url": "https://www.imdb.com/title/tt17526714/",
+        "votes": 477723
+      },
+      "letterboxd": {
+        "id": "the-substance",
+        "score": 3.72,
+        "url": "https://letterboxd.com/film/the-substance/",
+        "votes": 4029572
+      }
+    },
+    "summary": {
+      "article": "The Substance",
+      "hasReception": true,
+      "reception": "Moore's performance earned her a Golden Globe Award, Critics' Choice Award, and Screen Actors Guild Award, as well as nominations for an Academy Award and BAFTA Award. The film also received nominations for Best Picture and Best Director at the Academy Awards, Critics' Choice and Golden Globes. On the review aggregator website Rotten Tomatoes, 89% of 378 critics' reviews are positive, with an average rating of 8.1/10. The website's consensus reads: \"Audaciously gross, wickedly clever, and possibly Demi Moore's finest hour, The Substance is a gasp-inducing feat from writer-director Coralie Fargeat.\" Metacritic, which uses a weighted average, assigned the film a score of 78 out of 100, based on 57 critics, indicating \"generally favorable\" reviews. On AlloCiné, the film received an average rating of 3.6 out of 5, based on 39 reviews, from French critics. Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, while those surveyed by PostTrak gave it an 80% overall positive score (including an average of 4 out of 5 stars), with 75% saying they would definitely recommend it.",
+      "sentences": 9,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "The Substance is a 2024 body horror film written and directed by Coralie Fargeat. It follows a fading celebrity (Demi Moore) who is fired by her producer (Dennis Quaid) due to her age and uses a black market drug that creates a younger woman (Margaret Qualley) with unexpected side effects. Fargeat wrote the screenplay to explore societal pressures surrounding women's bodies and aging.",
+      "summary": "The Substance is a 2024 body horror film written and directed by Coralie Fargeat. It follows a fading celebrity (Demi Moore) who is fired by her producer (Dennis Quaid) due to her age and uses a black market drug that creates a younger woman (Margaret Qualley) with unexpected side effects. Fargeat wrote the screenplay to explore societal pressures surrounding women's bodies and aging. Moore's performance earned her a Golden Globe Award, Critics' Choice Award, and Screen Actors Guild Award, as well as nominations for an Academy Award and BAFTA Award. The film also received nominations for Best Picture and Best Director at the Academy Awards, Critics' Choice and Golden Globes. On the review aggregator website Rotten Tomatoes, 89% of 378 critics' reviews are positive, with an average rating of 8.1/10. The website's consensus reads: \"Audaciously gross, wickedly clever, and possibly Demi Moore's finest hour, The Substance is a gasp-inducing feat from writer-director Coralie Fargeat.\" Metacritic, which uses a weighted average, assigned the film a score of 78 out of 100, based on 57 critics, indicating \"generally favorable\" reviews. On AlloCiné, the film received an average rating of 3.6 out of 5, based on 39 reviews, from French critics. Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, while those surveyed by PostTrak gave it an 80% overall positive score (including an average of 4 out of 5 stars), with 75% saying they would definitely recommend it.",
+      "url": "https://en.wikipedia.org/wiki/The_Substance"
+    },
+    "trailer": {
+      "channel": "MUBI",
+      "id": "LNlrGhBpYjc",
+      "seconds": 150,
+      "title": "THE SUBSTANCE | Official Trailer | In Theaters & On MUBI Now",
+      "url": "https://www.youtube.com/watch?v=LNlrGhBpYjc"
     }
   },
   "the-wandering-earth-2019": {
@@ -5248,27 +6134,58 @@
       "url": "https://www.youtube.com/watch?v=67vbA5ZJdKQ"
     }
   },
-  "those-who-wish-me-dead": {
+  "the-wind-guardians-2018": {
+    "summary": {
+      "article": "风语咒",
+      "hasReception": true,
+      "language": "Chinese",
+      "reception": "It grossed a total of 112 million yuan. In November 2019 it won Best Animated Film at the 32nd Golden Rooster Awards.",
+      "sentences": 4,
+      "source": "Chinese Wikipedia (CC BY-SA 4.0), translated",
+      "story": "The Wind Guardians (Chinese: 风语咒) is a Chinese 3D animated film directed by Liu Kuo and co-produced by Huaqing Chuanqi, Ruosen Digital and others. It was released in mainland China on 3 August 2018.",
+      "summary": "The Wind Guardians (Chinese: 风语咒) is a Chinese 3D animated film directed by Liu Kuo and co-produced by Huaqing Chuanqi, Ruosen Digital and others. It was released in mainland China on 3 August 2018. It grossed a total of 112 million yuan. In November 2019 it won Best Animated Film at the 32nd Golden Rooster Awards.",
+      "url": "https://zh.wikipedia.org/wiki/%E9%A3%8E%E8%AF%AD%E5%92%92"
+    },
+    "trailer": {
+      "channel": "鴻聯國際官方頻道",
+      "id": "p5wiqheN2cM",
+      "seconds": 101,
+      "title": "《風語咒》The Wind Guardians｜正式預告",
+      "url": "https://www.youtube.com/watch?v=p5wiqheN2cM"
+    }
+  },
+  "those-who-wish-me-dead-2020": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt3215824",
         "score": 6.0,
         "url": "https://www.imdb.com/title/tt3215824/",
-        "votes": 82293
+        "votes": 84196
       },
       "letterboxd": {
         "id": "those-who-wish-me-dead",
-        "score": 2.76,
+        "score": 2.75,
         "url": "https://letterboxd.com/film/those-who-wish-me-dead/",
-        "votes": 97918
-      },
-      "rottenTomatoes": {
-        "audience": 86,
-        "critics": 63,
-        "id": "m/those_who_wish_me_dead",
-        "url": "https://www.rottentomatoes.com/m/those_who_wish_me_dead"
+        "votes": 101330
       }
+    },
+    "summary": {
+      "article": "Those Who Wish Me Dead",
+      "hasReception": true,
+      "reception": "The film received mixed reviews from critics and grossed $19 million worldwide. On the review aggregator website Rotten Tomatoes, 63% of 224 critic reviews are positive, with an average rating of 5.7/10. The site's critical consensus reads, \"A squarely traditional '90s-style action thriller, Those Who Wish Me Dead is elevated by Taylor Sheridan's propulsive direction.\" Metacritic, which uses a weighted average, assigned the film a score of 59 out of 100, based on 41 critics, indicating \"mixed or average\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, while PostTrak reported 72% of audience members gave it a positive score, with 44% saying they would definitely recommend it.",
+      "sentences": 8,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Those Who Wish Me Dead is a 2021 American action thriller film directed by Taylor Sheridan with a screenplay by Michael Koryta, Charles Leavitt, and Sheridan, based on Koryta's novel of the same name. The film follows a boy (Finn Little) who witnesses the murder of his father and goes on the run with a smokejumper (Angelina Jolie) in the Montana wilderness to escape a pair of assassins (Nicholas Hoult and Aidan Gillen) hired to kill him. Jon Bernthal, Medina Senghore, and Jake Weber also appear. Pictures under the New Line Cinema banner, both in theaters and digitally for one month on HBO Max.",
+      "summary": "Those Who Wish Me Dead is a 2021 American action thriller film directed by Taylor Sheridan with a screenplay by Michael Koryta, Charles Leavitt, and Sheridan, based on Koryta's novel of the same name. The film follows a boy (Finn Little) who witnesses the murder of his father and goes on the run with a smokejumper (Angelina Jolie) in the Montana wilderness to escape a pair of assassins (Nicholas Hoult and Aidan Gillen) hired to kill him. Jon Bernthal, Medina Senghore, and Jake Weber also appear. Pictures under the New Line Cinema banner, both in theaters and digitally for one month on HBO Max. The film received mixed reviews from critics and grossed $19 million worldwide. On the review aggregator website Rotten Tomatoes, 63% of 224 critic reviews are positive, with an average rating of 5.7/10. The site's critical consensus reads, \"A squarely traditional '90s-style action thriller, Those Who Wish Me Dead is elevated by Taylor Sheridan's propulsive direction.\" Metacritic, which uses a weighted average, assigned the film a score of 59 out of 100, based on 41 critics, indicating \"mixed or average\" reviews. Audiences polled by CinemaScore gave the film an average grade of \"B\" on an A+ to F scale, while PostTrak reported 72% of audience members gave it a positive score, with 44% saying they would definitely recommend it.",
+      "url": "https://en.wikipedia.org/wiki/Those_Who_Wish_Me_Dead"
+    },
+    "trailer": {
+      "channel": "Warner Bros.",
+      "id": "sV6VNNjBkcE",
+      "seconds": 154,
+      "title": "THOSE WHO WISH ME DEAD – Official Trailer",
+      "url": "https://www.youtube.com/watch?v=sV6VNNjBkcE"
     }
   },
   "time-still-turns-the-pages-2023": {
@@ -5315,6 +6232,32 @@
       "story": "To Live (活着, Huózhe), also known as Lifetimes, is a 1994 Chinese drama directed by Zhang Yimou and adapted from Yu Hua's 1993 novel of the same name. The film spans the 1940s–1970s, tracing the Xu family's survival through the Chinese Civil War, Great Leap Forward, and Cultural Revolution. Zhang Yimou and Gong Li were each banned from filmmaking for two years as a consequence of the film's submission to Cannes without prior official approval, and the ban on the film itself was not lifted until late 2008.",
       "summary": "To Live (活着, Huózhe), also known as Lifetimes, is a 1994 Chinese drama directed by Zhang Yimou and adapted from Yu Hua's 1993 novel of the same name. The film spans the 1940s–1970s, tracing the Xu family's survival through the Chinese Civil War, Great Leap Forward, and Cultural Revolution. It won numerous prestigious international awards, and despite domestic censorship, is widely respected for its portrayal of ordinary resilience under political duress. The film was denied a theatrical release in mainland China by the Chinese State Administration of Radio, Film, and Television due to its critical portrayal of policies and political campaigns. Zhang Yimou and Gong Li were each banned from filmmaking for two years as a consequence of the film's submission to Cannes without prior official approval, and the ban on the film itself was not lifted until late 2008. To Live received critical acclaim and various critics selected the film in their year end lists. To Live has an approval rating of 87% on review aggregator website Rotten Tomatoes, based on 23 reviews, and an average rating of 8.3/10. The website's critical consensus states: \"To Live (Huo zhe) offers a gut-wrenching overview of Chinese political upheaval through the lens of one family's unforgettable experiences\". Reviewing the film for the Chicago Sun-Times, Roger Ebert gave it three and a half stars out of four and praised it as a strong and energetic work covering four decades of Chinese history through the lives of ordinary people.",
       "url": "https://en.wikipedia.org/wiki/To_Live_(1994_film)"
+    },
+    "trailer": {
+      "channel": "Klokline Cinema",
+      "id": "sWYA8Hpm7fI",
+      "seconds": 85,
+      "title": "1994 To Live  Official Trailer 1 Samuel Goldwyn Films",
+      "url": "https://www.youtube.com/watch?v=sWYA8Hpm7fI"
+    }
+  },
+  "tokyo-taxi-2025": {
+    "summary": {
+      "article": "Tokyo Taxi",
+      "hasReception": false,
+      "reception": "",
+      "sentences": 4,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Tokyo Taxi (Japanese: TOKYOタクシー) is a 2025 Japanese drama film co-written and directed by Yoji Yamada. The film, a remake of 2022 French-Belgian drama film Driving Madeleine is produced by Shochiku. Starring Chieko Baisho and Takuya Kimura, the film tells a story that celebrates the joys of life in the ever-changing metropolis of Tokyo. The film had its Asian Premiere at the 38th Tokyo International Film Festival on October 29, 2025, in Centerpiece.",
+      "summary": "Tokyo Taxi (Japanese: TOKYOタクシー) is a 2025 Japanese drama film co-written and directed by Yoji Yamada. The film, a remake of 2022 French-Belgian drama film Driving Madeleine is produced by Shochiku. Starring Chieko Baisho and Takuya Kimura, the film tells a story that celebrates the joys of life in the ever-changing metropolis of Tokyo. The film had its Asian Premiere at the 38th Tokyo International Film Festival on October 29, 2025, in Centerpiece.",
+      "url": "https://en.wikipedia.org/wiki/Tokyo_Taxi"
+    },
+    "trailer": {
+      "channel": "Far East Films",
+      "id": "myY_teiQKNA",
+      "seconds": 79,
+      "title": "Tokyo Taxi (2025) TOKYOタクシー - Movie Trailer | Far East Films",
+      "url": "https://www.youtube.com/watch?v=myY_teiQKNA"
     }
   },
   "toy-story-1995": {
@@ -5395,6 +6338,25 @@
       "seconds": 98,
       "title": "Train to Busan Official Trailer 1 (2016) - Yoo Gong Movie",
       "url": "https://www.youtube.com/watch?v=1ovgxN2VWNc"
+    }
+  },
+  "twilight-of-the-warriors-walled-in-2024": {
+    "summary": {
+      "article": "Twilight of the Warriors: Walled In",
+      "hasReception": true,
+      "reception": "The film became the second-highest-grossing domestic film of all time in Hong Kong, and won Best Film in the 43rd Hong Kong Film Awards. The film was selected as Hong Kong's official entry for Best International Feature Film at the 97th Academy Awards, but was not nominated. On the review aggregator website Rotten Tomatoes, 92% of 37 critics' reviews are positive, with an average rating of 7.8/10. The website's consensus reads: \"An action-packed homage that nails the nitty-gritty choreo-crazed daze of '80s Hong Kong cinema to masterful effect.\"\nMetacritic, which uses a weighted average, assigned the film a score of 77 out of 100, based on 10 critics, indicating \"generally favorable\" reviews.",
+      "sentences": 7,
+      "source": "Wikipedia (CC BY-SA 4.0)",
+      "story": "Twilight of the Warriors: Walled In (Chinese: 九龍城寨之圍城; lit. 'The Siege of Kowloon Walled City') is a 2024 Hong Kong action film directed by Soi Cheang, and starring Louis Koo, Sammo Hung, Richie Jen, Raymond Lam, Terrance Lau, Kenny Wong, Philip Ng, Tony Wu and German Cheung. The film was based on the novel City of Darkness by Yuyi and the manhua of the same name by Andy Seto. Having been in development since the 2000s, production for the film officially began in November 2021 and wrapped in April 2022.",
+      "summary": "Twilight of the Warriors: Walled In (Chinese: 九龍城寨之圍城; lit. 'The Siege of Kowloon Walled City') is a 2024 Hong Kong action film directed by Soi Cheang, and starring Louis Koo, Sammo Hung, Richie Jen, Raymond Lam, Terrance Lau, Kenny Wong, Philip Ng, Tony Wu and German Cheung. The film was based on the novel City of Darkness by Yuyi and the manhua of the same name by Andy Seto. Having been in development since the 2000s, production for the film officially began in November 2021 and wrapped in April 2022. The film became the second-highest-grossing domestic film of all time in Hong Kong, and won Best Film in the 43rd Hong Kong Film Awards. The film was selected as Hong Kong's official entry for Best International Feature Film at the 97th Academy Awards, but was not nominated. On the review aggregator website Rotten Tomatoes, 92% of 37 critics' reviews are positive, with an average rating of 7.8/10. The website's consensus reads: \"An action-packed homage that nails the nitty-gritty choreo-crazed daze of '80s Hong Kong cinema to masterful effect.\"\nMetacritic, which uses a weighted average, assigned the film a score of 77 out of 100, based on 10 critics, indicating \"generally favorable\" reviews.",
+      "url": "https://en.wikipedia.org/wiki/Twilight_of_the_Warriors:_Walled_In"
+    },
+    "trailer": {
+      "channel": "Movie Trailers Source",
+      "id": "R5j5KA4ekNk",
+      "seconds": 115,
+      "title": "TWILIGHT OF THE WARRIORS: WALLED IN Official Trailer (2024)",
+      "url": "https://www.youtube.com/watch?v=R5j5KA4ekNk"
     }
   },
   "under-paris-2024": {
@@ -5579,26 +6541,20 @@
       "url": "https://www.youtube.com/watch?v=8PFqz6dI6BQ"
     }
   },
-  "wandering-earth-2": {
+  "wandering-earth-2-2023": {
     "scores": {
-      "fetched": "2026-09-22",
+      "fetched": "2026-11-29",
       "imdb": {
         "id": "tt13539646",
-        "score": 6.7,
+        "score": 6.6,
         "url": "https://www.imdb.com/title/tt13539646/",
-        "votes": 16727
+        "votes": 16897
       },
       "letterboxd": {
         "id": "the-wandering-earth-ii",
         "score": 3.27,
         "url": "https://letterboxd.com/film/the-wandering-earth-ii/",
-        "votes": 8759
-      },
-      "rottenTomatoes": {
-        "audience": 97,
-        "critics": 83,
-        "id": "m/the_wandering_earth_ii",
-        "url": "https://www.rottentomatoes.com/m/the_wandering_earth_ii"
+        "votes": 9190
       }
     },
     "summary": {
@@ -5607,16 +6563,16 @@
       "reception": "The film was submitted for nomination in the Best International Feature Film category of the 96th Academy Awards, as the Chinese entry. On Douban, the movie received a user rating of 8.3/10 based on 1.2 million reviews. On the review aggregator website Rotten Tomatoes, 82% of 22 critics' reviews are positive, with an average rating of 6.4/10. The website's consensus reads: \"The Wandering Earth II's spectacular visuals and brisk pace are more than enough to make up for its lengthy runtime and nationalistic subtext.\" Metacritic, which uses a weighted average, assigned the film a score of 56 out of 100, based on 7 critics, indicating \"mixed or average\" reviews.",
       "sentences": 8,
       "source": "Wikipedia (CC BY-SA 4.0)",
-      "story": "The Wandering Earth 2 (Chinese: 流浪地球2) is a 2023 Chinese science fiction action-adventure film directed and co-written by Frant Gwo, and starring Andy Lau, Wu Jing and Li Xuejian. The film is a prequel to the 2019 film The Wandering Earth, which is based on the short story of the same name by Liu Cixin, who serves as the film's producer. After the major box-office success of its predecessor, a prequel was announced by Guo on 20 November 2019 before being greenlit on 21 July 2021, with production officially starting on 13 October 2021. The third film in the series, The Wandering Earth 3, is set to be released in 2 parts, with the first part set to release on on 6 February 2027, also on Chinese New Year Day, and the second part is planned for a release on an unspecified date in 2028.",
-      "summary": "The Wandering Earth 2 (Chinese: 流浪地球2) is a 2023 Chinese science fiction action-adventure film directed and co-written by Frant Gwo, and starring Andy Lau, Wu Jing and Li Xuejian. The film is a prequel to the 2019 film The Wandering Earth, which is based on the short story of the same name by Liu Cixin, who serves as the film's producer. After the major box-office success of its predecessor, a prequel was announced by Guo on 20 November 2019 before being greenlit on 21 July 2021, with production officially starting on 13 October 2021. The film was submitted for nomination in the Best International Feature Film category of the 96th Academy Awards, as the Chinese entry. The third film in the series, The Wandering Earth 3, is set to be released in 2 parts, with the first part set to release on on 6 February 2027, also on Chinese New Year Day, and the second part is planned for a release on an unspecified date in 2028. On Douban, the movie received a user rating of 8.3/10 based on 1.2 million reviews. On the review aggregator website Rotten Tomatoes, 82% of 22 critics' reviews are positive, with an average rating of 6.4/10. The website's consensus reads: \"The Wandering Earth II's spectacular visuals and brisk pace are more than enough to make up for its lengthy runtime and nationalistic subtext.\" Metacritic, which uses a weighted average, assigned the film a score of 56 out of 100, based on 7 critics, indicating \"mixed or average\" reviews.",
+      "story": "The Wandering Earth 2 (Chinese: 流浪地球2) is a 2023 Chinese science fiction action-adventure film directed and co-written by Frant Gwo, and starring Andy Lau, Wu Jing and Li Xuejian. The film is a prequel to the 2019 film The Wandering Earth, which is based on the short story of the same name by Liu Cixin, who serves as the film's producer. After the major box-office success of its predecessor, a prequel was announced by Guo on 20 November 2019 before being greenlit on 21 July 2021, with production officially starting on 13 October 2021. The third film in the series, The Wandering Earth 3, is set to be released in 2 parts, with the first part set to release on 6 February 2027, also on Chinese New Year Day, and the second part is planned for a release on an unspecified date in 2028.",
+      "summary": "The Wandering Earth 2 (Chinese: 流浪地球2) is a 2023 Chinese science fiction action-adventure film directed and co-written by Frant Gwo, and starring Andy Lau, Wu Jing and Li Xuejian. The film is a prequel to the 2019 film The Wandering Earth, which is based on the short story of the same name by Liu Cixin, who serves as the film's producer. After the major box-office success of its predecessor, a prequel was announced by Guo on 20 November 2019 before being greenlit on 21 July 2021, with production officially starting on 13 October 2021. The film was submitted for nomination in the Best International Feature Film category of the 96th Academy Awards, as the Chinese entry. The third film in the series, The Wandering Earth 3, is set to be released in 2 parts, with the first part set to release on 6 February 2027, also on Chinese New Year Day, and the second part is planned for a release on an unspecified date in 2028. On Douban, the movie received a user rating of 8.3/10 based on 1.2 million reviews. On the review aggregator website Rotten Tomatoes, 82% of 22 critics' reviews are positive, with an average rating of 6.4/10. The website's consensus reads: \"The Wandering Earth II's spectacular visuals and brisk pace are more than enough to make up for its lengthy runtime and nationalistic subtext.\" Metacritic, which uses a weighted average, assigned the film a score of 56 out of 100, based on 7 critics, indicating \"mixed or average\" reviews.",
       "url": "https://en.wikipedia.org/wiki/The_Wandering_Earth_2"
     },
     "trailer": {
-      "channel": "Well Go USA Entertainment",
-      "id": "8ZIfInUTiIg",
-      "seconds": 112,
-      "title": "THE WANDERING EARTH II (2023) Official International Trailer | In North American Theaters January 22",
-      "url": "https://www.youtube.com/watch?v=8ZIfInUTiIg"
+      "channel": "Rapid Trailer",
+      "id": "Yf3VreXwVpI",
+      "seconds": 136,
+      "title": "THE WANDERING EARTH 2 Official Trailer (2023) Sci-Fi, Action Movie HD",
+      "url": "https://www.youtube.com/watch?v=Yf3VreXwVpI"
     }
   },
   "war-for-the-planet-of-the-apes-2017": {

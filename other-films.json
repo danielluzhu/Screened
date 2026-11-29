@@ -120,18 +120,6 @@
     ]
   },
   {
-    "title": "5 Centimeters Per Second",
-    "year": 2007,
-    "qid": "Q143513",
-    "slug": "5-centimeters-per-second-2007",
-    "directors": [
-      {
-        "name": "Makoto Shinkai",
-        "slug": "makoto-shinkai"
-      }
-    ]
-  },
-  {
     "title": "7s",
     "year": 2015,
     "qid": "Q24865305",
@@ -856,18 +844,6 @@
       {
         "name": "Denis Villeneuve",
         "slug": "denis-villeneuve"
-      }
-    ]
-  },
-  {
-    "title": "Article 20",
-    "year": 2024,
-    "qid": "Q124570438",
-    "slug": "article-20-2024",
-    "directors": [
-      {
-        "name": "Zhang Yimou",
-        "slug": "zhang-yimou"
       }
     ]
   },
@@ -2520,18 +2496,6 @@
       {
         "name": "Lo Wei",
         "slug": "lo-wei"
-      }
-    ]
-  },
-  {
-    "title": "Decision to Leave",
-    "year": 2022,
-    "qid": "Q100889636",
-    "slug": "decision-to-leave-2022",
-    "directors": [
-      {
-        "name": "Park Chan-wook",
-        "slug": "park-chan-wook"
       }
     ]
   },
@@ -9540,18 +9504,6 @@
     ]
   },
   {
-    "title": "Shadow",
-    "year": 2018,
-    "qid": "Q48927761",
-    "slug": "shadow-2018",
-    "directors": [
-      {
-        "name": "Zhang Yimou",
-        "slug": "zhang-yimou"
-      }
-    ]
-  },
-  {
     "title": "Shake Hands",
     "year": null,
     "qid": "Q120333391",
@@ -9948,18 +9900,6 @@
     ]
   },
   {
-    "title": "SPL: Sha Po Lang",
-    "year": 2005,
-    "qid": "Q656966",
-    "slug": "spl-sha-po-lang-2005",
-    "directors": [
-      {
-        "name": "Wilson Yip",
-        "slug": "wilson-yip"
-      }
-    ]
-  },
-  {
     "title": "Spring Fever",
     "year": 2009,
     "qid": "Q3028103",
@@ -10224,18 +10164,6 @@
       {
         "name": "John Lasseter",
         "slug": "john-lasseter"
-      }
-    ]
-  },
-  {
-    "title": "Suzume",
-    "year": 2022,
-    "qid": "Q110126272",
-    "slug": "suzume-2022",
-    "directors": [
-      {
-        "name": "Makoto Shinkai",
-        "slug": "makoto-shinkai"
       }
     ]
   },
@@ -10804,18 +10732,6 @@
       {
         "name": "Tsui Hark",
         "slug": "tsui-hark"
-      }
-    ]
-  },
-  {
-    "title": "The Boy and the Heron",
-    "year": 2023,
-    "qid": "Q47482560",
-    "slug": "the-boy-and-the-heron-2023",
-    "directors": [
-      {
-        "name": "Hayao Miyazaki",
-        "slug": "hayao-miyazaki"
       }
     ]
   },
