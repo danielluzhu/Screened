@@ -156,6 +156,12 @@ address it has no file for, and that page is `profile.html`, which reads the
 handle off the address. Films people add from Wikidata are reached the same way
 at `/other/<slug>`. `/dan` goes to the front page, which is Dan's profile.
 
+Signed out, the front page is Dan's list. A friend who is signed in and comes to
+it from outside the site — a bookmark, a typed address, the sign-in round trip —
+lands on their own profile instead; following **Films** or the wordmark from
+inside the site still shows Dan's. `community.js` keeps their handle in
+localStorage beside the session, so the move happens before Dan's list draws.
+
 With `public/community-config.js` blank, none of it runs: no sign-in button, no
 People tab, no ratings section.
 

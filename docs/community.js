@@ -45,6 +45,44 @@
     document.head.append(script);
   }
 
+  // A signed-in friend who comes to the home page from outside the site lands
+  // on their own list instead of Dan's. Following "Films" or the wordmark from
+  // inside the site still shows Dan's, so his list is always one click away.
+  // Their handle is kept beside the session so this can happen before the
+  // page draws Dan's list, rather than after Supabase answers.
+  const HOME_KEY = "screened-home";
+  const onHome = () =>
+    location.pathname.replace(/\/+$/, "") === BASE && !location.hash && !location.search;
+  const fromOutside = (() => {
+    try {
+      return !document.referrer || new URL(document.referrer).origin !== location.origin;
+    } catch {
+      return true;
+    }
+  })();
+  const goHome = (handle) => {
+    if (handle && onHome() && fromOutside) location.replace(`${BASE}/${handle}`);
+  };
+  if (enabled) {
+    try {
+      const home = JSON.parse(stored(HOME_KEY));
+      const user = JSON.parse(stored(SESSION_KEY))?.user;
+      if (home && user && !user.is_anonymous && home.id === user.id) goHome(home.handle);
+    } catch {}
+  }
+
+  // Once the real answer is in: remember whose list is home for whoever is
+  // signed in, and go there if this visit should have.
+  function checkHome() {
+    const profile = state.profile;
+    const own = profile && !profile.is_owner && !state.session?.user?.is_anonymous;
+    try {
+      if (own) localStorage.setItem(HOME_KEY, JSON.stringify({ id: profile.id, handle: profile.handle }));
+      else localStorage.removeItem(HOME_KEY);
+    } catch {}
+    if (own) goHome(profile.handle);
+  }
+
   // Once the real answer is in: remember Dan's id, and reload if the page was
   // built for the wrong person — on the first sign-in, or after signing out.
   function checkLock() {
@@ -207,6 +245,7 @@
         state.session = session;
         state.profile = session ? await loadProfile(sb, session.user).catch(() => null) : null;
         checkLock();
+        checkHome();
         emit();
       });
     });
@@ -215,7 +254,7 @@
 
   const ready = enabled
     ? start()
-        .then((st) => (checkLock(), st))
+        .then((st) => (checkLock(), checkHome(), st))
         .catch((err) => {
           console.warn("accounts unavailable:", err);
           return null;
@@ -362,6 +401,7 @@
           return;
         }
         state.profile = data;
+        checkHome();
         emit();
         dialog.close();
         toast(`Welcome, ${data.name}`);
