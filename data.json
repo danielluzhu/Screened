@@ -500,6 +500,14 @@
           "slug": "how-to-make-millions-before-grandma-dies-2024"
         },
         {
+          "title": "My Friend An Delie",
+          "year": 2024,
+          "tier": "A",
+          "director": "Dong Zijian",
+          "poster": null,
+          "slug": "my-friend-an-delie-2024"
+        },
+        {
           "title": "The Last Dance",
           "year": 2024,
           "tier": "A",
@@ -15877,7 +15885,7 @@
           "director",
           "box office"
         ],
-        "score": 4.109,
+        "score": 4.136,
         "reasons": [
           {
             "kind": "director",
@@ -15892,7 +15900,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           },
           {
             "kind": "popular",
@@ -15934,7 +15942,7 @@
         "sources": [
           "box office"
         ],
-        "score": 4.019,
+        "score": 4.046,
         "reasons": [
           {
             "kind": "director",
@@ -15949,7 +15957,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           },
           {
             "kind": "popular",
@@ -15980,7 +15988,7 @@
         "sources": [
           "box office"
         ],
-        "score": 4.019,
+        "score": 4.046,
         "reasons": [
           {
             "kind": "director",
@@ -15995,7 +16003,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           },
           {
             "kind": "popular",
@@ -16542,7 +16550,7 @@
         "sources": [
           "director"
         ],
-        "score": 3.761,
+        "score": 3.788,
         "reasons": [
           {
             "kind": "director",
@@ -16557,7 +16565,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "qid": "Q65053995",
@@ -16983,7 +16991,7 @@
         "sources": [
           "director"
         ],
-        "score": 3.393,
+        "score": 3.42,
         "reasons": [
           {
             "kind": "director",
@@ -16998,7 +17006,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "qid": "Q136691769",
@@ -17437,7 +17445,7 @@
         "sources": [
           "director"
         ],
-        "score": 3.252,
+        "score": 3.279,
         "reasons": [
           {
             "kind": "director",
@@ -17452,7 +17460,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "qid": "Q137589538",
@@ -18666,42 +18674,62 @@
         "upcoming": false
       },
       {
-        "title": "Bayside Shakedown 2",
-        "year": 2003,
+        "title": "The Karate Kid",
+        "year": 2010,
         "directors": [
-          "Katsuyuki Motohiro"
+          "Harald Zwart"
         ],
         "franchises": [],
         "genres": [
-          "Comedy"
+          "Comedy",
+          "Drama",
+          "Martial arts",
+          "Family"
         ],
         "regions": [
-          "Japan"
+          "China",
+          "USA"
         ],
         "sources": [
           "box office"
         ],
-        "score": 1.972,
+        "score": 1.984,
         "reasons": [
           {
             "kind": "genre",
-            "name": "Comedy",
-            "text": "Comedy — genres you rate well"
+            "name": "Family, Martial arts, Comedy",
+            "text": "Family, Martial arts, Comedy — genres you rate well"
           },
           {
             "kind": "region",
-            "name": "Japan",
-            "text": "From Japan, where you've rated 16 films"
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
           },
           {
             "kind": "popular",
             "name": "",
-            "text": "One of 2003's biggest earners"
+            "text": "One of 2010's biggest earners"
           }
         ],
-        "qid": "Q8011238",
-        "poster": "bayside-shakedown-2-2003.jpg",
-        "streaming": [],
+        "qid": "Q327685",
+        "poster": "the-karate-kid-2010.jpg",
+        "streaming": [
+          {
+            "id": "70125931",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/70125931"
+          },
+          {
+            "id": "umc.cmc.7iigdw3fuua2oqv2qlq1g8ocb",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.7iigdw3fuua2oqv2qlq1g8ocb"
+          },
+          {
+            "id": "5d77686e8718ba001e31be8f",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d77686e8718ba001e31be8f"
+          }
+        ],
         "upcoming": false
       }
     ],
@@ -18847,7 +18875,7 @@
           "your list"
         ],
         "box": null,
-        "score": 5.889,
+        "score": 5.916,
         "reasons": [
           {
             "kind": "director",
@@ -18867,7 +18895,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "pushing-hands-1991",
@@ -18960,7 +18988,7 @@
           "your list"
         ],
         "box": null,
-        "score": 5.552,
+        "score": 5.579,
         "reasons": [
           {
             "kind": "director",
@@ -18975,7 +19003,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "ashes-of-time-1994",
@@ -19581,7 +19609,7 @@
           "your list"
         ],
         "box": null,
-        "score": 3.397,
+        "score": 3.425,
         "reasons": [
           {
             "kind": "director",
@@ -19596,7 +19624,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "red-cliff-2008",
@@ -19766,7 +19794,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.883,
+        "score": 2.91,
         "reasons": [
           {
             "kind": "director",
@@ -19781,7 +19809,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "house-of-flying-daggers-2004",
@@ -19823,7 +19851,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.881,
+        "score": 2.908,
         "reasons": [
           {
             "kind": "director",
@@ -19838,7 +19866,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "riding-alone-for-thousands-of-miles-2005",
@@ -19879,7 +19907,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.881,
+        "score": 2.908,
         "reasons": [
           {
             "kind": "director",
@@ -19894,7 +19922,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "to-live-1994",
@@ -19914,6 +19942,59 @@
             "id": "5d776d13ad5437001f7cc4f5",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d776d13ad5437001f7cc4f5"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
+        "title": "Raise the Red Lantern",
+        "year": 1991,
+        "directors": [
+          "Zhang Yimou"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama",
+          "Historical",
+          "Romance"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 2.892,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Zhang Yimou",
+            "text": "You rated Hero (A) and article 20 (A) by Zhang Yimou"
+          },
+          {
+            "kind": "genre",
+            "name": "Romance, Drama, Historical",
+            "text": "Romance, Drama, Historical — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "raise-the-red-lantern-1991",
+        "poster": "raise-the-red-lantern-1991.jpg",
+        "streaming": [
+          {
+            "id": "umc.cmc.7d9d3fuq7cjkbdti3karllw9z",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.7d9d3fuq7cjkbdti3karllw9z"
+          },
+          {
+            "id": "5d776834961905001eb93c98",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776834961905001eb93c98"
           }
         ],
         "country": "Chinese"
@@ -19976,59 +20057,6 @@
         "country": "American"
       },
       {
-        "title": "Raise the Red Lantern",
-        "year": 1991,
-        "directors": [
-          "Zhang Yimou"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama",
-          "Historical",
-          "Romance"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 2.865,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Zhang Yimou",
-            "text": "You rated Hero (A) and article 20 (A) by Zhang Yimou"
-          },
-          {
-            "kind": "genre",
-            "name": "Romance, Drama, Historical",
-            "text": "Romance, Drama, Historical — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "raise-the-red-lantern-1991",
-        "poster": "raise-the-red-lantern-1991.jpg",
-        "streaming": [
-          {
-            "id": "umc.cmc.7d9d3fuq7cjkbdti3karllw9z",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.7d9d3fuq7cjkbdti3karllw9z"
-          },
-          {
-            "id": "5d776834961905001eb93c98",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776834961905001eb93c98"
-          }
-        ],
-        "country": "Chinese"
-      },
-      {
         "title": "YOLO",
         "year": 2024,
         "directors": [
@@ -20046,7 +20074,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.755,
+        "score": 2.782,
         "reasons": [
           {
             "kind": "director",
@@ -20061,7 +20089,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "yolo-2024",
@@ -20586,7 +20614,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.971,
+        "score": 1.998,
         "reasons": [
           {
             "kind": "genre",
@@ -20596,7 +20624,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "crystal-sky-of-yesterday-2018",
@@ -20676,7 +20704,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.875,
+        "score": 1.902,
         "reasons": [
           {
             "kind": "genre",
@@ -20686,7 +20714,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "better-days-2019",
@@ -20734,7 +20762,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.813,
+        "score": 1.84,
         "reasons": [
           {
             "kind": "genre",
@@ -20744,7 +20772,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "havoc-in-heaven-1961",
@@ -20754,6 +20782,55 @@
             "id": "5d776885fb0d55001f512b98",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d776885fb0d55001f512b98"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
+        "title": "Lost in the Stars",
+        "year": 2022,
+        "directors": [
+          "Cui Rui",
+          "Liu Xiang"
+        ],
+        "franchises": [],
+        "genres": [
+          "Mystery",
+          "Thriller",
+          "Crime"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.819,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Mystery, Crime, Thriller",
+            "text": "Mystery, Crime, Thriller — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "lost-in-the-stars-2022",
+        "poster": "lost-in-the-stars-2022.webp",
+        "streaming": [
+          {
+            "id": "81711455",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/81711455"
+          },
+          {
+            "id": "61fd09bd6a7f5d80c8c8a643",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/61fd09bd6a7f5d80c8c8a643"
           }
         ],
         "country": "Chinese"
@@ -20810,17 +20887,16 @@
         "country": "Taiwan"
       },
       {
-        "title": "Lost in the Stars",
-        "year": 2022,
+        "title": "Suzhou River",
+        "year": 2000,
         "directors": [
-          "Cui Rui",
-          "Liu Xiang"
+          "Lou Ye"
         ],
         "franchises": [],
         "genres": [
-          "Mystery",
-          "Thriller",
-          "Crime"
+          "Crime",
+          "Romance",
+          "Thriller"
         ],
         "regions": [
           "China"
@@ -20829,34 +20905,126 @@
           "your list"
         ],
         "box": null,
-        "score": 1.792,
+        "score": 1.785,
         "reasons": [
           {
             "kind": "genre",
-            "name": "Mystery, Crime, Thriller",
-            "text": "Mystery, Crime, Thriller — genres you rate well"
+            "name": "Crime, Romance, Thriller",
+            "text": "Crime, Romance, Thriller — genres you rate well"
           },
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
-        "slug": "lost-in-the-stars-2022",
-        "poster": "lost-in-the-stars-2022.webp",
+        "slug": "suzhou-river-2000",
+        "poster": "suzhou-river-2000.jpg",
         "streaming": [
           {
-            "id": "81711455",
+            "id": "60000655",
             "name": "Netflix",
-            "url": "https://www.netflix.com/title/81711455"
+            "url": "https://www.netflix.com/title/60000655"
           },
           {
-            "id": "61fd09bd6a7f5d80c8c8a643",
+            "id": "umc.cmc.55c7sidy25jvcndutmy9jckg1",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.55c7sidy25jvcndutmy9jckg1"
+          },
+          {
+            "id": "5d776837e6d55c002040d926",
             "name": "Plex",
-            "url": "https://watch.plex.tv/movie/61fd09bd6a7f5d80c8c8a643"
+            "url": "https://watch.plex.tv/movie/5d776837e6d55c002040d926"
           }
         ],
         "country": "Chinese"
+      },
+      {
+        "title": "Let the Bullets Fly",
+        "year": 2010,
+        "directors": [
+          "Jiang Wen"
+        ],
+        "franchises": [],
+        "genres": [
+          "Comedy"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.776,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Comedy",
+            "text": "Comedy — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "let-the-bullets-fly-2010",
+        "poster": "let-the-bullets-fly-2010.jpg",
+        "streaming": [
+          {
+            "id": "70184151",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/70184151"
+          },
+          {
+            "id": "umc.cmc.66qmnv5jtdzeeb3z3r8q1u9g4",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.66qmnv5jtdzeeb3z3r8q1u9g4"
+          },
+          {
+            "id": "5d77688fd11dd30020227b32",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d77688fd11dd30020227b32"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
+        "title": "The Hutong Cowboy",
+        "year": 2024,
+        "directors": [
+          "Ning Hao",
+          "Xu Lei"
+        ],
+        "franchises": [],
+        "genres": [
+          "Comedy"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.776,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Comedy",
+            "text": "Comedy — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "the-hutong-cowboy-2024",
+        "poster": "the-hutong-cowboy-2024.jpg",
+        "streaming": [],
+        "country": "China"
       },
       {
         "title": "Perfect Days",
@@ -20951,146 +21119,6 @@
         "country": "Japan"
       },
       {
-        "title": "Suzhou River",
-        "year": 2000,
-        "directors": [
-          "Lou Ye"
-        ],
-        "franchises": [],
-        "genres": [
-          "Crime",
-          "Romance",
-          "Thriller"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.758,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Crime, Romance, Thriller",
-            "text": "Crime, Romance, Thriller — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "suzhou-river-2000",
-        "poster": "suzhou-river-2000.jpg",
-        "streaming": [
-          {
-            "id": "60000655",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/60000655"
-          },
-          {
-            "id": "umc.cmc.55c7sidy25jvcndutmy9jckg1",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.55c7sidy25jvcndutmy9jckg1"
-          },
-          {
-            "id": "5d776837e6d55c002040d926",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776837e6d55c002040d926"
-          }
-        ],
-        "country": "Chinese"
-      },
-      {
-        "title": "Let the Bullets Fly",
-        "year": 2010,
-        "directors": [
-          "Jiang Wen"
-        ],
-        "franchises": [],
-        "genres": [
-          "Comedy"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.749,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Comedy",
-            "text": "Comedy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "let-the-bullets-fly-2010",
-        "poster": "let-the-bullets-fly-2010.jpg",
-        "streaming": [
-          {
-            "id": "70184151",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/70184151"
-          },
-          {
-            "id": "umc.cmc.66qmnv5jtdzeeb3z3r8q1u9g4",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.66qmnv5jtdzeeb3z3r8q1u9g4"
-          },
-          {
-            "id": "5d77688fd11dd30020227b32",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d77688fd11dd30020227b32"
-          }
-        ],
-        "country": "Chinese"
-      },
-      {
-        "title": "The Hutong Cowboy",
-        "year": 2024,
-        "directors": [
-          "Ning Hao",
-          "Xu Lei"
-        ],
-        "franchises": [],
-        "genres": [
-          "Comedy"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.749,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Comedy",
-            "text": "Comedy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "the-hutong-cowboy-2024",
-        "poster": "the-hutong-cowboy-2024.jpg",
-        "streaming": [],
-        "country": "China"
-      },
-      {
         "title": "Big Fish & Begonia",
         "year": 2016,
         "directors": [
@@ -21110,7 +21138,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.734,
+        "score": 1.761,
         "reasons": [
           {
             "kind": "genre",
@@ -21120,7 +21148,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "big-fish-begonia-2016",
@@ -21164,7 +21192,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.677,
+        "score": 1.704,
         "reasons": [
           {
             "kind": "genre",
@@ -21174,7 +21202,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "fist-of-fury-1972",
@@ -21197,6 +21225,48 @@
           }
         ],
         "country": "China"
+      },
+      {
+        "title": "Fireflies in the Sun",
+        "year": 2021,
+        "directors": [
+          "Mo Dai"
+        ],
+        "franchises": [],
+        "genres": [
+          "Crime",
+          "Thriller"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.679,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Crime, Thriller",
+            "text": "Crime, Thriller — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "fireflies-in-the-sun-2021",
+        "poster": "fireflies-in-the-sun-2021.jpg",
+        "streaming": [
+          {
+            "id": "6197982895488d82b96f3295",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/6197982895488d82b96f3295"
+          }
+        ],
+        "country": "Chinese"
       },
       {
         "title": "Neko Samurai",
@@ -21236,48 +21306,6 @@
         "country": "Japanese"
       },
       {
-        "title": "Fireflies in the Sun",
-        "year": 2021,
-        "directors": [
-          "Mo Dai"
-        ],
-        "franchises": [],
-        "genres": [
-          "Crime",
-          "Thriller"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.652,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Crime, Thriller",
-            "text": "Crime, Thriller — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "fireflies-in-the-sun-2021",
-        "poster": "fireflies-in-the-sun-2021.jpg",
-        "streaming": [
-          {
-            "id": "6197982895488d82b96f3295",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/6197982895488d82b96f3295"
-          }
-        ],
-        "country": "Chinese"
-      },
-      {
         "title": "Enter the Fat Dragon",
         "year": 1978,
         "directors": [
@@ -21296,7 +21324,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.642,
+        "score": 1.669,
         "reasons": [
           {
             "kind": "genre",
@@ -21306,7 +21334,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "enter-the-fat-dragon-1978",
@@ -21345,7 +21373,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.642,
+        "score": 1.669,
         "reasons": [
           {
             "kind": "genre",
@@ -21355,7 +21383,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "gallants-2010",
@@ -21608,6 +21636,186 @@
         "country": "Indian"
       },
       {
+        "title": "All Ears",
+        "year": 2023,
+        "directors": [
+          "Liu Jiayin"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.588,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Drama",
+            "text": "Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "all-ears-2023",
+        "poster": "all-ears-2023.jpg",
+        "streaming": [
+          {
+            "id": "6236ebffcd0b91083d570b10",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/6236ebffcd0b91083d570b10"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
+        "title": "Yi Yi",
+        "year": 2000,
+        "directors": [
+          "Edward Yang"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.588,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Drama",
+            "text": "Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "yi-yi-2000",
+        "poster": "yi-yi-2000.jpg",
+        "streaming": [
+          {
+            "id": "60003452",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/60003452"
+          },
+          {
+            "id": "umc.cmc.47b2dvmf6b4f4d9doxpma3gm9",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.47b2dvmf6b4f4d9doxpma3gm9"
+          },
+          {
+            "id": "5d77684f880197001ec98094",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d77684f880197001ec98094"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
+        "title": "sheep without a shepherd",
+        "year": 2019,
+        "directors": [
+          "Sam Quah"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.588,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Drama",
+            "text": "Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "sheep-without-a-shepherd-2019",
+        "poster": "sheep-without-a-shepherd.jpg",
+        "streaming": [
+          {
+            "id": "umc.cmc.4axcl4jsd3eqfsy7essg4g6j",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.4axcl4jsd3eqfsy7essg4g6j"
+          },
+          {
+            "id": "5e1624e761c6140040d5c59f",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5e1624e761c6140040d5c59f"
+          }
+        ],
+        "country": "China"
+      },
+      {
+        "title": "Dahufa",
+        "year": 2017,
+        "directors": [
+          "Yang Zhigang"
+        ],
+        "franchises": [],
+        "genres": [
+          "Dystopian",
+          "Fantasy"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.577,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Dystopian, Fantasy",
+            "text": "Dystopian, Fantasy — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "dahufa-2017",
+        "poster": "dahufa-2017.jpg",
+        "streaming": [
+          {
+            "id": "5d776d40ad5437001f7d1093",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776d40ad5437001f7d1093"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
         "title": "Good News",
         "year": 2025,
         "directors": [
@@ -21644,14 +21852,16 @@
         "country": "South Korea"
       },
       {
-        "title": "All Ears",
-        "year": 2023,
+        "title": "Farewell my Concubine",
+        "year": 1993,
         "directors": [
-          "Liu Jiayin"
+          "Chen Kaige"
         ],
         "franchises": [],
         "genres": [
-          "Drama"
+          "Drama",
+          "Historical",
+          "Romance"
         ],
         "regions": [
           "China"
@@ -21660,29 +21870,39 @@
           "your list"
         ],
         "box": null,
-        "score": 1.561,
+        "score": 1.572,
         "reasons": [
           {
             "kind": "genre",
-            "name": "Drama",
-            "text": "Drama — genres you rate well"
+            "name": "Romance, Drama, Historical",
+            "text": "Romance, Drama, Historical — genres you rate well"
           },
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
-        "slug": "all-ears-2023",
-        "poster": "all-ears-2023.jpg",
+        "slug": "farewell-my-concubine-1993",
+        "poster": "farewell-my-concubine-1993.jpg",
         "streaming": [
           {
-            "id": "6236ebffcd0b91083d570b10",
+            "id": "22466132",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/22466132"
+          },
+          {
+            "id": "umc.cmc.6s1coheb1ztmrauxfa4r09nak",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.6s1coheb1ztmrauxfa4r09nak"
+          },
+          {
+            "id": "5d776d1796b655001fe3f321",
             "name": "Plex",
-            "url": "https://watch.plex.tv/movie/6236ebffcd0b91083d570b10"
+            "url": "https://watch.plex.tv/movie/5d776d1796b655001fe3f321"
           }
         ],
-        "country": "Chinese"
+        "country": "China"
       },
       {
         "title": "Extreme Job",
@@ -21737,154 +21957,16 @@
         "country": "Korea"
       },
       {
-        "title": "Yi Yi",
-        "year": 2000,
-        "directors": [
-          "Edward Yang"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.561,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Drama",
-            "text": "Drama — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "yi-yi-2000",
-        "poster": "yi-yi-2000.jpg",
-        "streaming": [
-          {
-            "id": "60003452",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/60003452"
-          },
-          {
-            "id": "umc.cmc.47b2dvmf6b4f4d9doxpma3gm9",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.47b2dvmf6b4f4d9doxpma3gm9"
-          },
-          {
-            "id": "5d77684f880197001ec98094",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d77684f880197001ec98094"
-          }
-        ],
-        "country": "Chinese"
-      },
-      {
-        "title": "sheep without a shepherd",
+        "title": "White Snake",
         "year": 2019,
         "directors": [
-          "Sam Quah"
+          "Amp Wong",
+          "Zhao Ji"
         ],
         "franchises": [],
         "genres": [
-          "Drama"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.561,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Drama",
-            "text": "Drama — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "sheep-without-a-shepherd-2019",
-        "poster": "sheep-without-a-shepherd.jpg",
-        "streaming": [
-          {
-            "id": "umc.cmc.4axcl4jsd3eqfsy7essg4g6j",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.4axcl4jsd3eqfsy7essg4g6j"
-          },
-          {
-            "id": "5e1624e761c6140040d5c59f",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5e1624e761c6140040d5c59f"
-          }
-        ],
-        "country": "China"
-      },
-      {
-        "title": "Dahufa",
-        "year": 2017,
-        "directors": [
-          "Yang Zhigang"
-        ],
-        "franchises": [],
-        "genres": [
-          "Dystopian",
-          "Fantasy"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.55,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Dystopian, Fantasy",
-            "text": "Dystopian, Fantasy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "dahufa-2017",
-        "poster": "dahufa-2017.jpg",
-        "streaming": [
-          {
-            "id": "5d776d40ad5437001f7d1093",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776d40ad5437001f7d1093"
-          }
-        ],
-        "country": "Chinese"
-      },
-      {
-        "title": "Farewell my Concubine",
-        "year": 1993,
-        "directors": [
-          "Chen Kaige"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama",
-          "Historical",
+          "Fantasy",
+          "Animation",
           "Romance"
         ],
         "regions": [
@@ -21894,39 +21976,23 @@
           "your list"
         ],
         "box": null,
-        "score": 1.545,
+        "score": 1.52,
         "reasons": [
           {
             "kind": "genre",
-            "name": "Romance, Drama, Historical",
-            "text": "Romance, Drama, Historical — genres you rate well"
+            "name": "Romance, Fantasy, Animation",
+            "text": "Romance, Fantasy, Animation — genres you rate well"
           },
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
-        "slug": "farewell-my-concubine-1993",
-        "poster": "farewell-my-concubine-1993.jpg",
-        "streaming": [
-          {
-            "id": "22466132",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/22466132"
-          },
-          {
-            "id": "umc.cmc.6s1coheb1ztmrauxfa4r09nak",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.6s1coheb1ztmrauxfa4r09nak"
-          },
-          {
-            "id": "5d776d1796b655001fe3f321",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776d1796b655001fe3f321"
-          }
-        ],
-        "country": "China"
+        "slug": "white-snake-2019",
+        "poster": "white-snake.jpg",
+        "streaming": [],
+        "country": "Chinese"
       },
       {
         "title": "Rurouni Kenshin",
@@ -21980,44 +22046,6 @@
           }
         ],
         "country": "Japanese"
-      },
-      {
-        "title": "White Snake",
-        "year": 2019,
-        "directors": [
-          "Amp Wong",
-          "Zhao Ji"
-        ],
-        "franchises": [],
-        "genres": [
-          "Fantasy",
-          "Animation",
-          "Romance"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.493,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Romance, Fantasy, Animation",
-            "text": "Romance, Fantasy, Animation — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "white-snake-2019",
-        "poster": "white-snake.jpg",
-        "streaming": [],
-        "country": "Chinese"
       },
       {
         "title": "A Taxi Driver",
@@ -22126,6 +22154,52 @@
         "country": "Korea"
       },
       {
+        "title": "Hidden Blade",
+        "year": 2023,
+        "directors": [
+          "Er Cheng"
+        ],
+        "franchises": [],
+        "genres": [
+          "Thriller"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.352,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Thriller",
+            "text": "Thriller — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "hidden-blade-2023",
+        "poster": "hidden-blade-2023.jpg",
+        "streaming": [
+          {
+            "id": "umc.cmc.57fkjwx0whx4cq1ailqnh0nvk",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.57fkjwx0whx4cq1ailqnh0nvk"
+          },
+          {
+            "id": "61c5c51ed271985598adf760",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/61c5c51ed271985598adf760"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
         "title": "RRR",
         "year": 2022,
         "directors": [
@@ -22165,52 +22239,6 @@
           }
         ],
         "country": "Indian"
-      },
-      {
-        "title": "Hidden Blade",
-        "year": 2023,
-        "directors": [
-          "Er Cheng"
-        ],
-        "franchises": [],
-        "genres": [
-          "Thriller"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.325,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Thriller",
-            "text": "Thriller — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "hidden-blade-2023",
-        "poster": "hidden-blade-2023.jpg",
-        "streaming": [
-          {
-            "id": "umc.cmc.57fkjwx0whx4cq1ailqnh0nvk",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.57fkjwx0whx4cq1ailqnh0nvk"
-          },
-          {
-            "id": "61c5c51ed271985598adf760",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/61c5c51ed271985598adf760"
-          }
-        ],
-        "country": "Chinese"
       },
       {
         "title": "Paprika",
@@ -22284,7 +22312,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.236,
+        "score": 1.263,
         "reasons": [
           {
             "kind": "genre",
@@ -22294,7 +22322,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "the-eight-hundred-2020",
@@ -22334,7 +22362,7 @@
           "your list"
         ],
         "box": null,
-        "score": 1.217,
+        "score": 1.244,
         "reasons": [
           {
             "kind": "genre",
@@ -22344,7 +22372,7 @@
           {
             "kind": "region",
             "name": "China",
-            "text": "From China, where you've rated 29 films"
+            "text": "From China, where you've rated 30 films"
           }
         ],
         "slug": "the-battle-at-lake-changjin-2021",
@@ -22362,6 +22390,43 @@
           }
         ],
         "country": "China"
+      },
+      {
+        "title": "The Wind Guardians",
+        "year": 2018,
+        "directors": [
+          "Liu Kuo"
+        ],
+        "franchises": [],
+        "genres": [
+          "Adventure",
+          "Animation",
+          "Fantasy"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.236,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Fantasy, Adventure, Animation",
+            "text": "Fantasy, Adventure, Animation — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "the-wind-guardians-2018",
+        "poster": null,
+        "streaming": [],
+        "country": "Chinese"
       },
       {
         "title": "Ikiru",
@@ -22413,43 +22478,6 @@
           }
         ],
         "country": "Japanese"
-      },
-      {
-        "title": "The Wind Guardians",
-        "year": 2018,
-        "directors": [
-          "Liu Kuo"
-        ],
-        "franchises": [],
-        "genres": [
-          "Adventure",
-          "Animation",
-          "Fantasy"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.209,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Fantasy, Adventure, Animation",
-            "text": "Fantasy, Adventure, Animation — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "the-wind-guardians-2018",
-        "poster": null,
-        "streaming": [],
-        "country": "Chinese"
       },
       {
         "title": "Joker",
@@ -22730,6 +22758,43 @@
         "country": "United States"
       },
       {
+        "title": "The Story of David",
+        "year": null,
+        "directors": [],
+        "franchises": [],
+        "genres": [],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 0.787,
+        "reasons": [
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "the-story-of-david",
+        "poster": "the-story-of-david.jpg",
+        "streaming": [
+          {
+            "id": "umc.cmc.7d9mhaklhczstzsf54j7nfiiz",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.7d9mhaklhczstzsf54j7nfiiz"
+          },
+          {
+            "id": "5d776b1623d5a3001f50c820",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776b1623d5a3001f50c820"
+          }
+        ],
+        "country": "Chinese"
+      },
+      {
         "title": "The Godfather",
         "year": 1972,
         "directors": [
@@ -22789,43 +22854,6 @@
           }
         ],
         "country": "American"
-      },
-      {
-        "title": "The Story of David",
-        "year": null,
-        "directors": [],
-        "franchises": [],
-        "genres": [],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 0.76,
-        "reasons": [
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 29 films"
-          }
-        ],
-        "slug": "the-story-of-david",
-        "poster": "the-story-of-david.jpg",
-        "streaming": [
-          {
-            "id": "umc.cmc.7d9mhaklhczstzsf54j7nfiiz",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.7d9mhaklhczstzsf54j7nfiiz"
-          },
-          {
-            "id": "5d776b1623d5a3001f50c820",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776b1623d5a3001f50c820"
-          }
-        ],
-        "country": "Chinese"
       },
       {
         "title": "Florida project",
@@ -22911,7 +22939,7 @@
         "country": "American"
       }
     ],
-    "rated": 144,
+    "rated": 145,
     "taste": {
       "directors": [
         {
@@ -23045,8 +23073,8 @@
         },
         {
           "name": "China",
-          "affinity": 0.95,
-          "count": 29
+          "affinity": 0.98,
+          "count": 30
         },
         {
           "name": "USA",
@@ -31882,6 +31910,28 @@
         "Science fiction"
       ],
       "franchises": []
+    },
+    {
+      "title": "My Friend An Delie",
+      "year": 2024,
+      "tier": "A",
+      "country": "China",
+      "region": "China",
+      "note": null,
+      "director": "Dong Zijian",
+      "directors": [
+        "Dong Zijian"
+      ],
+      "poster": null,
+      "nativeTitle": "我的朋友安德烈",
+      "critique": null,
+      "shortlisted": false,
+      "watching": false,
+      "analysis": null,
+      "streaming": [],
+      "slug": "my-friend-an-delie-2024",
+      "genres": [],
+      "franchises": []
     }
   ],
   "directors": [
@@ -36766,6 +36816,23 @@
           "director": "Dong Chengpeng",
           "poster": "the-lychee-road.jpg",
           "slug": "the-lychee-road-2025"
+        }
+      ],
+      "others": [],
+      "photo": null,
+      "photoCredit": null
+    },
+    {
+      "name": "Dong Zijian",
+      "slug": "dong-zijian",
+      "films": [
+        {
+          "title": "My Friend An Delie",
+          "year": 2024,
+          "tier": "A",
+          "director": "Dong Zijian",
+          "poster": null,
+          "slug": "my-friend-an-delie-2024"
         }
       ],
       "others": [],

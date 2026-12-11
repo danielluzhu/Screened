@@ -119,7 +119,7 @@ function render() {
 
 async function init() {
   try {
-    const res = await fetch("/Screened/api/data.json?v=60768e538a");
+    const res = await fetch("/Screened/api/data.json?v=6467521b39");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
   } catch (err) {
