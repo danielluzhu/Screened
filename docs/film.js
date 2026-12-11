@@ -664,7 +664,7 @@ function facts(film, data) {
   const finish = async (result) => {
     if (!result) return read();
     try {
-      const res = await fetch("/Screened/api/data.json?v=6467521b39");
+      const res = await fetch("/Screened/api/data.json?v=200a32789d");
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const fresh = await res.json();
       LOGOS = fresh.serviceLogos ?? {};
@@ -817,7 +817,7 @@ async function init() {
   try {
     // Asked for together: the detail file doesn't depend on the index, so
     // waiting for one before starting the other would cost a round trip.
-    const [res, loaded] = await Promise.all([fetch("/Screened/api/data.json?v=6467521b39"), loadDetail(slug)]);
+    const [res, loaded] = await Promise.all([fetch("/Screened/api/data.json?v=200a32789d"), loadDetail(slug)]);
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
     LOGOS = data.serviceLogos ?? {};

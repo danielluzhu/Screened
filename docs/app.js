@@ -727,7 +727,7 @@ function characterCard(character) {
 async function awaitPortrait(name, tries = 15) {
   for (let i = 0; i < tries; i++) {
     await new Promise((r) => setTimeout(r, 3000));
-    const fresh = await (await fetch("/Screened/api/data.json?v=6467521b39")).json();
+    const fresh = await (await fetch("/Screened/api/data.json?v=200a32789d")).json();
     const character = fresh.characters.find((c) => c.name === name);
     if (character?.photo) {
       DATA = fresh;
@@ -785,7 +785,7 @@ function setupCharacterForm() {
       if (!res.ok || !result.ok) throw new Error(result.error || `HTTP ${res.status}`);
       form.reset();
       show(false);
-      DATA = await (await fetch("/Screened/api/data.json?v=6467521b39")).json();
+      DATA = await (await fetch("/Screened/api/data.json?v=200a32789d")).json();
       renderCharacters();
       toast(`Added ${name} — looking for a portrait…`);
       awaitPortrait(name);
@@ -894,7 +894,7 @@ function showCard(show) {
 async function awaitShowDetails(name, tries = 20) {
   for (let i = 0; i < tries; i++) {
     await new Promise((r) => setTimeout(r, 3000));
-    const fresh = await (await fetch("/Screened/api/data.json?v=6467521b39")).json();
+    const fresh = await (await fetch("/Screened/api/data.json?v=200a32789d")).json();
     // The name itself may be corrected ("Parasyte" -> "Parasyte: The Maxim").
     const show =
       fresh.shows.find((s) => s.name === name) ??
@@ -949,7 +949,7 @@ function setupShowForm() {
       if (!res.ok || !result.ok) throw new Error(result.error || `HTTP ${res.status}`);
       form.reset();
       show(false);
-      DATA = await (await fetch("/Screened/api/data.json?v=6467521b39")).json();
+      DATA = await (await fetch("/Screened/api/data.json?v=200a32789d")).json();
       renderShows();
       toast(`Added ${name} — looking up details…`);
       awaitShowDetails(name);
@@ -1039,7 +1039,7 @@ function renderShows() {
 }
 
 async function reload() {
-  const res = await fetch("/Screened/api/data.json?v=6467521b39");
+  const res = await fetch("/Screened/api/data.json?v=200a32789d");
   DATA = await res.json();
   renderFilms();
   renderShortlist();
@@ -1052,7 +1052,7 @@ async function reload() {
 async function awaitPoster(title, year, tries = 20) {
   for (let i = 0; i < tries; i++) {
     await new Promise((r) => setTimeout(r, 3000));
-    const res = await fetch("/Screened/api/data.json?v=6467521b39");
+    const res = await fetch("/Screened/api/data.json?v=200a32789d");
     const fresh = await res.json();
     const film = fresh.films.find(
       (f) => f.title === title && (year == null || f.year === year)
@@ -1177,7 +1177,7 @@ function safely(label, fn) {
 async function init() {
   let res;
   try {
-    res = await fetch("/Screened/api/data.json?v=6467521b39");
+    res = await fetch("/Screened/api/data.json?v=200a32789d");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
   } catch (err) {

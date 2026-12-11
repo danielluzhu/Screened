@@ -185,6 +185,14 @@
           "slug": "the-lychee-road-2025"
         },
         {
+          "title": "Deep Quiet Room",
+          "year": 2025,
+          "tier": "B",
+          "director": "Shen Ko-shang",
+          "poster": null,
+          "slug": "deep-quiet-room-2025"
+        },
+        {
           "title": "Demon Slayer: Kimetsu no Yaiba – Infinity Castle",
           "year": 2025,
           "tier": "B",
@@ -14164,7 +14172,7 @@
           "director",
           "franchise"
         ],
-        "score": 6.234,
+        "score": 6.211,
         "reasons": [
           {
             "kind": "director",
@@ -14184,7 +14192,7 @@
           {
             "kind": "region",
             "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
+            "text": "From Taiwan, where you've rated 8 films"
           }
         ],
         "qid": "Q182071",
@@ -15527,7 +15535,7 @@
         "sources": [
           "director"
         ],
-        "score": 4.419,
+        "score": 4.397,
         "reasons": [
           {
             "kind": "director",
@@ -15542,7 +15550,7 @@
           {
             "kind": "region",
             "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
+            "text": "From Taiwan, where you've rated 8 films"
           }
         ],
         "qid": "Q130396871",
@@ -16092,7 +16100,7 @@
         "sources": [
           "director"
         ],
-        "score": 4.001,
+        "score": 3.979,
         "reasons": [
           {
             "kind": "director",
@@ -16107,7 +16115,7 @@
           {
             "kind": "region",
             "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
+            "text": "From Taiwan, where you've rated 8 films"
           }
         ],
         "qid": "Q10843715",
@@ -17341,7 +17349,7 @@
         "sources": [
           "director"
         ],
-        "score": 3.311,
+        "score": 3.288,
         "reasons": [
           {
             "kind": "director",
@@ -17356,7 +17364,7 @@
           {
             "kind": "region",
             "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
+            "text": "From Taiwan, where you've rated 8 films"
           }
         ],
         "qid": "Q11073676",
@@ -19491,7 +19499,7 @@
           "your list"
         ],
         "box": null,
-        "score": 3.638,
+        "score": 3.616,
         "reasons": [
           {
             "kind": "director",
@@ -19506,7 +19514,7 @@
           {
             "kind": "region",
             "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
+            "text": "From Taiwan, where you've rated 8 films"
           }
         ],
         "slug": "lust-caution-2007",
@@ -19552,7 +19560,7 @@
           "your list"
         ],
         "box": null,
-        "score": 3.636,
+        "score": 3.614,
         "reasons": [
           {
             "kind": "director",
@@ -19567,7 +19575,7 @@
           {
             "kind": "region",
             "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
+            "text": "From Taiwan, where you've rated 8 films"
           }
         ],
         "slug": "crouching-tiger-hidden-dragon-2000",
@@ -20836,57 +20844,6 @@
         "country": "Chinese"
       },
       {
-        "title": "A Brighter Summer Day",
-        "year": 1991,
-        "directors": [
-          "Edward Yang"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama"
-        ],
-        "regions": [
-          "Taiwan"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.801,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Drama",
-            "text": "Drama — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Taiwan",
-            "text": "From Taiwan, where you've rated 7 films"
-          }
-        ],
-        "slug": "a-brighter-summer-day-1991",
-        "poster": "a-brighter-summer-day-1991.jpg",
-        "streaming": [
-          {
-            "id": "80097378",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/80097378"
-          },
-          {
-            "id": "umc.cmc.74x4bm7genqpkt29yfobtb0q4",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.74x4bm7genqpkt29yfobtb0q4"
-          },
-          {
-            "id": "5d77683e2ec6b5001f6bd69a",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d77683e2ec6b5001f6bd69a"
-          }
-        ],
-        "country": "Taiwan"
-      },
-      {
         "title": "Suzhou River",
         "year": 2000,
         "directors": [
@@ -20938,6 +20895,57 @@
           }
         ],
         "country": "Chinese"
+      },
+      {
+        "title": "A Brighter Summer Day",
+        "year": 1991,
+        "directors": [
+          "Edward Yang"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama"
+        ],
+        "regions": [
+          "Taiwan"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.779,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Drama",
+            "text": "Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Taiwan",
+            "text": "From Taiwan, where you've rated 8 films"
+          }
+        ],
+        "slug": "a-brighter-summer-day-1991",
+        "poster": "a-brighter-summer-day-1991.jpg",
+        "streaming": [
+          {
+            "id": "80097378",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/80097378"
+          },
+          {
+            "id": "umc.cmc.74x4bm7genqpkt29yfobtb0q4",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.74x4bm7genqpkt29yfobtb0q4"
+          },
+          {
+            "id": "5d77683e2ec6b5001f6bd69a",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d77683e2ec6b5001f6bd69a"
+          }
+        ],
+        "country": "Taiwan"
       },
       {
         "title": "Let the Bullets Fly",
@@ -22939,7 +22947,7 @@
         "country": "American"
       }
     ],
-    "rated": 145,
+    "rated": 146,
     "taste": {
       "directors": [
         {
@@ -23043,8 +23051,8 @@
         },
         {
           "name": "Taiwan",
-          "affinity": 1.25,
-          "count": 7
+          "affinity": 1.22,
+          "count": 8
         },
         {
           "name": "Japan",
@@ -31930,6 +31938,28 @@
       "analysis": null,
       "streaming": [],
       "slug": "my-friend-an-delie-2024",
+      "genres": [],
+      "franchises": []
+    },
+    {
+      "title": "Deep Quiet Room",
+      "year": 2025,
+      "tier": "B",
+      "country": "Taiwan",
+      "region": "Taiwan",
+      "note": null,
+      "director": "Shen Ko-shang",
+      "directors": [
+        "Shen Ko-shang"
+      ],
+      "poster": null,
+      "nativeTitle": "深度安靜",
+      "critique": null,
+      "shortlisted": false,
+      "watching": false,
+      "analysis": null,
+      "streaming": [],
+      "slug": "deep-quiet-room-2025",
       "genres": [],
       "franchises": []
     }
@@ -41326,6 +41356,23 @@
           "director": "Shen Ao",
           "poster": "dead-to-rights-2025.jpg",
           "slug": "dead-to-rights-2025"
+        }
+      ],
+      "others": [],
+      "photo": null,
+      "photoCredit": null
+    },
+    {
+      "name": "Shen Ko-shang",
+      "slug": "shen-ko-shang",
+      "films": [
+        {
+          "title": "Deep Quiet Room",
+          "year": 2025,
+          "tier": "B",
+          "director": "Shen Ko-shang",
+          "poster": null,
+          "slug": "deep-quiet-room-2025"
         }
       ],
       "others": [],
