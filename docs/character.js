@@ -139,7 +139,7 @@ async function init() {
   const slug = decodeURIComponent(location.pathname.replace(/^\/Screened\/character\/?/, "").replace(/\/$/, "")).trim();
   let data;
   try {
-    const res = await fetch("/Screened/api/data.json?v=200a32789d");
+    const res = await fetch("/Screened/api/data.json?v=c8b7697f47");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
   } catch (err) {

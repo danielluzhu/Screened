@@ -7673,6 +7673,14 @@
           "slug": "sleepless-in-seattle-1993"
         },
         {
+          "title": "Once Upon a Time in China III",
+          "year": 1993,
+          "tier": "C",
+          "director": "Tsui Hark",
+          "poster": "once-upon-a-time-in-china-iii-1993.jpg",
+          "slug": "once-upon-a-time-in-china-iii-1993"
+        },
+        {
           "title": "Dragon: The Bruce Lee Story",
           "year": 1993,
           "tier": "?",
@@ -14106,7 +14114,7 @@
           "director",
           "franchise"
         ],
-        "score": 8.423,
+        "score": 8.343,
         "reasons": [
           {
             "kind": "director",
@@ -14126,7 +14134,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q1306553",
@@ -14235,7 +14243,7 @@
         "sources": [
           "director"
         ],
-        "score": 6.002,
+        "score": 5.922,
         "reasons": [
           {
             "kind": "director",
@@ -14250,7 +14258,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q1353408",
@@ -14290,7 +14298,7 @@
         "sources": [
           "director"
         ],
-        "score": 5.705,
+        "score": 5.625,
         "reasons": [
           {
             "kind": "director",
@@ -14305,7 +14313,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q5051119",
@@ -14340,7 +14348,7 @@
         "sources": [
           "director"
         ],
-        "score": 5.705,
+        "score": 5.625,
         "reasons": [
           {
             "kind": "director",
@@ -14355,7 +14363,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q2984949",
@@ -14543,90 +14551,6 @@
         "upcoming": false
       },
       {
-        "title": "Mongkok Story",
-        "year": 1996,
-        "directors": [
-          "Wilson Yip"
-        ],
-        "franchises": [],
-        "genres": [
-          "Crime"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 5.484,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Wilson Yip",
-            "text": "You rated Ip Man (S) and Ip Man 4: The Finale (S) by Wilson Yip"
-          },
-          {
-            "kind": "genre",
-            "name": "Crime",
-            "text": "Crime — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q19840443",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "5d7769d5ad5437001f769150",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7769d5ad5437001f769150"
-          }
-        ],
-        "upcoming": false
-      },
-      {
-        "title": "Leaving Me Loving You",
-        "year": 2004,
-        "directors": [
-          "Wilson Yip"
-        ],
-        "franchises": [],
-        "genres": [
-          "Romance"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 5.476,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Wilson Yip",
-            "text": "You rated Ip Man (S) and Ip Man 4: The Finale (S) by Wilson Yip"
-          },
-          {
-            "kind": "genre",
-            "name": "Romance",
-            "text": "Romance — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q10934550",
-        "poster": null,
-        "streaming": [],
-        "upcoming": false
-      },
-      {
         "title": "Threesome",
         "year": 1997,
         "directors": [
@@ -14663,6 +14587,51 @@
         "qid": "Q16163746",
         "poster": "threesome-1997.jpg",
         "streaming": [],
+        "upcoming": false
+      },
+      {
+        "title": "Mongkok Story",
+        "year": 1996,
+        "directors": [
+          "Wilson Yip"
+        ],
+        "franchises": [],
+        "genres": [
+          "Crime"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 5.404,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Wilson Yip",
+            "text": "You rated Ip Man (S) and Ip Man 4: The Finale (S) by Wilson Yip"
+          },
+          {
+            "kind": "genre",
+            "name": "Crime",
+            "text": "Crime — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q19840443",
+        "poster": null,
+        "streaming": [
+          {
+            "id": "5d7769d5ad5437001f769150",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d7769d5ad5437001f769150"
+          }
+        ],
         "upcoming": false
       },
       {
@@ -14728,6 +14697,45 @@
             "url": "https://watch.plex.tv/movie/5d77698aad5437001f75fe33"
           }
         ],
+        "upcoming": false
+      },
+      {
+        "title": "Leaving Me Loving You",
+        "year": 2004,
+        "directors": [
+          "Wilson Yip"
+        ],
+        "franchises": [],
+        "genres": [
+          "Romance"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 5.396,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Wilson Yip",
+            "text": "You rated Ip Man (S) and Ip Man 4: The Finale (S) by Wilson Yip"
+          },
+          {
+            "kind": "genre",
+            "name": "Romance",
+            "text": "Romance — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q10934550",
+        "poster": null,
+        "streaming": [],
         "upcoming": false
       },
       {
@@ -15011,6 +15019,48 @@
         "upcoming": false
       },
       {
+        "title": "Infernal Affairs II",
+        "year": 2003,
+        "directors": [
+          "Alan Mak",
+          "Andrew Lau"
+        ],
+        "franchises": [
+          "Infernal Affairs"
+        ],
+        "genres": [
+          "Crime",
+          "Thriller"
+        ],
+        "regions": [],
+        "sources": [
+          "director",
+          "franchise"
+        ],
+        "score": 4.692,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Alan Mak and Andrew Lau",
+            "text": "You rated Infernal Affairs (A) by Alan Mak and Andrew Lau"
+          },
+          {
+            "kind": "franchise",
+            "name": "Infernal Affairs",
+            "text": "Part of Infernal Affairs, where you rated Infernal Affairs (A)"
+          },
+          {
+            "kind": "genre",
+            "name": "Crime, Thriller",
+            "text": "Crime, Thriller — genres you rate well"
+          }
+        ],
+        "qid": "Q767751",
+        "poster": null,
+        "streaming": [],
+        "upcoming": false
+      },
+      {
         "title": "Against All",
         "year": 1990,
         "directors": [
@@ -15026,7 +15076,7 @@
         "sources": [
           "director"
         ],
-        "score": 4.699,
+        "score": 4.619,
         "reasons": [
           {
             "kind": "director",
@@ -15041,7 +15091,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q15925271",
@@ -15051,56 +15101,6 @@
             "id": "5d776ab7ad5437001f786861",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d776ab7ad5437001f786861"
-          }
-        ],
-        "upcoming": false
-      },
-      {
-        "title": "Born to Be King",
-        "year": 2000,
-        "directors": [
-          "Andrew Lau"
-        ],
-        "franchises": [],
-        "genres": [
-          "Crime"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 4.699,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Andrew Lau",
-            "text": "You rated Infernal Affairs (A) by Andrew Lau"
-          },
-          {
-            "kind": "genre",
-            "name": "Crime",
-            "text": "Crime — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q4912219",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "60025082",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/60025082"
-          },
-          {
-            "id": "5d7768883ab0e7001f503bb0",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7768883ab0e7001f503bb0"
           }
         ],
         "upcoming": false
@@ -15121,7 +15121,7 @@
         "sources": [
           "director"
         ],
-        "score": 4.699,
+        "score": 4.619,
         "reasons": [
           {
             "kind": "director",
@@ -15136,7 +15136,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q55614511",
@@ -15146,97 +15146,6 @@
             "id": "5d7770b331d95e001f1a7b70",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d7770b331d95e001f1a7b70"
-          }
-        ],
-        "upcoming": false
-      },
-      {
-        "title": "Lady Cop & Papa Crook",
-        "year": 2008,
-        "directors": [
-          "Alan Mak",
-          "Felix Chong"
-        ],
-        "franchises": [],
-        "genres": [
-          "Crime"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 4.699,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Alan Mak",
-            "text": "You rated Infernal Affairs (A) by Alan Mak"
-          },
-          {
-            "kind": "genre",
-            "name": "Crime",
-            "text": "Crime — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q4184013",
-        "poster": "lady-cop-papa-crook-2008.jpg",
-        "streaming": [
-          {
-            "id": "5d7768757a53e9001e6cf674",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7768757a53e9001e6cf674"
-          }
-        ],
-        "upcoming": false
-      },
-      {
-        "title": "The Young Dragons",
-        "year": 1974,
-        "directors": [
-          "John Woo"
-        ],
-        "franchises": [],
-        "genres": [
-          "Martial arts"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 4.605,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "John Woo",
-            "text": "You rated Hard Boiled (A) by John Woo"
-          },
-          {
-            "kind": "genre",
-            "name": "Martial arts",
-            "text": "Martial arts — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q3233407",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "5d77686c374a5b001fec5401",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d77686c374a5b001fec5401"
           }
         ],
         "upcoming": false
@@ -15298,6 +15207,51 @@
             "id": "5d7769bfad5437001f766d94",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d7769bfad5437001f766d94"
+          }
+        ],
+        "upcoming": false
+      },
+      {
+        "title": "The Young Dragons",
+        "year": 1974,
+        "directors": [
+          "John Woo"
+        ],
+        "franchises": [],
+        "genres": [
+          "Martial arts"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 4.525,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "John Woo",
+            "text": "You rated Hard Boiled (A) by John Woo"
+          },
+          {
+            "kind": "genre",
+            "name": "Martial arts",
+            "text": "Martial arts — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q3233407",
+        "poster": null,
+        "streaming": [
+          {
+            "id": "5d77686c374a5b001fec5401",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d77686c374a5b001fec5401"
           }
         ],
         "upcoming": false
@@ -15381,53 +15335,6 @@
         "upcoming": false
       },
       {
-        "title": "Just Heroes",
-        "year": 1989,
-        "directors": [
-          "John Woo",
-          "Wu Ma"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama",
-          "Crime"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 4.49,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "John Woo",
-            "text": "You rated Hard Boiled (A) by John Woo"
-          },
-          {
-            "kind": "genre",
-            "name": "Crime, Drama",
-            "text": "Crime, Drama — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q3190284",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "5d7768b79ab54400214ea863",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7768b79ab54400214ea863"
-          }
-        ],
-        "upcoming": false
-      },
-      {
         "title": "Seoul Station",
         "year": 2016,
         "directors": [
@@ -15481,14 +15388,16 @@
         "upcoming": false
       },
       {
-        "title": "Shogun and Little Kitchen",
-        "year": 1992,
+        "title": "Just Heroes",
+        "year": 1989,
         "directors": [
-          "Ronny Yu"
+          "John Woo",
+          "Wu Ma"
         ],
         "franchises": [],
         "genres": [
-          "Comedy"
+          "Drama",
+          "Crime"
         ],
         "regions": [
           "Hong Kong"
@@ -15496,27 +15405,33 @@
         "sources": [
           "director"
         ],
-        "score": 4.469,
+        "score": 4.41,
         "reasons": [
           {
             "kind": "director",
-            "name": "Ronny Yu",
-            "text": "You rated Fearless (A) by Ronny Yu"
+            "name": "John Woo",
+            "text": "You rated Hard Boiled (A) by John Woo"
           },
           {
             "kind": "genre",
-            "name": "Comedy",
-            "text": "Comedy — genres you rate well"
+            "name": "Crime, Drama",
+            "text": "Crime, Drama — genres you rate well"
           },
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
-        "qid": "Q10885419",
-        "poster": "shogun-and-little-kitchen-1992.jpg",
-        "streaming": [],
+        "qid": "Q3190284",
+        "poster": null,
+        "streaming": [
+          {
+            "id": "5d7768b79ab54400214ea863",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d7768b79ab54400214ea863"
+          }
+        ],
         "upcoming": false
       },
       {
@@ -15565,15 +15480,14 @@
         "upcoming": false
       },
       {
-        "title": "China White",
-        "year": 1989,
+        "title": "Shogun and Little Kitchen",
+        "year": 1992,
         "directors": [
           "Ronny Yu"
         ],
         "franchises": [],
         "genres": [
-          "Thriller",
-          "Crime"
+          "Comedy"
         ],
         "regions": [
           "Hong Kong"
@@ -15581,7 +15495,7 @@
         "sources": [
           "director"
         ],
-        "score": 4.372,
+        "score": 4.389,
         "reasons": [
           {
             "kind": "director",
@@ -15590,24 +15504,18 @@
           },
           {
             "kind": "genre",
-            "name": "Crime, Thriller",
-            "text": "Crime, Thriller — genres you rate well"
+            "name": "Comedy",
+            "text": "Comedy — genres you rate well"
           },
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
-        "qid": "Q16202837",
-        "poster": "china-white-1989.jpg",
-        "streaming": [
-          {
-            "id": "5d7768ef96b655001fdc57a5",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7768ef96b655001fdc57a5"
-          }
-        ],
+        "qid": "Q10885419",
+        "poster": "shogun-and-little-kitchen-1992.jpg",
+        "streaming": [],
         "upcoming": false
       },
       {
@@ -15651,6 +15559,52 @@
             "id": "5d776c07ad5437001f7b1538",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d776c07ad5437001f7b1538"
+          }
+        ],
+        "upcoming": false
+      },
+      {
+        "title": "China White",
+        "year": 1989,
+        "directors": [
+          "Ronny Yu"
+        ],
+        "franchises": [],
+        "genres": [
+          "Thriller",
+          "Crime"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 4.292,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Ronny Yu",
+            "text": "You rated Fearless (A) by Ronny Yu"
+          },
+          {
+            "kind": "genre",
+            "name": "Crime, Thriller",
+            "text": "Crime, Thriller — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q16202837",
+        "poster": "china-white-1989.jpg",
+        "streaming": [
+          {
+            "id": "5d7768ef96b655001fdc57a5",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d7768ef96b655001fdc57a5"
           }
         ],
         "upcoming": false
@@ -16388,69 +16342,6 @@
         "upcoming": false
       },
       {
-        "title": "The Mermaid",
-        "year": 2016,
-        "directors": [
-          "Stephen Chow"
-        ],
-        "franchises": [],
-        "genres": [
-          "Comedy",
-          "Fantasy"
-        ],
-        "regions": [
-          "China",
-          "Hong Kong"
-        ],
-        "sources": [
-          "director",
-          "box office"
-        ],
-        "score": 3.821,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Stephen Chow",
-            "text": "You rated Kung Fu Hustle (B) and The God of Cookery (B) by Stephen Chow"
-          },
-          {
-            "kind": "genre",
-            "name": "Comedy, Fantasy",
-            "text": "Comedy, Fantasy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          },
-          {
-            "kind": "popular",
-            "name": "",
-            "text": "One of 2016's biggest earners"
-          }
-        ],
-        "qid": "Q21834546",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "80099085",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/80099085"
-          },
-          {
-            "id": "umc.cmc.3fwvmz24rmurjymrbizl6r6uz",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.3fwvmz24rmurjymrbizl6r6uz"
-          },
-          {
-            "id": "5d776c1896b655001fe25f17",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776c1896b655001fe25f17"
-          }
-        ],
-        "upcoming": false
-      },
-      {
         "title": "The Little Prince",
         "year": 2015,
         "directors": [
@@ -16582,54 +16473,64 @@
         "upcoming": false
       },
       {
-        "title": "King of Comedy",
-        "year": 1999,
+        "title": "The Mermaid",
+        "year": 2016,
         "directors": [
-          "Lee Lik-chee",
           "Stephen Chow"
         ],
         "franchises": [],
         "genres": [
-          "Romance",
           "Comedy",
-          "Drama"
+          "Fantasy"
         ],
         "regions": [
+          "China",
           "Hong Kong"
         ],
         "sources": [
-          "director"
+          "director",
+          "box office"
         ],
-        "score": 3.747,
+        "score": 3.741,
         "reasons": [
           {
             "kind": "director",
-            "name": "Lee Lik-chee and Stephen Chow",
-            "text": "You rated Kung Fu Hustle (B) and The God of Cookery (B) by Lee Lik-chee and Stephen Chow"
+            "name": "Stephen Chow",
+            "text": "You rated Kung Fu Hustle (B) and The God of Cookery (B) by Stephen Chow"
           },
           {
             "kind": "genre",
-            "name": "Romance, Comedy, Drama",
-            "text": "Romance, Comedy, Drama — genres you rate well"
+            "name": "Comedy, Fantasy",
+            "text": "Comedy, Fantasy — genres you rate well"
           },
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
+          },
+          {
+            "kind": "popular",
+            "name": "",
+            "text": "One of 2016's biggest earners"
           }
         ],
-        "qid": "Q2706517",
+        "qid": "Q21834546",
         "poster": null,
         "streaming": [
           {
-            "id": "60003714",
+            "id": "80099085",
             "name": "Netflix",
-            "url": "https://www.netflix.com/title/60003714"
+            "url": "https://www.netflix.com/title/80099085"
           },
           {
-            "id": "5d77689251dd69001fe0e34f",
+            "id": "umc.cmc.3fwvmz24rmurjymrbizl6r6uz",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.3fwvmz24rmurjymrbizl6r6uz"
+          },
+          {
+            "id": "5d776c1896b655001fe25f17",
             "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d77689251dd69001fe0e34f"
+            "url": "https://watch.plex.tv/movie/5d776c1896b655001fe25f17"
           }
         ],
         "upcoming": false
@@ -16675,61 +16576,54 @@
         "upcoming": false
       },
       {
-        "title": "Curse of the Golden Flower",
-        "year": 2006,
+        "title": "King of Comedy",
+        "year": 1999,
         "directors": [
-          "Zhang Yimou"
+          "Lee Lik-chee",
+          "Stephen Chow"
         ],
-        "franchises": [
-          "Wuxia Trilogy"
-        ],
+        "franchises": [],
         "genres": [
           "Romance",
+          "Comedy",
           "Drama"
         ],
         "regions": [
-          "Hong Kong",
-          "China"
+          "Hong Kong"
         ],
         "sources": [
-          "director",
-          "franchise"
+          "director"
         ],
-        "score": 3.606,
+        "score": 3.667,
         "reasons": [
           {
             "kind": "director",
-            "name": "Zhang Yimou",
-            "text": "You rated Hero (A) and article 20 (A) by Zhang Yimou"
+            "name": "Lee Lik-chee and Stephen Chow",
+            "text": "You rated Kung Fu Hustle (B) and The God of Cookery (B) by Lee Lik-chee and Stephen Chow"
           },
           {
             "kind": "genre",
-            "name": "Romance, Drama",
-            "text": "Romance, Drama — genres you rate well"
+            "name": "Romance, Comedy, Drama",
+            "text": "Romance, Comedy, Drama — genres you rate well"
           },
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
-        "qid": "Q51737",
-        "poster": "curse-of-the-golden-flower-2006.jpg",
+        "qid": "Q2706517",
+        "poster": null,
         "streaming": [
           {
-            "id": "70058097",
+            "id": "60003714",
             "name": "Netflix",
-            "url": "https://www.netflix.com/title/70058097"
+            "url": "https://www.netflix.com/title/60003714"
           },
           {
-            "id": "umc.cmc.79jx1jariz8notx1rl4f9xlsa",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.79jx1jariz8notx1rl4f9xlsa"
-          },
-          {
-            "id": "5d776829880197001ec9137f",
+            "id": "5d77689251dd69001fe0e34f",
             "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776829880197001ec9137f"
+            "url": "https://watch.plex.tv/movie/5d77689251dd69001fe0e34f"
           }
         ],
         "upcoming": false
@@ -16785,6 +16679,66 @@
         "upcoming": false
       },
       {
+        "title": "Curse of the Golden Flower",
+        "year": 2006,
+        "directors": [
+          "Zhang Yimou"
+        ],
+        "franchises": [
+          "Wuxia Trilogy"
+        ],
+        "genres": [
+          "Romance",
+          "Drama"
+        ],
+        "regions": [
+          "Hong Kong",
+          "China"
+        ],
+        "sources": [
+          "director",
+          "franchise"
+        ],
+        "score": 3.526,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Zhang Yimou",
+            "text": "You rated Hero (A) and article 20 (A) by Zhang Yimou"
+          },
+          {
+            "kind": "genre",
+            "name": "Romance, Drama",
+            "text": "Romance, Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q51737",
+        "poster": "curse-of-the-golden-flower-2006.jpg",
+        "streaming": [
+          {
+            "id": "70058097",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/70058097"
+          },
+          {
+            "id": "umc.cmc.79jx1jariz8notx1rl4f9xlsa",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.79jx1jariz8notx1rl4f9xlsa"
+          },
+          {
+            "id": "5d776829880197001ec9137f",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776829880197001ec9137f"
+          }
+        ],
+        "upcoming": false
+      },
+      {
         "title": "Drunken Tai Chi",
         "year": 1984,
         "directors": [
@@ -16800,7 +16754,7 @@
         "sources": [
           "director"
         ],
-        "score": 3.505,
+        "score": 3.425,
         "reasons": [
           {
             "kind": "director",
@@ -16815,172 +16769,12 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "qid": "Q5309353",
         "poster": null,
         "streaming": [],
-        "upcoming": false
-      },
-      {
-        "title": "Flirting Scholar",
-        "year": 1993,
-        "directors": [
-          "Lee Lik-chee"
-        ],
-        "franchises": [],
-        "genres": [
-          "Romance",
-          "Comedy",
-          "Martial arts"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 3.488,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Lee Lik-chee",
-            "text": "You rated The God of Cookery (B) by Lee Lik-chee"
-          },
-          {
-            "kind": "genre",
-            "name": "Romance, Martial arts, Comedy",
-            "text": "Romance, Martial arts, Comedy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q838900",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "70028512",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/70028512"
-          },
-          {
-            "id": "5d776cf223d5a3001f51f2f1",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776cf223d5a3001f51f2f1"
-          }
-        ],
-        "upcoming": false
-      },
-      {
-        "title": "Love Off the Cuff",
-        "year": 2017,
-        "directors": [
-          "Pang Ho-cheung"
-        ],
-        "franchises": [],
-        "genres": [
-          "Romance",
-          "Comedy"
-        ],
-        "regions": [
-          "China",
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 3.48,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Pang Ho-cheung",
-            "text": "You rated Love in a Puff (B) by Pang Ho-cheung"
-          },
-          {
-            "kind": "genre",
-            "name": "Romance, Comedy",
-            "text": "Romance, Comedy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q28045442",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "80188596",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/80188596"
-          },
-          {
-            "id": "51I8lcYa1cdE",
-            "name": "Disney+",
-            "url": "https://www.disneyplus.com/movies/_/51I8lcYa1cdE"
-          },
-          {
-            "id": "5d776d2147dd6e001f6f052d",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776d2147dd6e001f6f052d"
-          }
-        ],
-        "upcoming": false
-      },
-      {
-        "title": "Love in the Buff",
-        "year": 2012,
-        "directors": [
-          "Pang Ho-cheung"
-        ],
-        "franchises": [],
-        "genres": [
-          "Romance",
-          "Comedy"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 3.48,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Pang Ho-cheung",
-            "text": "You rated Love in a Puff (B) by Pang Ho-cheung"
-          },
-          {
-            "kind": "genre",
-            "name": "Romance, Comedy",
-            "text": "Romance, Comedy — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q11088774",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "80997397",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/80997397"
-          },
-          {
-            "id": "5d776918594b2b001e69ce4f",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776918594b2b001e69ce4f"
-          }
-        ],
         "upcoming": false
       },
       {
@@ -17023,63 +16817,124 @@
         "upcoming": false
       },
       {
-        "title": "She's Got No Name",
-        "year": 2024,
+        "title": "Flirting Scholar",
+        "year": 1993,
         "directors": [
-          "Peter Chan"
+          "Lee Lik-chee"
         ],
         "franchises": [],
         "genres": [
-          "Drama",
-          "Crime"
+          "Romance",
+          "Comedy",
+          "Martial arts"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 3.408,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Lee Lik-chee",
+            "text": "You rated The God of Cookery (B) by Lee Lik-chee"
+          },
+          {
+            "kind": "genre",
+            "name": "Romance, Martial arts, Comedy",
+            "text": "Romance, Martial arts, Comedy — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q838900",
+        "poster": null,
+        "streaming": [
+          {
+            "id": "70028512",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/70028512"
+          },
+          {
+            "id": "5d776cf223d5a3001f51f2f1",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776cf223d5a3001f51f2f1"
+          }
+        ],
+        "upcoming": false
+      },
+      {
+        "title": "Love Off the Cuff",
+        "year": 2017,
+        "directors": [
+          "Pang Ho-cheung"
+        ],
+        "franchises": [],
+        "genres": [
+          "Romance",
+          "Comedy"
         ],
         "regions": [
           "China",
           "Hong Kong"
         ],
         "sources": [
-          "director",
-          "box office"
+          "director"
         ],
-        "score": 3.39,
+        "score": 3.4,
         "reasons": [
           {
             "kind": "director",
-            "name": "Peter Chan",
-            "text": "You rated Comrades: Almost a Love Story (B) by Peter Chan"
+            "name": "Pang Ho-cheung",
+            "text": "You rated Love in a Puff (B) by Pang Ho-cheung"
           },
           {
             "kind": "genre",
-            "name": "Crime, Drama",
-            "text": "Crime, Drama — genres you rate well"
+            "name": "Romance, Comedy",
+            "text": "Romance, Comedy — genres you rate well"
           },
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
-        "qid": "Q125469653",
+        "qid": "Q28045442",
         "poster": null,
         "streaming": [
           {
-            "id": "5f40c5b158b26e00426b96f9",
+            "id": "80188596",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/80188596"
+          },
+          {
+            "id": "51I8lcYa1cdE",
+            "name": "Disney+",
+            "url": "https://www.disneyplus.com/movies/_/51I8lcYa1cdE"
+          },
+          {
+            "id": "5d776d2147dd6e001f6f052d",
             "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5f40c5b158b26e00426b96f9"
+            "url": "https://watch.plex.tv/movie/5d776d2147dd6e001f6f052d"
           }
         ],
         "upcoming": false
       },
       {
-        "title": "Alan & Eric: Between Hello and Goodbye",
-        "year": 1991,
+        "title": "Love in the Buff",
+        "year": 2012,
         "directors": [
-          "Peter Chan"
+          "Pang Ho-cheung"
         ],
         "franchises": [],
         "genres": [
-          "Drama",
-          "Romance"
+          "Romance",
+          "Comedy"
         ],
         "regions": [
           "Hong Kong"
@@ -17087,74 +16942,38 @@
         "sources": [
           "director"
         ],
-        "score": 3.386,
+        "score": 3.4,
         "reasons": [
           {
             "kind": "director",
-            "name": "Peter Chan",
-            "text": "You rated Comrades: Almost a Love Story (B) by Peter Chan"
+            "name": "Pang Ho-cheung",
+            "text": "You rated Love in a Puff (B) by Pang Ho-cheung"
           },
           {
             "kind": "genre",
-            "name": "Romance, Drama",
-            "text": "Romance, Drama — genres you rate well"
+            "name": "Romance, Comedy",
+            "text": "Romance, Comedy — genres you rate well"
           },
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
-        "qid": "Q22098899",
+        "qid": "Q11088774",
         "poster": null,
         "streaming": [
           {
-            "id": "5d776cffad5437001f7ca45c",
+            "id": "80997397",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/80997397"
+          },
+          {
+            "id": "5d776918594b2b001e69ce4f",
             "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776cffad5437001f7ca45c"
+            "url": "https://watch.plex.tv/movie/5d776918594b2b001e69ce4f"
           }
         ],
-        "upcoming": false
-      },
-      {
-        "title": "Tiger Cage",
-        "year": 1988,
-        "directors": [
-          "Yuen Woo-ping"
-        ],
-        "franchises": [],
-        "genres": [
-          "Thriller",
-          "Martial arts",
-          "Crime"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "director"
-        ],
-        "score": 3.349,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Yuen Woo-ping",
-            "text": "You rated Drunken Master (B) by Yuen Woo-ping"
-          },
-          {
-            "kind": "genre",
-            "name": "Crime, Martial arts, Thriller",
-            "text": "Crime, Martial arts, Thriller — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "qid": "Q3528290",
-        "poster": null,
-        "streaming": [],
         "upcoming": false
       },
       {
@@ -17334,6 +17153,100 @@
         "upcoming": false
       },
       {
+        "title": "She's Got No Name",
+        "year": 2024,
+        "directors": [
+          "Peter Chan"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama",
+          "Crime"
+        ],
+        "regions": [
+          "China",
+          "Hong Kong"
+        ],
+        "sources": [
+          "director",
+          "box office"
+        ],
+        "score": 3.31,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Peter Chan",
+            "text": "You rated Comrades: Almost a Love Story (B) by Peter Chan"
+          },
+          {
+            "kind": "genre",
+            "name": "Crime, Drama",
+            "text": "Crime, Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q125469653",
+        "poster": null,
+        "streaming": [
+          {
+            "id": "5f40c5b158b26e00426b96f9",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5f40c5b158b26e00426b96f9"
+          }
+        ],
+        "upcoming": false
+      },
+      {
+        "title": "Alan & Eric: Between Hello and Goodbye",
+        "year": 1991,
+        "directors": [
+          "Peter Chan"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 3.306,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Peter Chan",
+            "text": "You rated Comrades: Almost a Love Story (B) by Peter Chan"
+          },
+          {
+            "kind": "genre",
+            "name": "Romance, Drama",
+            "text": "Romance, Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q22098899",
+        "poster": null,
+        "streaming": [
+          {
+            "id": "5d776cffad5437001f7ca45c",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776cffad5437001f7ca45c"
+          }
+        ],
+        "upcoming": false
+      },
+      {
         "title": "L-O-V-E.",
         "year": 2009,
         "directors": [
@@ -17472,6 +17385,47 @@
           }
         ],
         "qid": "Q137589538",
+        "poster": null,
+        "streaming": [],
+        "upcoming": false
+      },
+      {
+        "title": "Tiger Cage",
+        "year": 1988,
+        "directors": [
+          "Yuen Woo-ping"
+        ],
+        "franchises": [],
+        "genres": [
+          "Thriller",
+          "Martial arts",
+          "Crime"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 3.269,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Yuen Woo-ping",
+            "text": "You rated Drunken Master (B) by Yuen Woo-ping"
+          },
+          {
+            "kind": "genre",
+            "name": "Crime, Martial arts, Thriller",
+            "text": "Crime, Martial arts, Thriller — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "qid": "Q3528290",
         "poster": null,
         "streaming": [],
         "upcoming": false
@@ -18170,6 +18124,47 @@
         "upcoming": false
       },
       {
+        "title": "Last Scene",
+        "year": null,
+        "directors": [
+          "Hirokazu Koreeda"
+        ],
+        "franchises": [],
+        "genres": [
+          "Family",
+          "Fantasy",
+          "Drama"
+        ],
+        "regions": [
+          "Japan"
+        ],
+        "sources": [
+          "director"
+        ],
+        "score": 3.034,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Hirokazu Koreeda",
+            "text": "You rated Monster (B) by Hirokazu Koreeda"
+          },
+          {
+            "kind": "genre",
+            "name": "Family, Drama, Fantasy",
+            "text": "Family, Drama, Fantasy — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Japan",
+            "text": "From Japan, where you've rated 16 films"
+          }
+        ],
+        "qid": "Q134489422",
+        "poster": null,
+        "streaming": [],
+        "upcoming": false
+      },
+      {
         "title": "You've Got Mail",
         "year": 1998,
         "directors": [
@@ -18236,7 +18231,7 @@
         "sources": [
           "box office"
         ],
-        "score": 2.248,
+        "score": 2.168,
         "reasons": [
           {
             "kind": "genre",
@@ -18246,7 +18241,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           },
           {
             "kind": "popular",
@@ -18295,7 +18290,7 @@
         "sources": [
           "box office"
         ],
-        "score": 2.244,
+        "score": 2.164,
         "reasons": [
           {
             "kind": "genre",
@@ -18305,7 +18300,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           },
           {
             "kind": "popular",
@@ -18459,65 +18454,6 @@
         "upcoming": false
       },
       {
-        "title": "Mission: Impossible – Rogue Nation",
-        "year": 2015,
-        "directors": [
-          "Christopher McQuarrie"
-        ],
-        "franchises": [],
-        "genres": [
-          "Thriller",
-          "Action"
-        ],
-        "regions": [
-          "USA",
-          "China",
-          "Hong Kong",
-          "UK"
-        ],
-        "sources": [
-          "box office"
-        ],
-        "score": 2.037,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Thriller, Action",
-            "text": "Thriller, Action — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          },
-          {
-            "kind": "popular",
-            "name": "",
-            "text": "One of 2015's biggest earners"
-          }
-        ],
-        "qid": "Q17548046",
-        "poster": "mission-impossible-rogue-nation-2015.jpg",
-        "streaming": [
-          {
-            "id": "80038359",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/80038359"
-          },
-          {
-            "id": "umc.cmc.5v3hpkm4ni9b2mf4585utgmjg",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.5v3hpkm4ni9b2mf4585utgmjg"
-          },
-          {
-            "id": "5d7769f77a53e9001e6f630d",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7769f77a53e9001e6f630d"
-          }
-        ],
-        "upcoming": false
-      },
-      {
         "title": "Bridget Jones's Diary",
         "year": 2001,
         "directors": [
@@ -18557,70 +18493,6 @@
         "qid": "Q752313",
         "poster": null,
         "streaming": [],
-        "upcoming": false
-      },
-      {
-        "title": "Monster Hunt",
-        "year": 2015,
-        "directors": [
-          "Raman Hui"
-        ],
-        "franchises": [],
-        "genres": [
-          "Fantasy",
-          "Adventure",
-          "Action",
-          "Comedy"
-        ],
-        "regions": [
-          "China",
-          "Hong Kong"
-        ],
-        "sources": [
-          "box office"
-        ],
-        "score": 2.0,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Comedy, Fantasy, Action",
-            "text": "Comedy, Fantasy, Action — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          },
-          {
-            "kind": "popular",
-            "name": "",
-            "text": "One of 2015's biggest earners"
-          }
-        ],
-        "qid": "Q18391038",
-        "poster": null,
-        "streaming": [
-          {
-            "id": "80079479",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/80079479"
-          },
-          {
-            "id": "2ITVP3QEFD44",
-            "name": "Disney+",
-            "url": "https://www.disneyplus.com/movies/_/2ITVP3QEFD44"
-          },
-          {
-            "id": "umc.cmc.32k0dnd1oxf1vxjhqknmt0ex5",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.32k0dnd1oxf1vxjhqknmt0ex5"
-          },
-          {
-            "id": "5d776b9023d5a3001f511c3d",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776b9023d5a3001f511c3d"
-          }
-        ],
         "upcoming": false
       },
       {
@@ -18739,6 +18611,88 @@
           }
         ],
         "upcoming": false
+      },
+      {
+        "title": "Bayside Shakedown 2",
+        "year": 2003,
+        "directors": [
+          "Katsuyuki Motohiro"
+        ],
+        "franchises": [],
+        "genres": [
+          "Comedy"
+        ],
+        "regions": [
+          "Japan"
+        ],
+        "sources": [
+          "box office"
+        ],
+        "score": 1.972,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Comedy",
+            "text": "Comedy — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Japan",
+            "text": "From Japan, where you've rated 16 films"
+          },
+          {
+            "kind": "popular",
+            "name": "",
+            "text": "One of 2003's biggest earners"
+          }
+        ],
+        "qid": "Q8011238",
+        "poster": "bayside-shakedown-2-2003.jpg",
+        "streaming": [],
+        "upcoming": false
+      },
+      {
+        "title": "Basic Instinct",
+        "year": 1992,
+        "directors": [
+          "Paul Verhoeven"
+        ],
+        "franchises": [],
+        "genres": [
+          "Crime",
+          "Mystery",
+          "Thriller",
+          "Romance"
+        ],
+        "regions": [
+          "France",
+          "USA"
+        ],
+        "sources": [
+          "box office"
+        ],
+        "score": 1.958,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Mystery, Crime, Romance",
+            "text": "Mystery, Crime, Romance — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "France",
+            "text": "From France, where you've rated 1 films"
+          },
+          {
+            "kind": "popular",
+            "name": "",
+            "text": "One of 1992's biggest earners"
+          }
+        ],
+        "qid": "Q146673",
+        "poster": null,
+        "streaming": [],
+        "upcoming": false
       }
     ],
     "unrated": [
@@ -18762,7 +18716,7 @@
           "your list"
         ],
         "box": null,
-        "score": 8.353,
+        "score": 8.273,
         "reasons": [
           {
             "kind": "director",
@@ -18782,7 +18736,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "2046-2004",
@@ -18802,63 +18756,6 @@
             "id": "5d77682861141d001fb136cd",
             "name": "Plex",
             "url": "https://watch.plex.tv/movie/5d77682861141d001fb136cd"
-          }
-        ],
-        "country": "Hong Kong"
-      },
-      {
-        "title": "Happy Together",
-        "year": 1997,
-        "directors": [
-          "Wong Kar-wai"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama",
-          "Romance"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 5.953,
-        "reasons": [
-          {
-            "kind": "director",
-            "name": "Wong Kar-wai",
-            "text": "You rated In the Mood for Love (S) and Chungking Express (A) by Wong Kar-wai"
-          },
-          {
-            "kind": "genre",
-            "name": "Romance, Drama",
-            "text": "Romance, Drama — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "slug": "happy-together-1997",
-        "poster": "happy-together-1997.jpg",
-        "streaming": [
-          {
-            "id": "1154883",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/1154883"
-          },
-          {
-            "id": "umc.cmc.1tc9skduvbxofsl43p89w5t68",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.1tc9skduvbxofsl43p89w5t68"
-          },
-          {
-            "id": "5d776d11fb0d55001f596480",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d776d11fb0d55001f596480"
           }
         ],
         "country": "Hong Kong"
@@ -18928,6 +18825,63 @@
         "country": "Chinese"
       },
       {
+        "title": "Happy Together",
+        "year": 1997,
+        "directors": [
+          "Wong Kar-wai"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama",
+          "Romance"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 5.873,
+        "reasons": [
+          {
+            "kind": "director",
+            "name": "Wong Kar-wai",
+            "text": "You rated In the Mood for Love (S) and Chungking Express (A) by Wong Kar-wai"
+          },
+          {
+            "kind": "genre",
+            "name": "Romance, Drama",
+            "text": "Romance, Drama — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "slug": "happy-together-1997",
+        "poster": "happy-together-1997.jpg",
+        "streaming": [
+          {
+            "id": "1154883",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/1154883"
+          },
+          {
+            "id": "umc.cmc.1tc9skduvbxofsl43p89w5t68",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.1tc9skduvbxofsl43p89w5t68"
+          },
+          {
+            "id": "5d776d11fb0d55001f596480",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d776d11fb0d55001f596480"
+          }
+        ],
+        "country": "Hong Kong"
+      },
+      {
         "title": "Enter the Fat Dragon",
         "year": 2020,
         "directors": [
@@ -18945,7 +18899,7 @@
           "your list"
         ],
         "box": null,
-        "score": 5.705,
+        "score": 5.625,
         "reasons": [
           {
             "kind": "director",
@@ -18960,7 +18914,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "enter-the-fat-dragon-2020",
@@ -19183,7 +19137,7 @@
           "your list"
         ],
         "box": null,
-        "score": 4.394,
+        "score": 4.314,
         "reasons": [
           {
             "kind": "director",
@@ -19198,7 +19152,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "the-killer-1989",
@@ -20122,7 +20076,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.499,
+        "score": 2.419,
         "reasons": [
           {
             "kind": "genre",
@@ -20132,7 +20086,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "the-mission-1999",
@@ -20169,7 +20123,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.286,
+        "score": 2.206,
         "reasons": [
           {
             "kind": "genre",
@@ -20179,7 +20133,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "lost-and-found-1996",
@@ -20209,7 +20163,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.246,
+        "score": 2.166,
         "reasons": [
           {
             "kind": "genre",
@@ -20219,7 +20173,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "police-story-1985",
@@ -20257,7 +20211,7 @@
           "your list"
         ],
         "box": null,
-        "score": 2.141,
+        "score": 2.061,
         "reasons": [
           {
             "kind": "genre",
@@ -20267,7 +20221,7 @@
           {
             "kind": "region",
             "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
+            "text": "From Hong Kong, where you've rated 20 films"
           }
         ],
         "slug": "election-2005",
@@ -20290,214 +20244,6 @@
           }
         ],
         "country": "HK"
-      },
-      {
-        "title": "fist of legend",
-        "year": 1994,
-        "directors": [
-          "Gordon Chan"
-        ],
-        "franchises": [],
-        "genres": [
-          "Action",
-          "Martial arts"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 2.109,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Martial arts, Action",
-            "text": "Martial arts, Action — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "slug": "fist-of-legend-1994",
-        "poster": "fist-of-legend.jpg",
-        "streaming": [
-          {
-            "id": "28631555",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/28631555"
-          },
-          {
-            "id": "umc.cmc.lt4qb37k33ziod6spiecqor7",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.lt4qb37k33ziod6spiecqor7"
-          },
-          {
-            "id": "5d7768412ec6b5001f6bdfb7",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7768412ec6b5001f6bdfb7"
-          }
-        ],
-        "country": "Hong Kong"
-      },
-      {
-        "title": "Once Upon a Time in China",
-        "year": 1991,
-        "directors": [
-          "Tsui Hark"
-        ],
-        "franchises": [
-          "Once Upon a Time in China"
-        ],
-        "genres": [
-          "Action",
-          "Drama",
-          "Martial arts"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 2.1,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Martial arts, Drama, Action",
-            "text": "Martial arts, Drama, Action — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "slug": "once-upon-a-time-in-china-1991",
-        "poster": "once-upon-a-time-in-china-1991.jpg",
-        "streaming": [
-          {
-            "id": "17078070",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/17078070"
-          },
-          {
-            "id": "5d7768355af944001f1f9eb1",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d7768355af944001f1f9eb1"
-          }
-        ],
-        "country": "HK"
-      },
-      {
-        "title": "Exiled",
-        "year": 2006,
-        "directors": [
-          "Johnnie To"
-        ],
-        "franchises": [],
-        "genres": [
-          "Action",
-          "Crime",
-          "Thriller"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 2.052,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Crime, Thriller, Action",
-            "text": "Crime, Thriller, Action — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "slug": "exiled-2006",
-        "poster": "exiled-2006.jpg",
-        "streaming": [
-          {
-            "id": "70068644",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/70068644"
-          },
-          {
-            "id": "umc.cmc.6eakmqrmao7b0rlgxidyx1fcx",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.6eakmqrmao7b0rlgxidyx1fcx"
-          },
-          {
-            "id": "5d9f3505d5fd3f001ee15643",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5d9f3505d5fd3f001ee15643"
-          }
-        ],
-        "country": "HK"
-      },
-      {
-        "title": "Twilight of the Warriors: Walled In",
-        "year": 2024,
-        "directors": [
-          "Soi Cheang"
-        ],
-        "franchises": [],
-        "genres": [
-          "Action",
-          "Crime",
-          "Thriller"
-        ],
-        "regions": [
-          "Hong Kong"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 2.052,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Crime, Thriller, Action",
-            "text": "Crime, Thriller, Action — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "Hong Kong",
-            "text": "From Hong Kong, where you've rated 19 films"
-          }
-        ],
-        "slug": "twilight-of-the-warriors-walled-in-2024",
-        "poster": "twilight-of-the-warriors-walled-in.jpg",
-        "streaming": [
-          {
-            "id": "81983720",
-            "name": "Netflix",
-            "url": "https://www.netflix.com/title/81983720"
-          },
-          {
-            "id": "umc.cmc.4q7vnax57u982fowbem38ggpc",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.4q7vnax57u982fowbem38ggpc"
-          },
-          {
-            "id": "629734af2d1c1d124459edb8",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/629734af2d1c1d124459edb8"
-          }
-        ],
-        "country": "Hong Kong"
       },
       {
         "title": "Perfect Blue",
@@ -20606,6 +20352,58 @@
         "country": "Japanese"
       },
       {
+        "title": "fist of legend",
+        "year": 1994,
+        "directors": [
+          "Gordon Chan"
+        ],
+        "franchises": [],
+        "genres": [
+          "Action",
+          "Martial arts"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 2.029,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Martial arts, Action",
+            "text": "Martial arts, Action — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "slug": "fist-of-legend-1994",
+        "poster": "fist-of-legend.jpg",
+        "streaming": [
+          {
+            "id": "28631555",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/28631555"
+          },
+          {
+            "id": "umc.cmc.lt4qb37k33ziod6spiecqor7",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.lt4qb37k33ziod6spiecqor7"
+          },
+          {
+            "id": "5d7768412ec6b5001f6bdfb7",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d7768412ec6b5001f6bdfb7"
+          }
+        ],
+        "country": "Hong Kong"
+      },
+      {
         "title": "Crystal Sky of Yesterday",
         "year": 2018,
         "directors": [
@@ -20645,6 +20443,112 @@
           }
         ],
         "country": "Chinese"
+      },
+      {
+        "title": "Exiled",
+        "year": 2006,
+        "directors": [
+          "Johnnie To"
+        ],
+        "franchises": [],
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.972,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Crime, Thriller, Action",
+            "text": "Crime, Thriller, Action — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "slug": "exiled-2006",
+        "poster": "exiled-2006.jpg",
+        "streaming": [
+          {
+            "id": "70068644",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/70068644"
+          },
+          {
+            "id": "umc.cmc.6eakmqrmao7b0rlgxidyx1fcx",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.6eakmqrmao7b0rlgxidyx1fcx"
+          },
+          {
+            "id": "5d9f3505d5fd3f001ee15643",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d9f3505d5fd3f001ee15643"
+          }
+        ],
+        "country": "HK"
+      },
+      {
+        "title": "Twilight of the Warriors: Walled In",
+        "year": 2024,
+        "directors": [
+          "Soi Cheang"
+        ],
+        "franchises": [],
+        "genres": [
+          "Action",
+          "Crime",
+          "Thriller"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.972,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Crime, Thriller, Action",
+            "text": "Crime, Thriller, Action — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "slug": "twilight-of-the-warriors-walled-in-2024",
+        "poster": "twilight-of-the-warriors-walled-in.jpg",
+        "streaming": [
+          {
+            "id": "81983720",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/81983720"
+          },
+          {
+            "id": "umc.cmc.4q7vnax57u982fowbem38ggpc",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.4q7vnax57u982fowbem38ggpc"
+          },
+          {
+            "id": "629734af2d1c1d124459edb8",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/629734af2d1c1d124459edb8"
+          }
+        ],
+        "country": "Hong Kong"
       },
       {
         "title": "100 Meters",
@@ -22350,56 +22254,6 @@
         "country": "China"
       },
       {
-        "title": "The Battle at Lake Changjin",
-        "year": 2021,
-        "directors": [
-          "Chen Kaige",
-          "Dante Lam",
-          "Tsui Hark"
-        ],
-        "franchises": [],
-        "genres": [
-          "Drama",
-          "Historical",
-          "War"
-        ],
-        "regions": [
-          "China"
-        ],
-        "sources": [
-          "your list"
-        ],
-        "box": null,
-        "score": 1.244,
-        "reasons": [
-          {
-            "kind": "genre",
-            "name": "Drama, Historical, War",
-            "text": "Drama, Historical, War — genres you rate well"
-          },
-          {
-            "kind": "region",
-            "name": "China",
-            "text": "From China, where you've rated 30 films"
-          }
-        ],
-        "slug": "the-battle-at-lake-changjin-2021",
-        "poster": "the-battle-at-lake-changjin-2021.png",
-        "streaming": [
-          {
-            "id": "umc.cmc.lm8zaqzmh5tx52byi0ukqxuq",
-            "name": "Apple TV",
-            "url": "https://tv.apple.com/movie/umc.cmc.lm8zaqzmh5tx52byi0ukqxuq"
-          },
-          {
-            "id": "5fb23363168108002e5ac85a",
-            "name": "Plex",
-            "url": "https://watch.plex.tv/movie/5fb23363168108002e5ac85a"
-          }
-        ],
-        "country": "China"
-      },
-      {
         "title": "The Wind Guardians",
         "year": 2018,
         "directors": [
@@ -22486,6 +22340,56 @@
           }
         ],
         "country": "Japanese"
+      },
+      {
+        "title": "Once Upon a Time in China",
+        "year": 1991,
+        "directors": [
+          "Tsui Hark"
+        ],
+        "franchises": [
+          "Once Upon a Time in China"
+        ],
+        "genres": [
+          "Action",
+          "Drama",
+          "Martial arts"
+        ],
+        "regions": [
+          "Hong Kong"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 1.07,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Martial arts, Drama, Action",
+            "text": "Martial arts, Drama, Action — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "Hong Kong",
+            "text": "From Hong Kong, where you've rated 20 films"
+          }
+        ],
+        "slug": "once-upon-a-time-in-china-1991",
+        "poster": "once-upon-a-time-in-china-1991.jpg",
+        "streaming": [
+          {
+            "id": "17078070",
+            "name": "Netflix",
+            "url": "https://www.netflix.com/title/17078070"
+          },
+          {
+            "id": "5d7768355af944001f1f9eb1",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5d7768355af944001f1f9eb1"
+          }
+        ],
+        "country": "HK"
       },
       {
         "title": "Joker",
@@ -22864,6 +22768,56 @@
         "country": "American"
       },
       {
+        "title": "The Battle at Lake Changjin",
+        "year": 2021,
+        "directors": [
+          "Chen Kaige",
+          "Dante Lam",
+          "Tsui Hark"
+        ],
+        "franchises": [],
+        "genres": [
+          "Drama",
+          "Historical",
+          "War"
+        ],
+        "regions": [
+          "China"
+        ],
+        "sources": [
+          "your list"
+        ],
+        "box": null,
+        "score": 0.694,
+        "reasons": [
+          {
+            "kind": "genre",
+            "name": "Drama, Historical, War",
+            "text": "Drama, Historical, War — genres you rate well"
+          },
+          {
+            "kind": "region",
+            "name": "China",
+            "text": "From China, where you've rated 30 films"
+          }
+        ],
+        "slug": "the-battle-at-lake-changjin-2021",
+        "poster": "the-battle-at-lake-changjin-2021.png",
+        "streaming": [
+          {
+            "id": "umc.cmc.lm8zaqzmh5tx52byi0ukqxuq",
+            "name": "Apple TV",
+            "url": "https://tv.apple.com/movie/umc.cmc.lm8zaqzmh5tx52byi0ukqxuq"
+          },
+          {
+            "id": "5fb23363168108002e5ac85a",
+            "name": "Plex",
+            "url": "https://watch.plex.tv/movie/5fb23363168108002e5ac85a"
+          }
+        ],
+        "country": "China"
+      },
+      {
         "title": "Florida project",
         "year": 2017,
         "directors": [
@@ -22947,7 +22901,7 @@
         "country": "American"
       }
     ],
-    "rated": 146,
+    "rated": 147,
     "taste": {
       "directors": [
         {
@@ -23046,8 +23000,8 @@
       "regions": [
         {
           "name": "Hong Kong",
-          "affinity": 1.6,
-          "count": 19
+          "affinity": 1.5,
+          "count": 20
         },
         {
           "name": "Taiwan",
@@ -31962,6 +31916,30 @@
       "slug": "deep-quiet-room-2025",
       "genres": [],
       "franchises": []
+    },
+    {
+      "title": "Once Upon a Time in China III",
+      "year": 1993,
+      "tier": "C",
+      "country": "HK",
+      "region": "Hong Kong",
+      "note": null,
+      "director": "Tsui Hark",
+      "directors": [
+        "Tsui Hark"
+      ],
+      "poster": "once-upon-a-time-in-china-iii-1993.jpg",
+      "nativeTitle": "黃飛鴻之三：獅王爭霸",
+      "critique": null,
+      "shortlisted": false,
+      "watching": false,
+      "analysis": null,
+      "streaming": [],
+      "slug": "once-upon-a-time-in-china-iii-1993",
+      "genres": [],
+      "franchises": [
+        "Once Upon a Time in China"
+      ]
     }
   ],
   "directors": [
@@ -33449,6 +33427,278 @@
       }
     },
     {
+      "name": "Tsui Hark",
+      "slug": "tsui-hark",
+      "films": [
+        {
+          "title": "Once Upon a Time in China",
+          "year": 1991,
+          "tier": "?",
+          "director": "Tsui Hark",
+          "poster": "once-upon-a-time-in-china-1991.jpg",
+          "slug": "once-upon-a-time-in-china-1991"
+        },
+        {
+          "title": "Once Upon a Time in China III",
+          "year": 1993,
+          "tier": "C",
+          "director": "Tsui Hark",
+          "poster": "once-upon-a-time-in-china-iii-1993.jpg",
+          "slug": "once-upon-a-time-in-china-iii-1993"
+        },
+        {
+          "title": "The Battle at Lake Changjin",
+          "year": 2021,
+          "tier": "?",
+          "director": "Chen Kaige, Dante Lam, Tsui Hark",
+          "poster": "the-battle-at-lake-changjin-2021.png",
+          "slug": "the-battle-at-lake-changjin-2021"
+        }
+      ],
+      "others": [
+        {
+          "title": "The Butterfly Murders",
+          "year": 1979,
+          "slug": "the-butterfly-murders-1979"
+        },
+        {
+          "title": "Dangerous Encounters of the First Kind",
+          "year": 1980,
+          "slug": "dangerous-encounters-of-the-first-kind-1980"
+        },
+        {
+          "title": "We're Going to Eat You",
+          "year": 1980,
+          "slug": "we-re-going-to-eat-you-1980"
+        },
+        {
+          "title": "All the Wrong Clues for the Right Solution",
+          "year": 1981,
+          "slug": "all-the-wrong-clues-for-the-right-solution-1981"
+        },
+        {
+          "title": "Zu Warriors from the Magic Mountain",
+          "year": 1983,
+          "slug": "zu-warriors-from-the-magic-mountain-1983"
+        },
+        {
+          "title": "Aces Go Places 3",
+          "year": 1984,
+          "slug": "aces-go-places-3-1984"
+        },
+        {
+          "title": "Shanghai Blues",
+          "year": 1984,
+          "slug": "shanghai-blues-1984"
+        },
+        {
+          "title": "Da gung wong dai",
+          "year": 1985,
+          "slug": "da-gung-wong-dai-1985"
+        },
+        {
+          "title": "Peking Opera Blues",
+          "year": 1986,
+          "slug": "peking-opera-blues-1986"
+        },
+        {
+          "title": "Righting Wrongs",
+          "year": 1986,
+          "slug": "righting-wrongs-1986"
+        },
+        {
+          "title": "I Love Maria",
+          "year": 1988,
+          "slug": "i-love-maria-1988"
+        },
+        {
+          "title": "The Big Heat",
+          "year": 1988,
+          "slug": "the-big-heat-1988"
+        },
+        {
+          "title": "A Better Tomorrow 3",
+          "year": 1989,
+          "slug": "a-better-tomorrow-3-1989"
+        },
+        {
+          "title": "The Master",
+          "year": 1989,
+          "slug": "the-master-1989"
+        },
+        {
+          "title": "The Swordsman",
+          "year": 1990,
+          "slug": "the-swordsman-1990"
+        },
+        {
+          "title": "King of Chess",
+          "year": 1991,
+          "slug": "king-of-chess-1991"
+        },
+        {
+          "title": "The Banquet",
+          "year": 1991,
+          "slug": "the-banquet-1991"
+        },
+        {
+          "title": "The Raid",
+          "year": 1991,
+          "slug": "the-raid-1991"
+        },
+        {
+          "title": "New Dragon Gate Inn",
+          "year": 1992,
+          "slug": "new-dragon-gate-inn-1992"
+        },
+        {
+          "title": "Once Upon a Time in China II",
+          "year": 1992,
+          "slug": "once-upon-a-time-in-china-ii-1992"
+        },
+        {
+          "title": "Twin Dragons",
+          "year": 1992,
+          "slug": "twin-dragons-1992"
+        },
+        {
+          "title": "Green Snake",
+          "year": 1993,
+          "slug": "green-snake-1993"
+        },
+        {
+          "title": "Once Upon a Time in China V",
+          "year": 1994,
+          "slug": "once-upon-a-time-in-china-v-1994"
+        },
+        {
+          "title": "The Lovers",
+          "year": 1994,
+          "slug": "the-lovers-1994"
+        },
+        {
+          "title": "Love in the Time of Twilight",
+          "year": 1995,
+          "slug": "love-in-the-time-of-twilight-1995"
+        },
+        {
+          "title": "The Blade",
+          "year": 1995,
+          "slug": "the-blade-1995"
+        },
+        {
+          "title": "The Chinese Feast",
+          "year": 1995,
+          "slug": "the-chinese-feast-1995"
+        },
+        {
+          "title": "Tristar",
+          "year": 1996,
+          "slug": "tristar-1996"
+        },
+        {
+          "title": "Double Team",
+          "year": 1997,
+          "slug": "double-team-1997"
+        },
+        {
+          "title": "Knock Off",
+          "year": 1998,
+          "slug": "knock-off-1998"
+        },
+        {
+          "title": "Time and Tide",
+          "year": 2000,
+          "slug": "time-and-tide-2000"
+        },
+        {
+          "title": "The Legend of Zu",
+          "year": 2001,
+          "slug": "the-legend-of-zu-2001"
+        },
+        {
+          "title": "Black Mask 2: City of Masks",
+          "year": 2002,
+          "slug": "black-mask-2-city-of-masks-2002"
+        },
+        {
+          "title": "Seven Swords",
+          "year": 2005,
+          "slug": "seven-swords-2005"
+        },
+        {
+          "title": "The Warrior",
+          "year": 2006,
+          "slug": "the-warrior-2006"
+        },
+        {
+          "title": "Triangle",
+          "year": 2007,
+          "slug": "triangle-2007"
+        },
+        {
+          "title": "All About Women",
+          "year": 2008,
+          "slug": "all-about-women-2008"
+        },
+        {
+          "title": "Missing",
+          "year": 2008,
+          "slug": "missing-2008"
+        },
+        {
+          "title": "Detective Dee and the Mystery of the Phantom Flame",
+          "year": 2010,
+          "slug": "detective-dee-and-the-mystery-of-the-phantom-flame-2010"
+        },
+        {
+          "title": "Flying Swords of Dragon Gate",
+          "year": 2011,
+          "slug": "flying-swords-of-dragon-gate-2011"
+        },
+        {
+          "title": "Young Detective Dee: Rise of the Sea Dragon",
+          "year": 2013,
+          "slug": "young-detective-dee-rise-of-the-sea-dragon-2013"
+        },
+        {
+          "title": "The Taking of Tiger Mountain",
+          "year": 2014,
+          "slug": "the-taking-of-tiger-mountain-2014"
+        },
+        {
+          "title": "Journey to the West: The Demons Strike Back",
+          "year": 2017,
+          "slug": "journey-to-the-west-the-demons-strike-back-2017"
+        },
+        {
+          "title": "Detective Dee: The Four Heavenly Kings",
+          "year": 2018,
+          "slug": "detective-dee-the-four-heavenly-kings-2018"
+        },
+        {
+          "title": "Septet: The Story of Hong Kong",
+          "year": 2022,
+          "slug": "septet-the-story-of-hong-kong-2022"
+        },
+        {
+          "title": "The Battle at Lake Changjin II",
+          "year": 2022,
+          "slug": "the-battle-at-lake-changjin-ii-2022"
+        },
+        {
+          "title": "Legends of the Condor Heroes: The Gallants",
+          "year": 2025,
+          "slug": "legends-of-the-condor-heroes-the-gallants-2025"
+        }
+      ],
+      "photo": "tsui-hark.jpg",
+      "photoCredit": {
+        "licence": "CC BY 2.0",
+        "author": "Raffi Asdourian"
+      }
+    },
+    {
       "name": "Akira Kurosawa",
       "slug": "akira-kurosawa",
       "films": [
@@ -34884,275 +35134,6 @@
       "photoCredit": {
         "licence": "CC BY 3.0",
         "author": "Kit Liew"
-      }
-    },
-    {
-      "name": "Tsui Hark",
-      "slug": "tsui-hark",
-      "films": [
-        {
-          "title": "Once Upon a Time in China",
-          "year": 1991,
-          "tier": "?",
-          "director": "Tsui Hark",
-          "poster": "once-upon-a-time-in-china-1991.jpg",
-          "slug": "once-upon-a-time-in-china-1991"
-        },
-        {
-          "title": "The Battle at Lake Changjin",
-          "year": 2021,
-          "tier": "?",
-          "director": "Chen Kaige, Dante Lam, Tsui Hark",
-          "poster": "the-battle-at-lake-changjin-2021.png",
-          "slug": "the-battle-at-lake-changjin-2021"
-        }
-      ],
-      "others": [
-        {
-          "title": "The Butterfly Murders",
-          "year": 1979,
-          "slug": "the-butterfly-murders-1979"
-        },
-        {
-          "title": "Dangerous Encounters of the First Kind",
-          "year": 1980,
-          "slug": "dangerous-encounters-of-the-first-kind-1980"
-        },
-        {
-          "title": "We're Going to Eat You",
-          "year": 1980,
-          "slug": "we-re-going-to-eat-you-1980"
-        },
-        {
-          "title": "All the Wrong Clues for the Right Solution",
-          "year": 1981,
-          "slug": "all-the-wrong-clues-for-the-right-solution-1981"
-        },
-        {
-          "title": "Zu Warriors from the Magic Mountain",
-          "year": 1983,
-          "slug": "zu-warriors-from-the-magic-mountain-1983"
-        },
-        {
-          "title": "Aces Go Places 3",
-          "year": 1984,
-          "slug": "aces-go-places-3-1984"
-        },
-        {
-          "title": "Shanghai Blues",
-          "year": 1984,
-          "slug": "shanghai-blues-1984"
-        },
-        {
-          "title": "Da gung wong dai",
-          "year": 1985,
-          "slug": "da-gung-wong-dai-1985"
-        },
-        {
-          "title": "Peking Opera Blues",
-          "year": 1986,
-          "slug": "peking-opera-blues-1986"
-        },
-        {
-          "title": "Righting Wrongs",
-          "year": 1986,
-          "slug": "righting-wrongs-1986"
-        },
-        {
-          "title": "I Love Maria",
-          "year": 1988,
-          "slug": "i-love-maria-1988"
-        },
-        {
-          "title": "The Big Heat",
-          "year": 1988,
-          "slug": "the-big-heat-1988"
-        },
-        {
-          "title": "A Better Tomorrow 3",
-          "year": 1989,
-          "slug": "a-better-tomorrow-3-1989"
-        },
-        {
-          "title": "The Master",
-          "year": 1989,
-          "slug": "the-master-1989"
-        },
-        {
-          "title": "The Swordsman",
-          "year": 1990,
-          "slug": "the-swordsman-1990"
-        },
-        {
-          "title": "King of Chess",
-          "year": 1991,
-          "slug": "king-of-chess-1991"
-        },
-        {
-          "title": "The Banquet",
-          "year": 1991,
-          "slug": "the-banquet-1991"
-        },
-        {
-          "title": "The Raid",
-          "year": 1991,
-          "slug": "the-raid-1991"
-        },
-        {
-          "title": "New Dragon Gate Inn",
-          "year": 1992,
-          "slug": "new-dragon-gate-inn-1992"
-        },
-        {
-          "title": "Once Upon a Time in China II",
-          "year": 1992,
-          "slug": "once-upon-a-time-in-china-ii-1992"
-        },
-        {
-          "title": "Twin Dragons",
-          "year": 1992,
-          "slug": "twin-dragons-1992"
-        },
-        {
-          "title": "Green Snake",
-          "year": 1993,
-          "slug": "green-snake-1993"
-        },
-        {
-          "title": "Once Upon a Time in China III",
-          "year": 1993,
-          "slug": "once-upon-a-time-in-china-iii-1993"
-        },
-        {
-          "title": "Once Upon a Time in China V",
-          "year": 1994,
-          "slug": "once-upon-a-time-in-china-v-1994"
-        },
-        {
-          "title": "The Lovers",
-          "year": 1994,
-          "slug": "the-lovers-1994"
-        },
-        {
-          "title": "Love in the Time of Twilight",
-          "year": 1995,
-          "slug": "love-in-the-time-of-twilight-1995"
-        },
-        {
-          "title": "The Blade",
-          "year": 1995,
-          "slug": "the-blade-1995"
-        },
-        {
-          "title": "The Chinese Feast",
-          "year": 1995,
-          "slug": "the-chinese-feast-1995"
-        },
-        {
-          "title": "Tristar",
-          "year": 1996,
-          "slug": "tristar-1996"
-        },
-        {
-          "title": "Double Team",
-          "year": 1997,
-          "slug": "double-team-1997"
-        },
-        {
-          "title": "Knock Off",
-          "year": 1998,
-          "slug": "knock-off-1998"
-        },
-        {
-          "title": "Time and Tide",
-          "year": 2000,
-          "slug": "time-and-tide-2000"
-        },
-        {
-          "title": "The Legend of Zu",
-          "year": 2001,
-          "slug": "the-legend-of-zu-2001"
-        },
-        {
-          "title": "Black Mask 2: City of Masks",
-          "year": 2002,
-          "slug": "black-mask-2-city-of-masks-2002"
-        },
-        {
-          "title": "Seven Swords",
-          "year": 2005,
-          "slug": "seven-swords-2005"
-        },
-        {
-          "title": "The Warrior",
-          "year": 2006,
-          "slug": "the-warrior-2006"
-        },
-        {
-          "title": "Triangle",
-          "year": 2007,
-          "slug": "triangle-2007"
-        },
-        {
-          "title": "All About Women",
-          "year": 2008,
-          "slug": "all-about-women-2008"
-        },
-        {
-          "title": "Missing",
-          "year": 2008,
-          "slug": "missing-2008"
-        },
-        {
-          "title": "Detective Dee and the Mystery of the Phantom Flame",
-          "year": 2010,
-          "slug": "detective-dee-and-the-mystery-of-the-phantom-flame-2010"
-        },
-        {
-          "title": "Flying Swords of Dragon Gate",
-          "year": 2011,
-          "slug": "flying-swords-of-dragon-gate-2011"
-        },
-        {
-          "title": "Young Detective Dee: Rise of the Sea Dragon",
-          "year": 2013,
-          "slug": "young-detective-dee-rise-of-the-sea-dragon-2013"
-        },
-        {
-          "title": "The Taking of Tiger Mountain",
-          "year": 2014,
-          "slug": "the-taking-of-tiger-mountain-2014"
-        },
-        {
-          "title": "Journey to the West: The Demons Strike Back",
-          "year": 2017,
-          "slug": "journey-to-the-west-the-demons-strike-back-2017"
-        },
-        {
-          "title": "Detective Dee: The Four Heavenly Kings",
-          "year": 2018,
-          "slug": "detective-dee-the-four-heavenly-kings-2018"
-        },
-        {
-          "title": "Septet: The Story of Hong Kong",
-          "year": 2022,
-          "slug": "septet-the-story-of-hong-kong-2022"
-        },
-        {
-          "title": "The Battle at Lake Changjin II",
-          "year": 2022,
-          "slug": "the-battle-at-lake-changjin-ii-2022"
-        },
-        {
-          "title": "Legends of the Condor Heroes: The Gallants",
-          "year": 2025,
-          "slug": "legends-of-the-condor-heroes-the-gallants-2025"
-        }
-      ],
-      "photo": "tsui-hark.jpg",
-      "photoCredit": {
-        "licence": "CC BY 2.0",
-        "author": "Raffi Asdourian"
       }
     },
     {
@@ -43860,6 +43841,54 @@
       ]
     },
     {
+      "name": "Once Upon a Time in China",
+      "films": [
+        {
+          "title": "Once Upon a Time in China",
+          "year": 1991,
+          "tier": "?",
+          "director": "Tsui Hark",
+          "poster": "once-upon-a-time-in-china-1991.jpg",
+          "slug": "once-upon-a-time-in-china-1991"
+        },
+        {
+          "title": "Once Upon a Time in China III",
+          "year": 1993,
+          "tier": "C",
+          "director": "Tsui Hark",
+          "poster": "once-upon-a-time-in-china-iii-1993.jpg",
+          "slug": "once-upon-a-time-in-china-iii-1993"
+        }
+      ],
+      "others": [
+        {
+          "title": "Once Upon a Time in China II",
+          "year": 1992,
+          "director": "Tsui Hark"
+        },
+        {
+          "title": "Last Hero in China",
+          "year": 1993,
+          "director": "Wong Jing"
+        },
+        {
+          "title": "Once Upon a Time in China IV",
+          "year": 1993,
+          "director": "Yuen Bun"
+        },
+        {
+          "title": "Once Upon a Time in China V",
+          "year": 1994,
+          "director": "Tsui Hark"
+        },
+        {
+          "title": "Once Upon a Time in China and America",
+          "year": 1997,
+          "director": "Sammo Hung"
+        }
+      ]
+    },
+    {
       "name": "Avatar",
       "films": [
         {
@@ -44282,51 +44311,6 @@
           "title": "Toy Story 5",
           "year": 2026,
           "director": "Andrew Stanton"
-        }
-      ]
-    },
-    {
-      "name": "Once Upon a Time in China",
-      "films": [
-        {
-          "title": "Once Upon a Time in China",
-          "year": 1991,
-          "tier": "?",
-          "director": "Tsui Hark",
-          "poster": "once-upon-a-time-in-china-1991.jpg",
-          "slug": "once-upon-a-time-in-china-1991"
-        }
-      ],
-      "others": [
-        {
-          "title": "Once Upon a Time in China II",
-          "year": 1992,
-          "director": "Tsui Hark"
-        },
-        {
-          "title": "Last Hero in China",
-          "year": 1993,
-          "director": "Wong Jing"
-        },
-        {
-          "title": "Once Upon a Time in China III",
-          "year": 1993,
-          "director": "Tsui Hark"
-        },
-        {
-          "title": "Once Upon a Time in China IV",
-          "year": 1993,
-          "director": "Yuen Bun"
-        },
-        {
-          "title": "Once Upon a Time in China V",
-          "year": 1994,
-          "director": "Tsui Hark"
-        },
-        {
-          "title": "Once Upon a Time in China and America",
-          "year": 1997,
-          "director": "Sammo Hung"
         }
       ]
     },
@@ -44857,7 +44841,7 @@
   "musicAlbums": [],
   "musicCountries": [],
   "musicGenres": [],
-  "franchiseFilmCount": 46,
+  "franchiseFilmCount": 47,
   "tierOrder": [
     "S",
     "A",

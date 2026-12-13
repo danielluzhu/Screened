@@ -132,7 +132,7 @@ async function init() {
   const year = Number.parseInt(raw, 10);
   let data;
   try {
-    const res = await fetch("/Screened/api/data.json?v=200a32789d");
+    const res = await fetch("/Screened/api/data.json?v=c8b7697f47");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     data = await res.json();
   } catch (err) {
